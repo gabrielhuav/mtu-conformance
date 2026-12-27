@@ -1,0 +1,346 @@
+id	b	logical_step	phase	state	head	cells	moves	physical_step	physical_head	micro
+unicode	3	0	READY	inicio	0	"{""0"": ""α"", ""1"": ""fin de palabra""}"		0	0	31
+unicode	3	1	READY	izquierda	-1	"{""0"": ""X"", ""1"": ""fin de palabra""}"	L	9	-3	3937
+unicode	3	2	READY	vuelta	0	"{""-1"": ""β"", ""0"": ""X"", ""1"": ""fin de palabra""}"	LR	18	0	15915
+unicode	3	3	READY	marca	1	"{""-1"": ""β"", ""1"": ""fin de palabra""}"	LRR	27	3	39183
+unicode	3	4	READY	derecha	2	"{""-1"": ""β"", ""1"": ""α""}"	LRRR	36	6	72790
+unicode	3	5	ACCEPT	acepta	2	"{""-1"": ""β"", ""1"": ""α"", ""2"": ""X""}"	LRRRS	42	6	95969
+zero	4	0	ACCEPT	ya	0	"{""0"": ""é"", ""1"": ""é"", ""2"": ""B""}"		0	0	31
+missing	4	0	READY	inicio	0	"{""0"": ""01""}"		0	0	21
+missing	4	0	REJECT	inicio	0	"{""0"": ""01""}"		4	3	1950
+reject_L	4	0	READY	q	0	"{""0"": ""é""}"		0	0	25
+reject_L	4	1	READY	p	-1	"{""0"": ""X""}"	L	12	-4	12472
+reject_L	4	1	REJECT	p	-1	"{""0"": ""X""}"	L	16	-1	20062
+reject_R	4	0	READY	q	0	"{""0"": ""é""}"		0	0	25
+reject_R	4	1	READY	p	1	"{""0"": ""X""}"	R	12	4	12300
+reject_R	4	1	REJECT	p	1	"{""0"": ""X""}"	R	16	7	19890
+cell_1_0_0_L	1	0	READY	a	0	{}		0	0	9
+cell_1_0_0_L	1	1	ACCEPT	z	-1	{}	L	3	-1	159
+cell_1_0_0_R	1	0	READY	a	0	{}		0	0	9
+cell_1_0_0_R	1	1	ACCEPT	z	1	{}	R	3	1	159
+cell_1_0_0_S	1	0	READY	a	0	{}		0	0	9
+cell_1_0_0_S	1	1	ACCEPT	z	0	{}	S	2	0	68
+cell_2_0_0_L	1	0	READY	a	0	{}		0	0	11
+cell_2_0_0_L	1	1	ACCEPT	z	-1	{}	L	3	-1	198
+cell_2_0_0_R	1	0	READY	a	0	{}		0	0	11
+cell_2_0_0_R	1	1	ACCEPT	z	1	{}	R	3	1	198
+cell_2_0_0_S	1	0	READY	a	0	{}		0	0	9
+cell_2_0_0_S	1	1	ACCEPT	z	0	{}	S	2	0	68
+cell_2_0_1_L	1	0	READY	a	0	{}		0	0	11
+cell_2_0_1_L	1	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	3	-1	182
+cell_2_0_1_R	1	0	READY	a	0	{}		0	0	11
+cell_2_0_1_R	1	1	ACCEPT	z	1	"{""0"": ""α""}"	R	3	1	182
+cell_2_0_1_S	1	0	READY	a	0	{}		0	0	9
+cell_2_0_1_S	1	1	ACCEPT	z	0	"{""0"": ""α""}"	S	2	0	68
+cell_2_1_0_L	1	0	READY	a	0	"{""0"": ""α""}"		0	0	13
+cell_2_1_0_L	1	1	ACCEPT	z	-1	{}	L	3	-1	264
+cell_2_1_0_R	1	0	READY	a	0	"{""0"": ""α""}"		0	0	13
+cell_2_1_0_R	1	1	ACCEPT	z	1	{}	R	3	1	264
+cell_2_1_0_S	1	0	READY	a	0	"{""0"": ""α""}"		0	0	11
+cell_2_1_0_S	1	1	ACCEPT	z	0	{}	S	2	0	104
+cell_2_1_1_L	1	0	READY	a	0	"{""0"": ""α""}"		0	0	13
+cell_2_1_1_L	1	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	3	-1	248
+cell_2_1_1_R	1	0	READY	a	0	"{""0"": ""α""}"		0	0	13
+cell_2_1_1_R	1	1	ACCEPT	z	1	"{""0"": ""α""}"	R	3	1	248
+cell_2_1_1_S	1	0	READY	a	0	"{""0"": ""α""}"		0	0	11
+cell_2_1_1_S	1	1	ACCEPT	z	0	"{""0"": ""α""}"	S	2	0	104
+cell_3_0_0_L	2	0	READY	a	0	{}		0	0	13
+cell_3_0_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	803
+cell_3_0_0_R	2	0	READY	a	0	{}		0	0	13
+cell_3_0_0_R	2	1	ACCEPT	z	1	{}	R	6	2	803
+cell_3_0_0_S	2	0	READY	a	0	{}		0	0	11
+cell_3_0_0_S	2	1	ACCEPT	z	0	{}	S	4	0	269
+cell_3_0_1_L	2	0	READY	a	0	{}		0	0	13
+cell_3_0_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	737
+cell_3_0_1_R	2	0	READY	a	0	{}		0	0	13
+cell_3_0_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	718
+cell_3_0_1_S	2	0	READY	a	0	{}		0	0	11
+cell_3_0_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	269
+cell_3_0_2_L	2	0	READY	a	0	{}		0	0	13
+cell_3_0_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	770
+cell_3_0_2_R	2	0	READY	a	0	{}		0	0	13
+cell_3_0_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	732
+cell_3_0_2_S	2	0	READY	a	0	{}		0	0	11
+cell_3_0_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	269
+cell_3_1_0_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	1132
+cell_3_1_0_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_0_R	2	1	ACCEPT	z	1	{}	R	6	2	1132
+cell_3_1_0_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_3_1_0_S	2	1	ACCEPT	z	0	{}	S	4	0	453
+cell_3_1_1_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	1066
+cell_3_1_1_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	1047
+cell_3_1_1_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_3_1_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	453
+cell_3_1_2_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	1099
+cell_3_1_2_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_3_1_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	1061
+cell_3_1_2_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_3_1_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	453
+cell_3_2_0_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	1466
+cell_3_2_0_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_0_R	2	1	ACCEPT	z	1	{}	R	6	2	1466
+cell_3_2_0_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_3_2_0_S	2	1	ACCEPT	z	0	{}	S	4	0	636
+cell_3_2_1_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	1400
+cell_3_2_1_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	1381
+cell_3_2_1_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_3_2_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	636
+cell_3_2_2_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	1433
+cell_3_2_2_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_3_2_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	1395
+cell_3_2_2_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_3_2_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	636
+cell_4_0_0_L	2	0	READY	a	0	{}		0	0	13
+cell_4_0_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	803
+cell_4_0_0_R	2	0	READY	a	0	{}		0	0	13
+cell_4_0_0_R	2	1	ACCEPT	z	1	{}	R	6	2	803
+cell_4_0_0_S	2	0	READY	a	0	{}		0	0	11
+cell_4_0_0_S	2	1	ACCEPT	z	0	{}	S	4	0	269
+cell_4_0_1_L	2	0	READY	a	0	{}		0	0	13
+cell_4_0_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	737
+cell_4_0_1_R	2	0	READY	a	0	{}		0	0	13
+cell_4_0_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	718
+cell_4_0_1_S	2	0	READY	a	0	{}		0	0	11
+cell_4_0_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	269
+cell_4_0_2_L	2	0	READY	a	0	{}		0	0	13
+cell_4_0_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	770
+cell_4_0_2_R	2	0	READY	a	0	{}		0	0	13
+cell_4_0_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	732
+cell_4_0_2_S	2	0	READY	a	0	{}		0	0	11
+cell_4_0_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	269
+cell_4_0_3_L	2	0	READY	a	0	{}		0	0	13
+cell_4_0_3_L	2	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	6	-2	770
+cell_4_0_3_R	2	0	READY	a	0	{}		0	0	13
+cell_4_0_3_R	2	1	ACCEPT	z	1	"{""0"": ""X""}"	R	6	2	751
+cell_4_0_3_S	2	0	READY	a	0	{}		0	0	11
+cell_4_0_3_S	2	1	ACCEPT	z	0	"{""0"": ""X""}"	S	4	0	269
+cell_4_1_0_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	1132
+cell_4_1_0_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_0_R	2	1	ACCEPT	z	1	{}	R	6	2	1132
+cell_4_1_0_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_4_1_0_S	2	1	ACCEPT	z	0	{}	S	4	0	453
+cell_4_1_1_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	1066
+cell_4_1_1_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	1047
+cell_4_1_1_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_4_1_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	453
+cell_4_1_2_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	1099
+cell_4_1_2_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	1061
+cell_4_1_2_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_4_1_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	453
+cell_4_1_3_L	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_3_L	2	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	6	-2	1099
+cell_4_1_3_R	2	0	READY	a	0	"{""0"": ""α""}"		0	0	17
+cell_4_1_3_R	2	1	ACCEPT	z	1	"{""0"": ""X""}"	R	6	2	1080
+cell_4_1_3_S	2	0	READY	a	0	"{""0"": ""α""}"		0	0	15
+cell_4_1_3_S	2	1	ACCEPT	z	0	"{""0"": ""X""}"	S	4	0	453
+cell_4_2_0_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	1466
+cell_4_2_0_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_0_R	2	1	ACCEPT	z	1	{}	R	6	2	1466
+cell_4_2_0_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_4_2_0_S	2	1	ACCEPT	z	0	{}	S	4	0	636
+cell_4_2_1_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	1400
+cell_4_2_1_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	1381
+cell_4_2_1_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_4_2_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	636
+cell_4_2_2_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	1433
+cell_4_2_2_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	1395
+cell_4_2_2_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_4_2_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	636
+cell_4_2_3_L	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_3_L	2	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	6	-2	1433
+cell_4_2_3_R	2	0	READY	a	0	"{""0"": ""β""}"		0	0	17
+cell_4_2_3_R	2	1	ACCEPT	z	1	"{""0"": ""X""}"	R	6	2	1414
+cell_4_2_3_S	2	0	READY	a	0	"{""0"": ""β""}"		0	0	15
+cell_4_2_3_S	2	1	ACCEPT	z	0	"{""0"": ""X""}"	S	4	0	636
+cell_4_3_0_L	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_0_L	2	1	ACCEPT	z	-1	{}	L	6	-2	1605
+cell_4_3_0_R	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_0_R	2	1	ACCEPT	z	1	{}	R	6	2	1605
+cell_4_3_0_S	2	0	READY	a	0	"{""0"": ""X""}"		0	0	15
+cell_4_3_0_S	2	1	ACCEPT	z	0	{}	S	4	0	704
+cell_4_3_1_L	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_1_L	2	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	6	-2	1539
+cell_4_3_1_R	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_1_R	2	1	ACCEPT	z	1	"{""0"": ""α""}"	R	6	2	1520
+cell_4_3_1_S	2	0	READY	a	0	"{""0"": ""X""}"		0	0	15
+cell_4_3_1_S	2	1	ACCEPT	z	0	"{""0"": ""α""}"	S	4	0	704
+cell_4_3_2_L	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_2_L	2	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	6	-2	1572
+cell_4_3_2_R	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_2_R	2	1	ACCEPT	z	1	"{""0"": ""β""}"	R	6	2	1534
+cell_4_3_2_S	2	0	READY	a	0	"{""0"": ""X""}"		0	0	15
+cell_4_3_2_S	2	1	ACCEPT	z	0	"{""0"": ""β""}"	S	4	0	704
+cell_4_3_3_L	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_3_L	2	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	6	-2	1572
+cell_4_3_3_R	2	0	READY	a	0	"{""0"": ""X""}"		0	0	17
+cell_4_3_3_R	2	1	ACCEPT	z	1	"{""0"": ""X""}"	R	6	2	1553
+cell_4_3_3_S	2	0	READY	a	0	"{""0"": ""X""}"		0	0	15
+cell_4_3_3_S	2	1	ACCEPT	z	0	"{""0"": ""X""}"	S	4	0	704
+cell_5_0_0_L	3	0	READY	a	0	{}		0	0	13
+cell_5_0_0_L	3	1	ACCEPT	z	-1	{}	L	9	-3	1683
+cell_5_0_0_R	3	0	READY	a	0	{}		0	0	13
+cell_5_0_0_R	3	1	ACCEPT	z	1	{}	R	9	3	1683
+cell_5_0_0_S	3	0	READY	a	0	{}		0	0	13
+cell_5_0_0_S	3	1	ACCEPT	z	0	{}	S	6	0	665
+cell_5_0_1_L	3	0	READY	a	0	{}		0	0	13
+cell_5_0_1_L	3	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	9	-3	1617
+cell_5_0_1_R	3	0	READY	a	0	{}		0	0	13
+cell_5_0_1_R	3	1	ACCEPT	z	1	"{""0"": ""α""}"	R	9	3	1532
+cell_5_0_1_S	3	0	READY	a	0	{}		0	0	13
+cell_5_0_1_S	3	1	ACCEPT	z	0	"{""0"": ""α""}"	S	6	0	665
+cell_5_0_2_L	3	0	READY	a	0	{}		0	0	13
+cell_5_0_2_L	3	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	9	-3	1617
+cell_5_0_2_R	3	0	READY	a	0	{}		0	0	13
+cell_5_0_2_R	3	1	ACCEPT	z	1	"{""0"": ""β""}"	R	9	3	1546
+cell_5_0_2_S	3	0	READY	a	0	{}		0	0	13
+cell_5_0_2_S	3	1	ACCEPT	z	0	"{""0"": ""β""}"	S	6	0	665
+cell_5_0_3_L	3	0	READY	a	0	{}		0	0	13
+cell_5_0_3_L	3	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	9	-3	1617
+cell_5_0_3_R	3	0	READY	a	0	{}		0	0	13
+cell_5_0_3_R	3	1	ACCEPT	z	1	"{""0"": ""X""}"	R	9	3	1565
+cell_5_0_3_S	3	0	READY	a	0	{}		0	0	13
+cell_5_0_3_S	3	1	ACCEPT	z	0	"{""0"": ""X""}"	S	6	0	665
+cell_5_0_4_L	3	0	READY	a	0	{}		0	0	13
+cell_5_0_4_L	3	1	ACCEPT	z	-1	"{""0"": ""fin de palabra""}"	L	9	-3	1650
+cell_5_0_4_R	3	0	READY	a	0	{}		0	0	13
+cell_5_0_4_R	3	1	ACCEPT	z	1	"{""0"": ""fin de palabra""}"	R	9	3	1546
+cell_5_0_4_S	3	0	READY	a	0	{}		0	0	13
+cell_5_0_4_S	3	1	ACCEPT	z	0	"{""0"": ""fin de palabra""}"	S	6	0	665
+cell_5_1_0_L	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_0_L	3	1	ACCEPT	z	-1	{}	L	9	-3	2443
+cell_5_1_0_R	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_0_R	3	1	ACCEPT	z	1	{}	R	9	3	2443
+cell_5_1_0_S	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_0_S	3	1	ACCEPT	z	0	{}	S	6	0	1158
+cell_5_1_1_L	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_1_L	3	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	9	-3	2377
+cell_5_1_1_R	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_1_R	3	1	ACCEPT	z	1	"{""0"": ""α""}"	R	9	3	2292
+cell_5_1_1_S	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_1_S	3	1	ACCEPT	z	0	"{""0"": ""α""}"	S	6	0	1158
+cell_5_1_2_L	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_2_L	3	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	9	-3	2377
+cell_5_1_2_R	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_2_R	3	1	ACCEPT	z	1	"{""0"": ""β""}"	R	9	3	2306
+cell_5_1_2_S	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_2_S	3	1	ACCEPT	z	0	"{""0"": ""β""}"	S	6	0	1158
+cell_5_1_3_L	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_3_L	3	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	9	-3	2377
+cell_5_1_3_R	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_3_R	3	1	ACCEPT	z	1	"{""0"": ""X""}"	R	9	3	2325
+cell_5_1_3_S	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_3_S	3	1	ACCEPT	z	0	"{""0"": ""X""}"	S	6	0	1158
+cell_5_1_4_L	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_4_L	3	1	ACCEPT	z	-1	"{""0"": ""fin de palabra""}"	L	9	-3	2410
+cell_5_1_4_R	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_4_R	3	1	ACCEPT	z	1	"{""0"": ""fin de palabra""}"	R	9	3	2306
+cell_5_1_4_S	3	0	READY	a	0	"{""0"": ""α""}"		0	0	19
+cell_5_1_4_S	3	1	ACCEPT	z	0	"{""0"": ""fin de palabra""}"	S	6	0	1158
+cell_5_2_0_L	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_0_L	3	1	ACCEPT	z	-1	{}	L	9	-3	2888
+cell_5_2_0_R	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_0_R	3	1	ACCEPT	z	1	{}	R	9	3	2888
+cell_5_2_0_S	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_0_S	3	1	ACCEPT	z	0	{}	S	6	0	1426
+cell_5_2_1_L	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_1_L	3	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	9	-3	2822
+cell_5_2_1_R	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_1_R	3	1	ACCEPT	z	1	"{""0"": ""α""}"	R	9	3	2737
+cell_5_2_1_S	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_1_S	3	1	ACCEPT	z	0	"{""0"": ""α""}"	S	6	0	1426
+cell_5_2_2_L	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_2_L	3	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	9	-3	2822
+cell_5_2_2_R	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_2_R	3	1	ACCEPT	z	1	"{""0"": ""β""}"	R	9	3	2751
+cell_5_2_2_S	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_2_S	3	1	ACCEPT	z	0	"{""0"": ""β""}"	S	6	0	1426
+cell_5_2_3_L	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_3_L	3	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	9	-3	2822
+cell_5_2_3_R	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_3_R	3	1	ACCEPT	z	1	"{""0"": ""X""}"	R	9	3	2770
+cell_5_2_3_S	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_3_S	3	1	ACCEPT	z	0	"{""0"": ""X""}"	S	6	0	1426
+cell_5_2_4_L	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_4_L	3	1	ACCEPT	z	-1	"{""0"": ""fin de palabra""}"	L	9	-3	2855
+cell_5_2_4_R	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_4_R	3	1	ACCEPT	z	1	"{""0"": ""fin de palabra""}"	R	9	3	2751
+cell_5_2_4_S	3	0	READY	a	0	"{""0"": ""β""}"		0	0	19
+cell_5_2_4_S	3	1	ACCEPT	z	0	"{""0"": ""fin de palabra""}"	S	6	0	1426
+cell_5_3_0_L	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_0_L	3	1	ACCEPT	z	-1	{}	L	9	-3	3081
+cell_5_3_0_R	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_0_R	3	1	ACCEPT	z	1	{}	R	9	3	3081
+cell_5_3_0_S	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_0_S	3	1	ACCEPT	z	0	{}	S	6	0	1532
+cell_5_3_1_L	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_1_L	3	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	9	-3	3015
+cell_5_3_1_R	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_1_R	3	1	ACCEPT	z	1	"{""0"": ""α""}"	R	9	3	2930
+cell_5_3_1_S	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_1_S	3	1	ACCEPT	z	0	"{""0"": ""α""}"	S	6	0	1532
+cell_5_3_2_L	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_2_L	3	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	9	-3	3015
+cell_5_3_2_R	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_2_R	3	1	ACCEPT	z	1	"{""0"": ""β""}"	R	9	3	2944
+cell_5_3_2_S	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_2_S	3	1	ACCEPT	z	0	"{""0"": ""β""}"	S	6	0	1532
+cell_5_3_3_L	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_3_L	3	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	9	-3	3015
+cell_5_3_3_R	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_3_R	3	1	ACCEPT	z	1	"{""0"": ""X""}"	R	9	3	2963
+cell_5_3_3_S	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_3_S	3	1	ACCEPT	z	0	"{""0"": ""X""}"	S	6	0	1532
+cell_5_3_4_L	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_4_L	3	1	ACCEPT	z	-1	"{""0"": ""fin de palabra""}"	L	9	-3	3048
+cell_5_3_4_R	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_4_R	3	1	ACCEPT	z	1	"{""0"": ""fin de palabra""}"	R	9	3	2944
+cell_5_3_4_S	3	0	READY	a	0	"{""0"": ""X""}"		0	0	19
+cell_5_3_4_S	3	1	ACCEPT	z	0	"{""0"": ""fin de palabra""}"	S	6	0	1532
+cell_5_4_0_L	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_0_L	3	1	ACCEPT	z	-1	{}	L	9	-3	3945
+cell_5_4_0_R	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_0_R	3	1	ACCEPT	z	1	{}	R	9	3	3945
+cell_5_4_0_S	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_0_S	3	1	ACCEPT	z	0	{}	S	6	0	2123
+cell_5_4_1_L	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_1_L	3	1	ACCEPT	z	-1	"{""0"": ""α""}"	L	9	-3	3879
+cell_5_4_1_R	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_1_R	3	1	ACCEPT	z	1	"{""0"": ""α""}"	R	9	3	3794
+cell_5_4_1_S	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_1_S	3	1	ACCEPT	z	0	"{""0"": ""α""}"	S	6	0	2123
+cell_5_4_2_L	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_2_L	3	1	ACCEPT	z	-1	"{""0"": ""β""}"	L	9	-3	3879
+cell_5_4_2_R	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_2_R	3	1	ACCEPT	z	1	"{""0"": ""β""}"	R	9	3	3808
+cell_5_4_2_S	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_2_S	3	1	ACCEPT	z	0	"{""0"": ""β""}"	S	6	0	2123
+cell_5_4_3_L	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_3_L	3	1	ACCEPT	z	-1	"{""0"": ""X""}"	L	9	-3	3879
+cell_5_4_3_R	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_3_R	3	1	ACCEPT	z	1	"{""0"": ""X""}"	R	9	3	3827
+cell_5_4_3_S	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_3_S	3	1	ACCEPT	z	0	"{""0"": ""X""}"	S	6	0	2123
+cell_5_4_4_L	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_4_L	3	1	ACCEPT	z	-1	"{""0"": ""fin de palabra""}"	L	9	-3	3912
+cell_5_4_4_R	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_4_R	3	1	ACCEPT	z	1	"{""0"": ""fin de palabra""}"	R	9	3	3808
+cell_5_4_4_S	3	0	READY	a	0	"{""0"": ""fin de palabra""}"		0	0	19
+cell_5_4_4_S	3	1	ACCEPT	z	0	"{""0"": ""fin de palabra""}"	S	6	0	2123

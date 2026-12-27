@@ -1,0 +1,14 @@
+{
+  "cases": 170,
+  "logical_boundaries": 345,
+  "divergences": 0,
+  "outcomes": {
+    "ACCEPT": 167,
+    "REJECT": 3
+  },
+  "physical_observations": 1291,
+  "physical_steps": 1118,
+  "jflap_transitions": 382117,
+  "jflap_sha256": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+  "model_sha256": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9"
+}

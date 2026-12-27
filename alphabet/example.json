@@ -1,0 +1,15 @@
+{
+  "alphabet": ["α", "β", "□", "X", "fin de palabra"],
+  "blank": "□",
+  "states": ["inicio", "izquierda", "vuelta", "marca", "derecha", "acepta"],
+  "start": "inicio",
+  "finals": ["acepta"],
+  "rules": [
+    ["inicio", "α", "X", "L", "izquierda"],
+    ["izquierda", "□", "β", "R", "vuelta"],
+    ["vuelta", "X", "□", "R", "marca"],
+    ["marca", "fin de palabra", "α", "R", "derecha"],
+    ["derecha", "□", "X", "S", "acepta"]
+  ],
+  "word": ["α", "fin de palabra"]
+}
