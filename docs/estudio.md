@@ -1,5 +1,7 @@
 # Estudio piloto para el paper 2
 
+Este documento conserva el plan y los resultados del piloto inicial. Se completaron después la [prueba de preservación](../proof/README.md), la [comparación de tres intérpretes](../comparison/README.md) y la [observación de las configuraciones intermedias](../observables/README.md). Aún se necesita una réplica independiente con programas reservados y otras clases de error.
+
 **Título de trabajo**
 
 *When Correct Outputs Hide Incorrect Simulations: Differential Testing of Turing Machine Interpreters at Step Boundaries*

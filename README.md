@@ -6,6 +6,24 @@
 
 [Máquina JFLAP](model/mtu.jff) · [Diseño y argumento de corrección](docs/diseno.md) · [Estudio y resultados](docs/estudio.md) · [Antecedentes y autoría](docs/procedencia.md)
 
+## Resultados de la segunda etapa
+
+[Demostración matemática en PDF](proof/demostracion.pdf) · [Verificación en Lean](proof/README.md) · [Alfabetos finitos](alphabet/README.md) · [Comparación de tres intérpretes](comparison/README.md) · [Cintas y estados paso a paso](observables/README.md)
+
+La MTU conserva el mismo XML. Un compilador traduce cualquier alfabeto lógico finito de etiquetas Unicode a bloques físicos. Una etiqueta como `fin de palabra` ocupa una celda lógica. Se comprobaron 170 casos y 345 fronteras lógicas sin discrepancias. Para obtener la entrada de ejemplo, ejecutar `python alphabet/blocks.py alphabet/example.json` y pegar la cadena resultante en la cinta 1. El formato extendido está pensado para la simulación automática.
+
+Se ejecutaron en JFLAP 7.1 las tres implementaciones sobre 19 máquinas fuente y 877 pares de máquina y palabra con L/R. Coincidieron con la referencia en los 877 veredictos y las 2 210 configuraciones observadas por modelo.
+
+| Intérprete | Cintas | Transiciones totales | Mediana por caso |
+| --- | ---: | ---: | ---: |
+| Prototipo del estudio | 4 | 120 896 | 96 |
+| Revisión de Rico Espluga | 4 | 482 156 | 492 |
+| CS 154 | 1 | 4 170 464 | 3 998 |
+
+Además se compararon 32 pares con S. CS 154 necesitó una traducción a R y L. Se alinearon sus pasos auxiliares y se obtuvieron 64 configuraciones de la máquina fuente por intérprete, todas coincidentes. El recuento de transiciones depende del formato, del alfabeto, del número de cintas y del programa. No mide velocidad en segundos. El control negativo de una escritura incorrecta seguida de restauración produjo el mismo veredicto y la misma cinta final en los tres modelos. El seguimiento intermedio localizó el fallo en el primer paso en los tres.
+
+La prueba matemática cubre las fases del XML y la compilación por bloques para entradas bien formadas. Lean 4.12 comprueba las proposiciones abstractas de simulación y geometría de bloques. Un cotejo independiente examinó las 18 000 combinaciones locales de fase y símbolos en el XML. La fórmula exacta de coste del prototipo coincidió con 3 745 conteos observados en conjuntos parcialmente solapados. La implementación de Java y el compilador Python quedan fuera de la prueba mecanizada.
+
 ## Un fallo que desaparece
 
 La entrada es `0`. En el primer paso el programa debe escribir `1` sin moverse. En el siguiente escribe `0` y acepta. Una variante experimental del intérprete escribe equivocadamente `0` en el primer paso.
@@ -50,4 +68,4 @@ La [referencia](tools/machine.py) ejecuta la función de transición directament
 
 En la ejecución de referencia hubo **759 casos y 2 491 observaciones sin discrepancias**. Se detuvieron 744 ejecuciones. Las otras 15 aportan prefijos de 20 pasos y quedan inconclusas. En las 511 palabras de la lámina, la máquina aceptó 247 y se detuvo sin aceptar en 264. Hay además 13 014 ejecuciones con fallos inyectados y resultados separados por familia. Ver [resumen](results/summary.json).
 
-La evidencia es exploratoria. Se necesita una evaluación independiente en más intérpretes antes de defender una contribución general. No se ha enviado el artículo. El repositorio contiene código nuevo, ejemplos y datos experimentales. Se excluyeron expedientes, entregas, transcripciones y binarios de terceros.
+La sección anterior describe el piloto inicial. Sus casos se reutilizan parcialmente en la segunda etapa. No se han sumado como muestras nuevas. Queda pendiente una réplica externa con programas reservados y más clases de defecto, además de la revisión bibliográfica y científica. No se ha enviado el artículo. Se excluyeron expedientes, entregas, transcripciones, enlaces privados de Classroom y binarios de terceros.

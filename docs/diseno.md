@@ -1,5 +1,7 @@
 # Intérprete de cuatro cintas
 
+Este documento explica el núcleo físico. La [demostración completa en papel](../proof/demostracion.pdf) sustituye al bosquejo inicial. La [extensión por bloques](../alphabet/README.md) permite alfabetos lógicos finitos sin cambiar el JFF. La [comparación experimental posterior](../comparison/README.md) contrasta la revisión de Rico Espluga y CS 154 con el prototipo.
+
 ## Alcance y diferencias
 
 Se conservan el objetivo de simular una MT determinista de una cinta y el entorno JFLAP 7.1 de la experiencia docente. La máquina generada tiene 20 estados y 100 transiciones. Es un rediseño con formato propio. No es un parche binario ni un lector directo de cadenas de Copstein y Melo.
@@ -13,7 +15,7 @@ Se conservan el objetivo de simular una MT determinista de una cinta y el entorn
 | Cuarta cinta | Apoyo a la reescritura | Registro de movimientos para el cotejo |
 | Comprobación | La práctica informa veredictos, cintas finales y coste | Estado, cabeza, celdas, fase y movimientos en cada paso simulado |
 
-Es una comparación de especificaciones. Esta evaluación no ejecuta ni redistribuye el código de la práctica. El alfabeto fijo y el espacio de la traza son costes de la decisión de diseño. Los recuentos de estados o micropasos de distintas codificaciones no demuestran superioridad.
+La tabla compara especificaciones. Para el experimento posterior se ejecutó el JFF de la práctica como dependencia externa sin redistribuirlo. El alfabeto físico fijo y el espacio de la traza son costes de la decisión de diseño. Los recuentos de estados o micropasos de distintas codificaciones no demuestran superioridad.
 
 ## Contrato de entrada
 
