@@ -1,0 +1,151 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=24mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{17375A}
+\definecolor{accent}{HTML}{08665F}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=ink,pdftitle={Preservación semántica y coste exacto de una MTU de cuatro cintas}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink}\sffamily TEORÍA DE LA COMPUTACIÓN \enspace / \enspace MTU}
+\fancyhead[R]{\small\color{accent}\sffamily NOTA TÉCNICA 02}
+\fancyfoot[L]{\footnotesize\color{ink}\sffamily Gabriel Hurtado Avilés \enspace $\cdot$ \enspace ESCOM, IPN}
+\fancyfoot[R]{\small\color{ink}\sffamily \thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.13}
+\raggedbottom
+\newcommand{\topic}[1]{\par{\large\bfseries\sffamily\color{ink}#1}\par}
+\newcommand{\partitle}[1]{\par{\bfseries\color{accent}#1}\quad}
+\newcommand{\state}[1]{\texttt{#1}}
+\newcommand{\blank}{\square}
+\newcommand{\done}{\hfill$\blacksquare$}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\Rdy}{\mathsf{READY}}
+\newcommand{\Acc}{\mathsf{ACCEPT}}
+\newcommand{\Rej}{\mathsf{REJECT}}
+\newcommand{\suf}[1]{\ensuremath{\mathsf{#1}}}
+\begin{document}
+{\LARGE\bfseries\sffamily\color{ink} Preservación semántica y coste exacto\\[3pt] de una MTU de cuatro cintas\par}
+{\small\color{accent}\sffamily Gabriel Hurtado Avilés \enspace / \enspace Documento de trabajo para revisión \enspace / \enspace Paper 2\par}
+\medskip
+\topic{1. Enunciado y dominio}
+Sea $M=(Q,\Gamma,\blank,q_0,F,\delta)$ una máquina determinista de una cinta bidireccional, con $Q$ y $\Gamma$ finitos no vacíos. La transición es una función parcial
+\[
+ \delta:(Q\setminus F)\times\Gamma \rightharpoonup
+             \Gamma\times\{L,R,S\}\times Q .
+\]
+Escribimos $v(L)=-1$, $v(S)=0$, $v(R)=1$. Una configuración es $(q,T,h,\tau)$, con cinta $T:\mathbb Z\to\Gamma$ de soporte no blanco finito, cabeza $h\in\mathbb Z$ e historial $\tau$ de movimientos. Si $\delta(q,T(h))=(y,d,t)$, el sucesor es
+\[
+  (t,T[h\gets y],h+v(d),\tau d).
+\]
+La máquina acepta al entrar en $F$, incluso al inicio. Sin regla en estado no final se detiene sin aceptar. No se exige consumir toda la palabra. Inicialmente la cabeza está en cero, $\tau=\epsilon$ y la palabra $w\in(\Gamma\setminus\{\blank\})^*$ ocupa $0,\ldots,|w|-1$.
+
+\partitle{Teorema principal.}
+Existe una traducción efectiva $E$ al programa de la máquina fija $U$ de \state{model/mtu.jff} tal que, en las fronteras lógicas identificadas más adelante, la proyección de la ejecución de $U(E(M,w))$ reproduce la de $M(w)$. Se preservan el estado, la cinta, la posición de la cabeza, los movimientos, la aceptación, la parada sin aceptación y la divergencia. El enunciado abarca cualquier alfabeto finito bajo el contrato anterior.
+
+\partitle{Hipótesis de interpretación.}
+Se toma el XML plano de cuatro cintas con la semántica local descrita en \state{proof/checker.md}. Un campo vacío representa blanco y \verb|~| significa lectura libre o conservación del símbolo, según el campo. Una transición escribe en las cuatro celdas y luego mueve sus cabezas. Se usan cintas sin límites de recursos. La traducción provee programas bien formados. No se atribuye significado a cadenas manipuladas, ni un veredicto a un agotamiento de memoria o tiempo.
+
+\partitle{Estrategia.}
+Primero demostramos la simulación de una máquina física $P$ de alfabeto fijo $\Sigma=\{0,1,X,\blank\}$. Después construimos $P=C(M)$ por bloques. Para máquinas ya admitidas se puede omitir la compilación. La prueba distingue \emph{paso lógico} de $M$, \emph{paso físico} de $P$ y \emph{micropaso} de $U$. Cada micropaso cuenta una transición completa de la MTU, cualquiera que sea el número de cabezas que se muevan.
+
+\newpage
+\topic{2. Programa, invariante y búsqueda de una regla}
+Sea $n=|Q_P|$, $a=\max(1,\lceil\log_2 n\rceil)$ y $u(q)$ el índice binario de $q$ en la enumeración del programa con exactamente $a$ bits. Es inyectivo porque los índices van de 0 a $n-1<2^a$. Sea $f(q)=\suf{A}$ si $q$ es final y $\suf{N}$ en otro caso. Escribimos $\widehat{\blank}=\suf{B}$ y $\widehat{x}=x$ en los otros tres símbolos. Para cada regla $(q,x)\mapsto(y,d,t)$ se forma el registro
+\[
+ \rho=\suf{r}\,u(q)\,\suf{c}\,\widehat{x}\,\widehat{y}\,d\,u(t)\,f(t),
+ \qquad \ell=|\rho|=2a+6.
+\]
+C1 recibe $\suf{i}\,w_P\,\suf{p}\,u(q_0)\,f(q_0)\,\rho_1\cdots\rho_r\,\suf{e}$, con la palabra física $w_P$ de longitud $m$. C2--C4 empiezan en blanco. Los índices de reglas comienzan en 1. Ninguna regla sale de un estado final.
+
+\partitle{Relación $\mathcal R$.}
+En $\Rdy$ y $\Acc$, C1 está intacta. En $\Rdy$ su cursor apunta al primer registro o a \suf{e} si no hay reglas. La celda física 1 de C2 es la celda simulada 0. C2 contiene $T(j)$ en $1+j$ para todo entero $j$ y su cursor está en $1+h$. C3 contiene exclusivamente $u(q)$ con la cabeza en el primer bit. C4 contiene $\tau$ y apunta a la primera celda posterior. La fase es $\Acc$ exactamente para $q\in F_P$. La fase adicional $\Rej$ conserva esos datos de $\Rdy$ y deja C1 sobre \suf{e}. Las posiciones de C1 fuera de $\Rdy$ no forman parte de la proyección.
+
+\partitle{Lema 1. Inicialización.}
+\state{INIT} coloca una marca en la posición 0 de C2. Tras copiar $j$ símbolos, el prefijo de $w_P$ de tamaño $j$ ocupa las posiciones $1,\ldots,j$ y la cabeza apunta a $j+1$. Se cumple para $j=0$ y \state{COPY} preserva la afirmación al incrementar $j$. Al leer \suf{p}, C2 retrocede una posición. \state{HOME} recorre exactamente $m$ símbolos, borra la marca y vuelve a la posición 1, incluso si $m=0$. \state{LOAD} copia $a$ bits en C3. La bandera deja C3 sobre el último bit. El reinicio correspondiente recorre $a$ bits y vuelve desde el blanco izquierdo al primero. Se obtiene $\mathcal R$ para la configuración inicial en $2m+2a+5$ micropasos.\done
+
+\partitle{Lema 2. Búsqueda.}
+En $\Rdy$ o \state{NEXT}, al comenzar el registro $j$, todas las reglas anteriores han sido descartadas, C3 apunta a su primer bit y C2--C4 conservan sus contenidos. Tras $k$ coincidencias, \state{MATCH} mantiene ambas cabezas sobre el siguiente bit. Si difieren en la posición $p$, C3 retrocede y quedan $p-1$ bits a su izquierda incluyendo la posición actual. \state{SKIP} avanza hasta consumir la bandera, única A/N restante en el registro. \state{REWIND} consume $p-1$ bits y el blanco izquierdo. Si coinciden los $a$ bits, el separador \suf{c} deja C3 en el último bit y \state{READ} comprueba C2. Una lectura desigual equivale a $p=a+1$. En ambos descartes se restablece el invariante para $j+1$ con coste $\ell+p$. Por inducción se selecciona la primera clave igual o se alcanza \suf{e}. La selección es única por determinismo. En \suf{e} un solo micropaso lleva a $\Rej$.\done
+
+\newpage
+\topic{3. Actualización, progreso y fórmula exacta de coste}
+\partitle{Lema 3. Regla elegida.}
+Si el registro $i$ coincide, \state{READ} ha situado C1 en el campo escrito y C3 sobre su último bit. \state{BACK} cruza los $a$ bits hacia la izquierda y avanza uno desde el blanco. \state{WRITE} sustituye exclusivamente $T(h)$ por $y$. \state{MOVE} desplaza C2 según $v(d)$ y agrega $d$ en la primera posición libre de C4. Un desplazamiento más allá de cualquier extremo escrito expone un blanco. No induce aceptación.
+
+Después de $k$ pasos de \state{UPDATE}, C3 contiene los primeros $k$ bits de $u(t)$ y los $a-k$ últimos de $u(q)$. Esta propiedad es cierta al inicio y se preserva al sobrescribir un bit. Al terminar, la igualdad de anchos excluye residuos del estado anterior. Si $f(t)=\suf{A}$ se rebobina C3 y se acepta. Con $\suf{N}$, \state{RETURN} retrocede sobre el prefijo de la tabla hasta \suf{p}, \state{HEADER} salta el estado inicial y su bandera necesariamente N, y se rebobina C3. La bandera inicial es N porque si hubiese sido A el lema 1 habría terminado la ejecución. En los dos casos se restablece $\mathcal R$ para el sucesor de $P$.\done
+
+\partitle{Proposición 1. Preservación y reflexión.}
+El lema 1 establece la base. Si se cumple $\mathcal R$ tras $k$ pasos y la fase es $\Acc$, no hay salida. Si es $\Rdy$, los lemas 2 y 3 producen el único sucesor de $P$ o su rechazo sin transición adicional de $P$. Los bucles de cada fase consumen un prefijo, un ancho de código o una distancia a un delimitador finitos. Cada descarte reduce la cantidad de registros restantes. Por tanto, no hay divergencia interna ni una segunda frontera espuria. Induciendo sobre $k$ se obtiene la misma sucesión proyectada. Cada paso de $P$ requiere un número positivo y finito de micropasos. Por ello una ejecución infinita de $P$ produce una infinita de $U$ y, recíprocamente, una ejecución infinita de $U$ no puede contener solo una cantidad finita de pasos de $P$.\done
+
+\partitle{Proposición 2. Coste exacto.}
+Para cada registro descartado $j$ sea $p_j$ la primera diferencia de estado, numerada desde 1, o $a+1$ si solo difiere el símbolo. Sea $D_i=\sum_{j<i}(\ell+p_j)$. El incremento desde $\Rdy$ hasta la próxima frontera es
+\[
+ \Delta =
+ \begin{cases}
+   D_{r+1}+1 & \text{si no existe regla,}\\
+   D_i+4a+8 & \text{si la regla }i\text{ lleva a un final,}\\
+   D_i+6a+10+i\ell & \text{si la regla }i\text{ permite continuar.}
+ \end{cases}
+\]
+Hasta consumir la bandera de destino, la regla elegida cuesta $(a+3)+(a+1)+2+a+1=3a+7$. El reinicio de C3 cuesta $a+1$. Solo en la rama N se añaden $a+i\ell+1$ para el regreso y $a+1$ para la cabecera. Los descartes y el rechazo siguen del lema 2. Sumando la inicialización y cada incremento, incluido el rechazo si procede, se obtiene el total. La escritura local es constante pero buscar la regla cuesta a lo sumo $O((r+1)(a+1))$ por paso. C4 crece una celda por paso físico.\done
+
+\partitle{Ejemplo III-225.}
+Con $w_P=0101$, $a=2$ y $\ell=10$, se emplean 17 micropasos al iniciar. La primera regla cuesta 32. Al buscar la tercera se descartan dos con costes 12 y 13, y la regla final cuesta 16. El total es $17+32+12+13+16=90$.
+
+\newpage
+\topic{4. Extensión a cualquier alfabeto finito}
+Sea $b=\max(1,\lceil\log_2|\Gamma|\rceil)$. Sea $g(\blank)=\blank^b$ y para cada otro símbolo asígnese un índice distinto en $1,\ldots,|\Gamma|-1$ con su representación binaria de ancho $b$. El blanco es un bloque de celdas blancas físicas, no una cadena de ceros. Los códigos son distintos y todos caben. Las etiquetas Unicode son nombres de símbolos atómicos. Se comparan como cadenas exactas y no por apariencia tipográfica.
+
+\partitle{Lema 4. Representación de la cinta.}
+Para cada entero $j$ y $0\le k<b$, la cinta física $V$ se define por
+\[
+ V(bj+k)=g(T(j))_k.
+\]
+La división euclídea por $b>0$ da una única pareja $(j,k)$ incluso a la izquierda del origen. La representación es total, conserva soporte finito y permite recuperar $T$ por inyectividad. Cambiar el bloque $h$ por $g(y)$ modifica exactamente la representación de $T[h\gets y]$, ya que los intervalos de bloques distintos son disjuntos. Al comenzar un paso lógico, el estado físico es $Q_q$ y la cabeza se halla en $bh$.\done
+
+\partitle{Lema 5. Compilación de una transición.}
+Para un estado no final, el árbol de lectura tiene un camino por cada código válido. Tras leer $k<b$ celdas, la cabeza ocupa $bh+k$, se conoce el prefijo de longitud $k$ y la cinta sigue intacta. En la última lectura S deja la cabeza en $bh+b-1$. El prefijo completo identifica un único símbolo. Compartir los prefijos no introduce dos opciones para una misma clave.
+
+Si falta la regla, la última lectura lleva a $D_q$ sin salidas. La MTU produce $\Rej$ al agotar la búsqueda desde ese estado. Se recuperan $q$ y $h=\lfloor(bh+b-1)/b\rfloor$. La lectura no añade un paso lógico ni modifica la cinta.
+
+Si hay una regla, se escriben $b$ símbolos de derecha a izquierda. Tras $k$ escrituras, el sufijo de longitud $k$ ya es el de $g(y)$, y el prefijo restante conserva el código leído. Por tanto la siguiente lectura esperada siempre está habilitada. La última escritura usa S y deja la cabeza en $bh$. Si $d=S$, ya se entra en $Q_t$. En otro caso exactamente $b$ desplazamientos que conservan los datos llevan a $b(h+v(d))$. El último entra en $Q_t$. Los únicos estados finales físicos son los $Q_t$ con $t\in F$. No hay entrada prematura a un final ni un bucle auxiliar.\done
+
+\partitle{Conclusión del teorema.}
+Inicialmente $V$ es la concatenación de códigos de la entrada con blancos a ambos lados. Un estado inicial final acepta sin leer. Por los lemas 4 y 5 cada paso lógico consume $2b$ pasos físicos si permanece, $3b$ si se mueve y una falta de regla consume $b$ lecturas antes del rechazo. Se recupera el movimiento de cada segmento observando $R^{b-1}S\,L^{b-1}S$ y, si procede, el sufijo $L^b$ o $R^b$. La proyección elimina los estados internos. Componiendo con la proposición 1 se preservan y reflejan todas las ejecuciones indicadas en la página 1, incluidas las infinitas. Esto prueba el teorema.\done
+
+\newpage
+\topic{5. Qué se ha verificado y cómo se contrasta la prueba}
+
+\partitle{Capa matemática.}
+Las páginas anteriores dan el argumento para toda entrada bien formada de la clase definida. La relación entre fases y micropasos se razona a mano. Los artefactos siguientes permiten verificar por separado partes de la demostración y detectar desviaciones en la implementación.
+
+\partitle{Capa mecanizada.}
+\state{Simulation.lean} demuestra por inducción sobre la tabla la correspondencia entre selección directa y búsqueda por bits, suponiendo un código de estados inyectivo. Prueba la igualdad de las configuraciones codificadas después de cualquier prefijo, la igualdad de veredictos en cada instante y la equivalencia de existencia de prefijos de todas las longitudes. \state{Blocks.lean} trata los índices enteros, la lectura de bloques, la conservación del blanco, el desplazamiento y la escritura de derecha a izquierda. Lean verifica estas proposiciones en sus modelos abstractos. La derivación completa desde el código Python y el XML hasta esos modelos y el comportamiento interno de Java no están formalizados en Lean.
+
+\partitle{Capa local del XML.}
+\state{check\_xml.py} lee el archivo sin importar el generador. Compara cada combinación de fase y símbolos con una especificación independiente de las acciones locales. Se verifican $20\cdot15\cdot5\cdot3\cdot4=18\,000$ contextos tipados. En $6\,838$ hay una acción y en $11\,162$ no existe. No hay solapes. Las 54 alteraciones de escritura y movimiento se distinguen estáticamente. El recuento incluye lecturas inalcanzables. La comprobación de una tabla finita se complementa con el argumento inductivo sobre cintas y programas no acotados.
+
+\partitle{Capa experimental.}
+\state{cost.py} predice el número acumulado de micropasos desde el programa inicial sin ejecutar el XML. Las tres series siguientes coinciden exactamente con los puntos de control medidos mediante JFLAP 7.1.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Serie & Ejecuciones & Puntos contrastados & Micropasos acumulados \\
+\midrule
+Piloto de conformidad & 759 & 2\,491 & 136\,629\\
+Compilación por bloques & 170 & 345 & 382\,117\\
+Comparación de intérpretes & 909 & 909 & 122\,616\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Los experimentos se solapan. En la primera fila se cuentan también 15 prefijos inconclusos. La tercera incluye 877 pares L/R y 32 pares con S. Solo se aplica la fórmula al intérprete de este proyecto. Los registros no son muestras estadísticas independientes.
+
+\partitle{Procedencia.}
+El estudio se originó en el curso de Teoría de la Computación de Gabriel Hurtado Avilés. Se reconocen el modelo de Copstein y Melo, el de CS 154, la revisión de Juan Diego Rico Espluga y la participación del alumnado. Consulte en el repositorio privado \state{docs/procedencia.md} las contribuciones, las fuentes y el uso de asistencia de IA para esta nota, el software y la formalización. Antes del envío quedan la revisión científica humana y la validación externa.
+
+\end{document}
