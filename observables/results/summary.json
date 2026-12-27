@@ -1,0 +1,80 @@
+{
+  "native": {
+    "trace": {
+      "runs": 877,
+      "views": 2210,
+      "different_views": 0,
+      "source_views": 2210,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    },
+    "rico": {
+      "runs": 877,
+      "views": 2210,
+      "different_views": 0,
+      "source_views": 2210,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    },
+    "cs154": {
+      "runs": 877,
+      "views": 2210,
+      "different_views": 0,
+      "source_views": 2210,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    }
+  },
+  "stay": {
+    "trace": {
+      "runs": 32,
+      "views": 64,
+      "different_views": 0,
+      "source_views": 64,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    },
+    "rico": {
+      "runs": 32,
+      "views": 64,
+      "different_views": 0,
+      "source_views": 64,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    },
+    "cs154": {
+      "runs": 32,
+      "views": 96,
+      "different_views": 0,
+      "source_views": 64,
+      "source_diff_views": 0,
+      "different_terminals": 0
+    }
+  },
+  "control": {
+    "trace": {
+      "runs": 2,
+      "views": 6,
+      "different_views": 1,
+      "source_views": 6,
+      "source_diff_views": 1,
+      "different_terminals": 0
+    },
+    "rico": {
+      "runs": 2,
+      "views": 6,
+      "different_views": 1,
+      "source_views": 6,
+      "source_diff_views": 1,
+      "different_terminals": 0
+    },
+    "cs154": {
+      "runs": 2,
+      "views": 10,
+      "different_views": 3,
+      "source_views": 6,
+      "source_diff_views": 1,
+      "different_terminals": 0
+    }
+  }
+}
