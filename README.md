@@ -8,6 +8,8 @@
 
 ## Resultados de la segunda etapa
 
+[Borrador de métodos, resultados y limitaciones para el manuscrito en inglés](docs/manuscript-results.md)
+
 [Demostración matemática en PDF](proof/demostracion.pdf) · [Verificación en Lean](proof/README.md) · [Alfabetos finitos](alphabet/README.md) · [Comparación de tres intérpretes](comparison/README.md) · [Cintas y estados paso a paso](observables/README.md)
 
 La MTU conserva el mismo XML. Un compilador traduce cualquier alfabeto lógico finito de etiquetas Unicode a bloques físicos. Una etiqueta como `fin de palabra` ocupa una celda lógica. Se comprobaron 170 casos y 345 fronteras lógicas sin discrepancias. Para obtener la entrada de ejemplo, ejecutar `python alphabet/blocks.py alphabet/example.json` y pegar la cadena resultante en la cinta 1. El formato extendido está pensado para la simulación automática.
