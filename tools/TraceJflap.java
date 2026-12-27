@@ -13,7 +13,9 @@ import java.util.StringJoiner;
 
 /** Lector de configuraciones de la MTU en JFLAP 7.1. Requiere Java 21. */
 public class TraceJflap {
-    static final int MAX_STEPS = 20, MAX_MICRO = 100_000;
+    // Un paso lógico puede requerir varios pasos físicos cuando se compilan bloques.
+    static final int MAX_STEPS = Integer.getInteger("mtu.steps", 20);
+    static final int MAX_MICRO = Integer.getInteger("mtu.micro", 100_000);
 
     static void check(boolean ok, String message) {
         if (!ok) throw new IllegalStateException(message);
@@ -136,6 +138,7 @@ public class TraceJflap {
     }
 
     public static void main(String[] args) throws Exception {
+        check(MAX_STEPS > 0 && MAX_MICRO > 0, "Las cotas deben ser positivas");
         if (args.length != 2) throw new IllegalArgumentException("Uso: TraceJflap.java modelo.jff casos.tsv");
         System.setProperty("java.awt.headless", "true");
         System.out.println("id\tstep\tphase\tstate\thead\tdata\ttrace\tmicro");
