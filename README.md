@@ -6,6 +6,14 @@
 
 [Máquina JFLAP](model/mtu.jff) · [Diseño y argumento de corrección](docs/diseno.md) · [Estudio y resultados](docs/estudio.md) · [Antecedentes y autoría](docs/procedencia.md)
 
+## Tercera etapa · ¿Qué se pierde al mirar solo el resultado final?
+
+[Programas externos y experimentos](replication/README.md) · [Cobertura de las mutaciones](replication/coverage/README.md) · [Caso real de palíndromos](source_case/README.md) · [Lema de coste](replication/cost_hypothesis.md) · [Revisión de 19 trabajos](literature/README.md) · [Nuevas secciones en inglés](docs/external-results.md)
+
+Se evaluaron 36 programas anteriores al proyecto con 82 variantes del intérprete propio en JFLAP 7.1. En 5 966 de los 6 806 pares ambas ejecuciones terminaron. Al comparar las configuraciones intermedias se distinguieron **20 pares adicionales** respecto del último registro completo. Los 20 se concentran en un programa. Ambos observadores detectaron 47 variantes distintas. La [tabla de palíndromos estudiada](source_case/README.md) tenía dos contraejemplos mínimos. Los 20 casos adicionales se conservaron al cambiar una regla para corregirla.
+
+El alcance de cada observación queda especialmente claro en 12 ejecuciones de concatenación. Una alteración cambió el estado físico durante la búsqueda y mantuvo todas las configuraciones lógicas. Se predijo y verificó una diferencia de 56 transiciones de JFLAP por cada selección anticipada de una regla con la misma acción.
+
 ## Resultados de la segunda etapa
 
 [Borrador de métodos, resultados y limitaciones para el manuscrito en inglés](docs/manuscript-results.md)
@@ -70,4 +78,4 @@ La [referencia](tools/machine.py) ejecuta la función de transición directament
 
 En la ejecución de referencia hubo **759 casos y 2 491 observaciones sin discrepancias**. Se detuvieron 744 ejecuciones. Las otras 15 aportan prefijos de 20 pasos y quedan inconclusas. En las 511 palabras de la lámina, la máquina aceptó 247 y se detuvo sin aceptar en 264. Hay además 13 014 ejecuciones con fallos inyectados y resultados separados por familia. Ver [resumen](results/summary.json).
 
-La sección anterior describe el piloto inicial. Sus casos se reutilizan parcialmente en la segunda etapa. No se han sumado como muestras nuevas. Queda pendiente una réplica externa con programas reservados y más clases de defecto, además de la revisión bibliográfica y científica. No se ha enviado el artículo. Se excluyeron expedientes, entregas, transcripciones, enlaces privados de Classroom y binarios de terceros.
+La sección anterior describe el piloto inicial. Sus casos se reutilizan parcialmente en la segunda etapa. No se han sumado como muestras nuevas. La tercera etapa amplía los programas y las clases de defecto e incluye una revisión dirigida. Quedan pendientes una réplica por otro equipo y la evaluación de mutaciones comparables en otra arquitectura. No se ha enviado el artículo. Se excluyeron expedientes, entregas, transcripciones, enlaces privados de Classroom y binarios de terceros.

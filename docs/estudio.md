@@ -1,6 +1,6 @@
 # Estudio piloto para el paper 2
 
-Este documento conserva el plan y los resultados del piloto inicial. Se completaron después la [prueba de preservación](../proof/README.md), la [comparación de tres intérpretes](../comparison/README.md) y la [observación de las configuraciones intermedias](../observables/README.md). Aún se necesita una réplica independiente con programas reservados y otras clases de error.
+Este documento conserva el plan y los resultados del piloto inicial. Se completaron después la [prueba de preservación](../proof/README.md), la [comparación de tres intérpretes](../comparison/README.md) y la [observación de las configuraciones intermedias](../observables/README.md). La [etapa con programas externos](../replication/README.md) conserva las 54 variantes y añade 28 en otras cuatro fases. El equipo que realizó la réplica es el mismo.
 
 **Título de trabajo**
 
