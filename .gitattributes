@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.jff text eol=lf
+*.tsv text eol=lf
+*.tsv whitespace=-blank-at-eol

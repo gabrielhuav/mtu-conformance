@@ -1,0 +1,1689 @@
+<?xml version='1.0' encoding='utf-8'?>
+<structure>
+  <type>turing</type>
+  <tapes>4</tapes>
+  <automaton>
+    <state id="0" name="INIT">
+      <x>65</x>
+      <y>70</y>
+      <initial />
+    </state>
+    <state id="1" name="COPY">
+      <x>215</x>
+      <y>70</y>
+    </state>
+    <state id="2" name="HOME">
+      <x>365</x>
+      <y>70</y>
+    </state>
+    <state id="3" name="LOAD">
+      <x>510</x>
+      <y>70</y>
+    </state>
+    <state id="4" name="RESET_N">
+      <x>750</x>
+      <y>110</y>
+    </state>
+    <state id="5" name="RESET_A">
+      <x>530</x>
+      <y>260</y>
+    </state>
+    <state id="6" name="READY">
+      <x>930</x>
+      <y>110</y>
+    </state>
+    <state id="7" name="ACCEPT">
+      <x>690</x>
+      <y>260</y>
+      <final />
+    </state>
+    <state id="8" name="REJECT">
+      <x>1110</x>
+      <y>230</y>
+    </state>
+    <state id="9" name="MATCH">
+      <x>930</x>
+      <y>400</y>
+    </state>
+    <state id="10" name="SKIP">
+      <x>1210</x>
+      <y>400</y>
+    </state>
+    <state id="11" name="REWIND">
+      <x>1210</x>
+      <y>600</y>
+    </state>
+    <state id="12" name="NEXT">
+      <x>1060</x>
+      <y>600</y>
+    </state>
+    <state id="13" name="READ">
+      <x>730</x>
+      <y>400</y>
+    </state>
+    <state id="14" name="BACK">
+      <x>550</x>
+      <y>400</y>
+    </state>
+    <state id="15" name="WRITE">
+      <x>370</x>
+      <y>400</y>
+    </state>
+    <state id="16" name="MOVE">
+      <x>180</x>
+      <y>400</y>
+    </state>
+    <state id="17" name="UPDATE">
+      <x>180</x>
+      <y>250</y>
+    </state>
+    <state id="18" name="RETURN">
+      <x>360</x>
+      <y>250</y>
+    </state>
+    <state id="19" name="HEADER">
+      <x>365</x>
+      <y>160</y>
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read tape="1">i</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">m</write>
+      <move tape="2">R</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4" />
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">0</write>
+      <move tape="2">R</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">0</read>
+      <write tape="2">~</write>
+      <move tape="2">L</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">1</write>
+      <move tape="2">R</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">1</read>
+      <write tape="2">~</write>
+      <move tape="2">L</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">X</write>
+      <move tape="2">R</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">X</read>
+      <write tape="2">~</write>
+      <move tape="2">L</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read tape="1">p</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">~</write>
+      <move tape="2">L</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>3</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">m</read>
+      <write tape="2" />
+      <move tape="2">R</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">0</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">1</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>4</to>
+      <read tape="1">N</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>4</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>4</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>6</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>5</to>
+      <read tape="1">A</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>5</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>5</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>7</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>6</from>
+      <to>9</to>
+      <read tape="1">r</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>6</from>
+      <to>8</to>
+      <read tape="1">e</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>12</from>
+      <to>9</to>
+      <read tape="1">r</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>12</from>
+      <to>8</to>
+      <read tape="1">e</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>9</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>10</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>10</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>9</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>9</from>
+      <to>13</to>
+      <read tape="1">c</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>14</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>14</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>14</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>10</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>13</from>
+      <to>14</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">c</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">L</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">R</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>10</to>
+      <read tape="1">S</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>11</to>
+      <read tape="1">A</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>10</from>
+      <to>11</to>
+      <read tape="1">N</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>11</from>
+      <to>11</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>14</from>
+      <to>14</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>11</from>
+      <to>11</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>14</from>
+      <to>14</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>11</from>
+      <to>12</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>14</from>
+      <to>15</to>
+      <read tape="1">~</read>
+      <write tape="1">~</write>
+      <move tape="1">S</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">0</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">0</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">0</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">0</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">1</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">1</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">1</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">1</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2">X</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2">X</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2">X</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2">X</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">0</read>
+      <write tape="2" />
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">1</read>
+      <write tape="2" />
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">X</read>
+      <write tape="2" />
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>15</from>
+      <to>16</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2" />
+      <write tape="2" />
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>16</from>
+      <to>17</to>
+      <read tape="1">L</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">L</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4" />
+      <write tape="4">L</write>
+      <move tape="4">R</move>
+    </transition>
+    <transition>
+      <from>16</from>
+      <to>17</to>
+      <read tape="1">R</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">R</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4" />
+      <write tape="4">R</write>
+      <move tape="4">R</move>
+    </transition>
+    <transition>
+      <from>16</from>
+      <to>17</to>
+      <read tape="1">S</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4" />
+      <write tape="4">S</write>
+      <move tape="4">R</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>17</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">0</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>17</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">0</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>17</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">0</read>
+      <write tape="3">1</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>17</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">1</read>
+      <write tape="3">1</write>
+      <move tape="3">R</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>5</to>
+      <read tape="1">A</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>17</from>
+      <to>18</to>
+      <read tape="1">N</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3" />
+      <write tape="3">~</write>
+      <move tape="3">L</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">r</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">c</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">X</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">B</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">L</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">R</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">S</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">A</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>18</to>
+      <read tape="1">N</read>
+      <write tape="1">~</write>
+      <move tape="1">L</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>18</from>
+      <to>19</to>
+      <read tape="1">p</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>19</from>
+      <to>19</to>
+      <read tape="1">0</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>19</from>
+      <to>19</to>
+      <read tape="1">1</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+    <transition>
+      <from>19</from>
+      <to>4</to>
+      <read tape="1">N</read>
+      <write tape="1">~</write>
+      <move tape="1">R</move>
+      <read tape="2">~</read>
+      <write tape="2">~</write>
+      <move tape="2">S</move>
+      <read tape="3">~</read>
+      <write tape="3">~</write>
+      <move tape="3">S</move>
+      <read tape="4">~</read>
+      <write tape="4">~</write>
+      <move tape="4">S</move>
+    </transition>
+  </automaton>
+</structure>

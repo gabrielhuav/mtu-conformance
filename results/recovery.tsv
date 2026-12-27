@@ -1,0 +1,7 @@
+source	step	phase	state	head	data	trace
+direct	0	READY	00	0	0:0	
+direct	1	READY	01	0	0:1	S
+direct	2	ACCEPT	10	0	0:0	SS
+mutant	0	READY	00	0	0:0	
+mutant	1	READY	01	0	0:0	S
+mutant	2	ACCEPT	10	0	0:0	SS

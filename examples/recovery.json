@@ -1,0 +1,10 @@
+{
+  "states": ["start", "check", "halt"],
+  "start": "start",
+  "finals": ["halt"],
+  "rules": [
+    ["start", "0", "1", "S", "check"],
+    ["check", "1", "0", "S", "halt"],
+    ["check", "0", "0", "S", "halt"]
+  ]
+}

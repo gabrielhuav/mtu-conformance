@@ -1,0 +1,89 @@
+{
+  "seed": 731027,
+  "step_limit": 20,
+  "cases": 759,
+  "jflap_sha256": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+  "model_sha256": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+  "observations": 2491,
+  "divergences": 0,
+  "outcomes": {
+    "REJECT": 402,
+    "ACCEPT": 342,
+    "LIMIT": 15
+  },
+  "slide_225": {
+    "REJECT": 264,
+    "ACCEPT": 247
+  },
+  "mutants": {
+    "gen": {
+      "runs": 12096,
+      "paired_halts": 11256,
+      "excluded": 840,
+      "distinct_mutants_tested": 54,
+      "verdict": {
+        "pairs_detected": 89,
+        "mutants_detected": 25
+      },
+      "verdict_tape": {
+        "pairs_detected": 704,
+        "mutants_detected": 50
+      },
+      "terminal_all": {
+        "pairs_detected": 925,
+        "mutants_detected": 51
+      },
+      "stepwise": {
+        "pairs_detected": 925,
+        "mutants_detected": 51
+      },
+      "divergent_prefixes_excluded": 216
+    },
+    "mask": {
+      "runs": 864,
+      "paired_halts": 864,
+      "excluded": 0,
+      "distinct_mutants_tested": 54,
+      "verdict": {
+        "pairs_detected": 0,
+        "mutants_detected": 0
+      },
+      "verdict_tape": {
+        "pairs_detected": 66,
+        "mutants_detected": 38
+      },
+      "terminal_all": {
+        "pairs_detected": 68,
+        "mutants_detected": 38
+      },
+      "stepwise": {
+        "pairs_detected": 116,
+        "mutants_detected": 50
+      },
+      "divergent_prefixes_excluded": 0
+    },
+    "recovery": {
+      "runs": 54,
+      "paired_halts": 54,
+      "excluded": 0,
+      "distinct_mutants_tested": 54,
+      "verdict": {
+        "pairs_detected": 4,
+        "mutants_detected": 4
+      },
+      "verdict_tape": {
+        "pairs_detected": 7,
+        "mutants_detected": 7
+      },
+      "terminal_all": {
+        "pairs_detected": 7,
+        "mutants_detected": 7
+      },
+      "stepwise": {
+        "pairs_detected": 8,
+        "mutants_detected": 8
+      },
+      "divergent_prefixes_excluded": 0
+    }
+  }
+}
