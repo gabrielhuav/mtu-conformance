@@ -1,0 +1,364 @@
+{
+  "hashes": {
+    "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+    "trace": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+    "rico": "84603c60ae027fae9dfc357ec69cf77c8290c9d288591d76efc20efe146943b8",
+    "cs154": "e001862eea66ee153405fc6760b9375b22a7dff5dc34f56c3e3d29b956f47773",
+    "batch": "158cd76b366c6d55764a93fce4716fa8e1d07e79d28b8095bed4e58abfd6e7d0"
+  },
+  "seed": 941731,
+  "micro_limit": 500000,
+  "jflap_runs": 3720,
+  "cases": 909,
+  "controls": 52,
+  "control_label_mismatch": [
+    55,
+    56
+  ],
+  "control_oracle_mismatch": [],
+  "suites": {
+    "slide": {
+      "cases": 511,
+      "machines": 1,
+      "outcomes": {
+        "R": 264,
+        "A": 247
+      },
+      "direct_steps": 749,
+      "direct_steps_lr": 749,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 21982,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 53436,
+        "micro_median": 63,
+        "micro_max": 474
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 32983,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 219373,
+        "micro_median": 238,
+        "micro_max": 1553,
+        "micro_gt_trace": 511,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 38102,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 1738421,
+        "micro_median": 1272,
+        "micro_max": 12755,
+        "micro_gt_trace": 511,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "tour": {
+      "cases": 63,
+      "machines": 1,
+      "outcomes": {
+        "A": 63
+      },
+      "direct_steps": 219,
+      "direct_steps_lr": 219,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 2085,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 8499,
+        "micro_median": 91,
+        "micro_max": 355
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 3355,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 38373,
+        "micro_median": 477,
+        "micro_max": 1499,
+        "micro_gt_trace": 63,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 3550,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 293889,
+        "micro_median": 3149,
+        "micro_max": 12520,
+        "micro_gt_trace": 63,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "exact": {
+      "cases": 63,
+      "machines": 1,
+      "outcomes": {
+        "R": 59,
+        "A": 4
+      },
+      "direct_steps": 87,
+      "direct_steps_lr": 87,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 3156,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 8529,
+        "micro_median": 68,
+        "micro_max": 339
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 4930,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 29493,
+        "micro_median": 282,
+        "micro_max": 1195,
+        "micro_gt_trace": 63,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 5062,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 229306,
+        "micro_median": 1333,
+        "micro_max": 11319,
+        "micro_gt_trace": 63,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "acyclic": {
+      "cases": 240,
+      "machines": 16,
+      "outcomes": {
+        "R": 112,
+        "A": 128
+      },
+      "direct_steps": 278,
+      "direct_steps_lr": 278,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 26764,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 50432,
+        "micro_median": 148.5,
+        "micro_max": 1171
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 41456,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 194917,
+        "micro_median": 656.0,
+        "micro_max": 3015,
+        "micro_gt_trace": 240,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 40950,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 1908848,
+        "micro_median": 5068.5,
+        "micro_max": 37998,
+        "micro_gt_trace": 240,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "stay": {
+      "cases": 32,
+      "machines": 16,
+      "outcomes": {
+        "A": 16,
+        "R": 16
+      },
+      "direct_steps": 32,
+      "direct_steps_lr": 64,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 860,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 1720,
+        "micro_median": 53.0,
+        "micro_max": 71
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 1264,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 6572,
+        "micro_median": 189.5,
+        "micro_max": 328,
+        "micro_gt_trace": 32,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 5960,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 373020,
+        "micro_median": 10713.5,
+        "micro_max": 22945,
+        "micro_gt_trace": 32,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "native": {
+      "cases": 877,
+      "machines": 19,
+      "outcomes": {
+        "R": 435,
+        "A": 442
+      },
+      "direct_steps": 1333,
+      "direct_steps_lr": 1333,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 53987,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 120896,
+        "micro_median": 96,
+        "micro_max": 1171
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 82724,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 482156,
+        "micro_median": 492,
+        "micro_max": 3015,
+        "micro_gt_trace": 877,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 87664,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 4170464,
+        "micro_median": 3998,
+        "micro_max": 37998,
+        "micro_gt_trace": 877,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "native_positive": {
+      "cases": 520,
+      "machines": 19,
+      "outcomes": {
+        "R": 78,
+        "A": 442
+      },
+      "direct_steps": 1333,
+      "direct_steps_lr": 1333,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 34688,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 94673,
+        "micro_median": 150.0,
+        "micro_max": 1171
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 52988,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 380691,
+        "micro_median": 631.0,
+        "micro_max": 3015,
+        "micro_gt_trace": 520,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 55532,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 3682553,
+        "micro_median": 5528.5,
+        "micro_max": 37998,
+        "micro_gt_trace": 520,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    },
+    "native_positive_no_slide": {
+      "cases": 265,
+      "machines": 18,
+      "outcomes": {
+        "A": 195,
+        "R": 70
+      },
+      "direct_steps": 584,
+      "direct_steps_lr": 584,
+      "trace": {
+        "unresolved": 0,
+        "encoded_symbols": 23715,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 56855,
+        "micro_median": 157,
+        "micro_max": 1171
+      },
+      "rico": {
+        "unresolved": 0,
+        "encoded_symbols": 36648,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 217652,
+        "micro_median": 676,
+        "micro_max": 3015,
+        "micro_gt_trace": 265,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      },
+      "cs154": {
+        "unresolved": 0,
+        "encoded_symbols": 36634,
+        "verdict_mismatch": 0,
+        "steps_mismatch": 0,
+        "micro_total": 2242769,
+        "micro_median": 6680,
+        "micro_max": 37998,
+        "micro_gt_trace": 265,
+        "micro_eq_trace": 0,
+        "micro_lt_trace": 0
+      }
+    }
+  }
+}
