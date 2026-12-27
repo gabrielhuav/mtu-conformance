@@ -1,0 +1,216 @@
+{
+  "alphabets": [
+    [
+      "",
+      "i",
+      "p",
+      "r",
+      "e",
+      "0",
+      "1",
+      "X",
+      "B",
+      "S",
+      "L",
+      "R",
+      "c",
+      "A",
+      "N"
+    ],
+    [
+      "",
+      "0",
+      "1",
+      "X",
+      "m"
+    ],
+    [
+      "",
+      "0",
+      "1"
+    ],
+    [
+      "",
+      "S",
+      "L",
+      "R"
+    ]
+  ],
+  "contexts": 18000,
+  "disabled": 11162,
+  "enabled": 6838,
+  "final": "ACCEPT",
+  "initial": "INIT",
+  "mismatches": 0,
+  "model_sha256": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+  "negative_controls": {
+    "changed_moves_with_matching_log": 6,
+    "changed_writes": 48,
+    "rejected_for_wrong_effect": [
+      "move_L_R",
+      "move_L_S",
+      "move_R_L",
+      "move_R_S",
+      "move_S_L",
+      "move_S_R",
+      "write_00_1",
+      "write_00_B",
+      "write_00_X",
+      "write_01_0",
+      "write_01_B",
+      "write_01_X",
+      "write_0B_0",
+      "write_0B_1",
+      "write_0B_X",
+      "write_0X_0",
+      "write_0X_1",
+      "write_0X_B",
+      "write_10_1",
+      "write_10_B",
+      "write_10_X",
+      "write_11_0",
+      "write_11_B",
+      "write_11_X",
+      "write_1B_0",
+      "write_1B_1",
+      "write_1B_X",
+      "write_1X_0",
+      "write_1X_1",
+      "write_1X_B",
+      "write_B0_1",
+      "write_B0_B",
+      "write_B0_X",
+      "write_B1_0",
+      "write_B1_B",
+      "write_B1_X",
+      "write_BB_0",
+      "write_BB_1",
+      "write_BB_X",
+      "write_BX_0",
+      "write_BX_1",
+      "write_BX_B",
+      "write_X0_1",
+      "write_X0_B",
+      "write_X0_X",
+      "write_X1_0",
+      "write_X1_B",
+      "write_X1_X",
+      "write_XB_0",
+      "write_XB_1",
+      "write_XB_X",
+      "write_XX_0",
+      "write_XX_1",
+      "write_XX_B"
+    ]
+  },
+  "overlapping_guards": 0,
+  "phases": {
+    "ACCEPT": {
+      "disabled": 900,
+      "enabled": 0,
+      "rows": 0
+    },
+    "BACK": {
+      "disabled": 0,
+      "enabled": 900,
+      "rows": 3
+    },
+    "COPY": {
+      "disabled": 852,
+      "enabled": 48,
+      "rows": 4
+    },
+    "HEADER": {
+      "disabled": 720,
+      "enabled": 180,
+      "rows": 3
+    },
+    "HOME": {
+      "disabled": 180,
+      "enabled": 720,
+      "rows": 4
+    },
+    "INIT": {
+      "disabled": 899,
+      "enabled": 1,
+      "rows": 1
+    },
+    "LOAD": {
+      "disabled": 820,
+      "enabled": 80,
+      "rows": 4
+    },
+    "MATCH": {
+      "disabled": 800,
+      "enabled": 100,
+      "rows": 5
+    },
+    "MOVE": {
+      "disabled": 855,
+      "enabled": 45,
+      "rows": 3
+    },
+    "NEXT": {
+      "disabled": 780,
+      "enabled": 120,
+      "rows": 2
+    },
+    "READ": {
+      "disabled": 708,
+      "enabled": 192,
+      "rows": 16
+    },
+    "READY": {
+      "disabled": 780,
+      "enabled": 120,
+      "rows": 2
+    },
+    "REJECT": {
+      "disabled": 900,
+      "enabled": 0,
+      "rows": 0
+    },
+    "RESET_A": {
+      "disabled": 0,
+      "enabled": 900,
+      "rows": 3
+    },
+    "RESET_N": {
+      "disabled": 0,
+      "enabled": 900,
+      "rows": 3
+    },
+    "RETURN": {
+      "disabled": 180,
+      "enabled": 720,
+      "rows": 12
+    },
+    "REWIND": {
+      "disabled": 0,
+      "enabled": 900,
+      "rows": 3
+    },
+    "SKIP": {
+      "disabled": 300,
+      "enabled": 600,
+      "rows": 10
+    },
+    "UPDATE": {
+      "disabled": 780,
+      "enabled": 120,
+      "rows": 6
+    },
+    "WRITE": {
+      "disabled": 708,
+      "enabled": 192,
+      "rows": 16
+    }
+  },
+  "rows": 100,
+  "scope": "local partial transition function over the declared tape alphabets",
+  "states": 20,
+  "terminal": [
+    "ACCEPT",
+    "REJECT"
+  ]
+}
