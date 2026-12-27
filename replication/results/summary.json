@@ -1,0 +1,332 @@
+{
+  "model": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+  "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+  "bound": 32,
+  "micro_limit": 100000,
+  "cases": 83,
+  "programs": 36,
+  "variants": 82,
+  "clean_views": 1140,
+  "pooled": {
+    "total": 6806,
+    "completed": 5966,
+    "censored": 840,
+    "different_before_cut": 564,
+    "pairs": {
+      "decision": 1003,
+      "configuration": 1777,
+      "terminal": 1787,
+      "every4": 1805,
+      "every2": 1807,
+      "no_initial": 1807,
+      "all": 1807
+    },
+    "variants": {
+      "decision": 39,
+      "configuration": 47,
+      "terminal": 47,
+      "every4": 47,
+      "every2": 47,
+      "no_initial": 47,
+      "all": 47
+    },
+    "extra_pairs": 20,
+    "variants_with_extra_pair": 5,
+    "variants_only_stepwise": [],
+    "programs_with_extra_pair": [
+      "pal"
+    ]
+  },
+  "family": {
+    "bb2": {
+      "total": 820,
+      "completed": 751,
+      "censored": 69,
+      "different_before_cut": 69,
+      "pairs": {
+        "decision": 68,
+        "configuration": 120,
+        "terminal": 120,
+        "every4": 120,
+        "every2": 120,
+        "no_initial": 120,
+        "all": 120
+      },
+      "variants": {
+        "decision": 8,
+        "configuration": 19,
+        "terminal": 19,
+        "every4": 19,
+        "every2": 19,
+        "no_initial": 19,
+        "all": 19
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "bb3": {
+      "total": 1968,
+      "completed": 1811,
+      "censored": 157,
+      "different_before_cut": 157,
+      "pairs": {
+        "decision": 273,
+        "configuration": 381,
+        "terminal": 381,
+        "every4": 381,
+        "every2": 381,
+        "no_initial": 381,
+        "all": 381
+      },
+      "variants": {
+        "decision": 13,
+        "configuration": 23,
+        "terminal": 23,
+        "every4": 23,
+        "every2": 23,
+        "no_initial": 23,
+        "all": 23
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "cat": {
+      "total": 1476,
+      "completed": 960,
+      "censored": 516,
+      "different_before_cut": 240,
+      "pairs": {
+        "decision": 330,
+        "configuration": 432,
+        "terminal": 432,
+        "every4": 432,
+        "every2": 432,
+        "no_initial": 432,
+        "all": 432
+      },
+      "variants": {
+        "decision": 28,
+        "configuration": 36,
+        "terminal": 36,
+        "every4": 36,
+        "every2": 36,
+        "no_initial": 36,
+        "all": 36
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "pal": {
+      "total": 2542,
+      "completed": 2444,
+      "censored": 98,
+      "different_before_cut": 98,
+      "pairs": {
+        "decision": 332,
+        "configuration": 844,
+        "terminal": 854,
+        "every4": 872,
+        "every2": 874,
+        "no_initial": 874,
+        "all": 874
+      },
+      "variants": {
+        "decision": 29,
+        "configuration": 34,
+        "terminal": 34,
+        "every4": 34,
+        "every2": 34,
+        "no_initial": 34,
+        "all": 34
+      },
+      "extra_pairs": 20,
+      "variants_with_extra_pair": 5,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": [
+        "pal"
+      ]
+    }
+  },
+  "operator": {
+    "copy": {
+      "total": 498,
+      "completed": 462,
+      "censored": 36,
+      "different_before_cut": 24,
+      "pairs": {
+        "decision": 99,
+        "configuration": 140,
+        "terminal": 140,
+        "every4": 152,
+        "every2": 152,
+        "no_initial": 152,
+        "all": 152
+      },
+      "variants": {
+        "decision": 4,
+        "configuration": 4,
+        "terminal": 4,
+        "every4": 4,
+        "every2": 4,
+        "no_initial": 4,
+        "all": 4
+      },
+      "extra_pairs": 12,
+      "variants_with_extra_pair": 2,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": [
+        "pal"
+      ]
+    },
+    "load": {
+      "total": 166,
+      "completed": 154,
+      "censored": 12,
+      "different_before_cut": 6,
+      "pairs": {
+        "decision": 61,
+        "configuration": 77,
+        "terminal": 77,
+        "every4": 77,
+        "every2": 77,
+        "no_initial": 77,
+        "all": 77
+      },
+      "variants": {
+        "decision": 1,
+        "configuration": 1,
+        "terminal": 1,
+        "every4": 1,
+        "every2": 1,
+        "no_initial": 1,
+        "all": 1
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "move": {
+      "total": 498,
+      "completed": 352,
+      "censored": 146,
+      "different_before_cut": 134,
+      "pairs": {
+        "decision": 100,
+        "configuration": 280,
+        "terminal": 280,
+        "every4": 280,
+        "every2": 280,
+        "no_initial": 280,
+        "all": 280
+      },
+      "variants": {
+        "decision": 4,
+        "configuration": 6,
+        "terminal": 6,
+        "every4": 6,
+        "every2": 6,
+        "no_initial": 6,
+        "all": 6
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "read": {
+      "total": 1328,
+      "completed": 1096,
+      "censored": 232,
+      "different_before_cut": 184,
+      "pairs": {
+        "decision": 203,
+        "configuration": 257,
+        "terminal": 257,
+        "every4": 261,
+        "every2": 263,
+        "no_initial": 263,
+        "all": 263
+      },
+      "variants": {
+        "decision": 7,
+        "configuration": 8,
+        "terminal": 8,
+        "every4": 8,
+        "every2": 8,
+        "no_initial": 8,
+        "all": 8
+      },
+      "extra_pairs": 6,
+      "variants_with_extra_pair": 1,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": [
+        "pal"
+      ]
+    },
+    "update": {
+      "total": 332,
+      "completed": 266,
+      "censored": 66,
+      "different_before_cut": 66,
+      "pairs": {
+        "decision": 164,
+        "configuration": 248,
+        "terminal": 255,
+        "every4": 255,
+        "every2": 255,
+        "no_initial": 255,
+        "all": 255
+      },
+      "variants": {
+        "decision": 4,
+        "configuration": 4,
+        "terminal": 4,
+        "every4": 4,
+        "every2": 4,
+        "no_initial": 4,
+        "all": 4
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": 0,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": []
+    },
+    "write": {
+      "total": 3984,
+      "completed": 3636,
+      "censored": 348,
+      "different_before_cut": 150,
+      "pairs": {
+        "decision": 376,
+        "configuration": 775,
+        "terminal": 778,
+        "every4": 780,
+        "every2": 780,
+        "no_initial": 780,
+        "all": 780
+      },
+      "variants": {
+        "decision": 19,
+        "configuration": 24,
+        "terminal": 24,
+        "every4": 24,
+        "every2": 24,
+        "no_initial": 24,
+        "all": 24
+      },
+      "extra_pairs": 2,
+      "variants_with_extra_pair": 2,
+      "variants_only_stepwise": [],
+      "programs_with_extra_pair": [
+        "pal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "source": "https://raw.githubusercontent.com/awmorp/turing/896a32029b6cfe861ada2501cedb83910b16f525/machines/palindrome2.txt",
+  "sha256": "48f453b30ff8c64ac8225237f4996e02df53e1643a6d2a4eed80ebef4048a509",
+  "cutoff": 512,
+  "cases": 511,
+  "rules": 26,
+  "changed_line": 37,
+  "published": {
+    "TP": 51,
+    "TN": 398,
+    "FP": 52,
+    "FN": 10,
+    "LIMIT": 0,
+    "STUCK": 0,
+    "OTHER_HALT": 0,
+    "max_steps": 29,
+    "paths_using_line_37": 132,
+    "by_length": {
+      "0": {
+        "TP": 1
+      },
+      "1": {
+        "TP": 2
+      },
+      "2": {
+        "TP": 2,
+        "TN": 2
+      },
+      "3": {
+        "TP": 4,
+        "TN": 4
+      },
+      "4": {
+        "TP": 4,
+        "TN": 10,
+        "FP": 2
+      },
+      "5": {
+        "TP": 8,
+        "TN": 24
+      },
+      "6": {
+        "TP": 6,
+        "TN": 50,
+        "FP": 6,
+        "FN": 2
+      },
+      "7": {
+        "TP": 12,
+        "TN": 100,
+        "FP": 12,
+        "FN": 4
+      },
+      "8": {
+        "TP": 12,
+        "TN": 208,
+        "FP": 32,
+        "FN": 4
+      }
+    }
+  },
+  "hypothesis": {
+    "TP": 61,
+    "TN": 450,
+    "FP": 0,
+    "FN": 0,
+    "LIMIT": 0,
+    "STUCK": 0,
+    "OTHER_HALT": 0,
+    "max_steps": 29,
+    "paths_using_line_37": 132,
+    "by_length": {
+      "0": {
+        "TP": 1
+      },
+      "1": {
+        "TP": 2
+      },
+      "2": {
+        "TP": 2,
+        "TN": 2
+      },
+      "3": {
+        "TP": 4,
+        "TN": 4
+      },
+      "4": {
+        "TP": 4,
+        "TN": 12
+      },
+      "5": {
+        "TP": 8,
+        "TN": 24
+      },
+      "6": {
+        "TP": 8,
+        "TN": 56
+      },
+      "7": {
+        "TP": 16,
+        "TN": 112
+      },
+      "8": {
+        "TP": 16,
+        "TN": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+variant	case	source	point	step	phase	state	head	data	trace
+copy_0_1	pal_0	reference	first	0	READY	0000	0	0:0	
+copy_0_1	pal_0	reference	terminal	3	ACCEPT	0011	0		RLS
+copy_0_1	pal_0	variant	first	0	READY	0000	0	0:1	
+copy_0_1	pal_0	variant	terminal	3	ACCEPT	0011	0		RLS
+copy_0_1	pal_00	reference	first	0	READY	0000	0	0:0,1:0	
+copy_0_1	pal_00	reference	terminal	5	ACCEPT	0011	0		RRLLS
+copy_0_1	pal_00	variant	first	0	READY	0000	0	0:1,1:1	
+copy_0_1	pal_00	variant	terminal	5	ACCEPT	0011	0		RRLLS
+copy_0_1	pal_000	reference	first	0	READY	0000	0	0:0,1:0,2:0	
+copy_0_1	pal_000	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_000	variant	first	0	READY	0000	0	0:1,1:1,2:1	
+copy_0_1	pal_000	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_010	reference	first	0	READY	0000	0	0:0,1:1,2:0	
+copy_0_1	pal_010	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_010	variant	first	0	READY	0000	0	0:1,1:1,2:1	
+copy_0_1	pal_010	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_101	reference	first	0	READY	0000	0	0:1,1:0,2:1	
+copy_0_1	pal_101	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_101	variant	first	0	READY	0000	0	0:1,1:1,2:1	
+copy_0_1	pal_101	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_0_1	pal_0110	reference	first	0	READY	0000	0	0:0,1:1,2:1,3:0	
+copy_0_1	pal_0110	reference	terminal	9	ACCEPT	0011	0	1:1	RRRRLLLLS
+copy_0_1	pal_0110	variant	first	0	READY	0000	0	0:1,1:1,2:1,3:1	
+copy_0_1	pal_0110	variant	terminal	9	ACCEPT	0011	0	1:1	RRRRLLLLS
+copy_1_0	pal_1	reference	first	0	READY	0000	0	0:1	
+copy_1_0	pal_1	reference	terminal	3	ACCEPT	0011	0		RLS
+copy_1_0	pal_1	variant	first	0	READY	0000	0	0:0	
+copy_1_0	pal_1	variant	terminal	3	ACCEPT	0011	0		RLS
+copy_1_0	pal_11	reference	first	0	READY	0000	0	0:1,1:1	
+copy_1_0	pal_11	reference	terminal	5	ACCEPT	0011	0		RRLLS
+copy_1_0	pal_11	variant	first	0	READY	0000	0	0:0,1:0	
+copy_1_0	pal_11	variant	terminal	5	ACCEPT	0011	0		RRLLS
+copy_1_0	pal_010	reference	first	0	READY	0000	0	0:0,1:1,2:0	
+copy_1_0	pal_010	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_010	variant	first	0	READY	0000	0	0:0,1:0,2:0	
+copy_1_0	pal_010	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_101	reference	first	0	READY	0000	0	0:1,1:0,2:1	
+copy_1_0	pal_101	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_101	variant	first	0	READY	0000	0	0:0,1:0,2:0	
+copy_1_0	pal_101	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_111	reference	first	0	READY	0000	0	0:1,1:1,2:1	
+copy_1_0	pal_111	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_111	variant	first	0	READY	0000	0	0:0,1:0,2:0	
+copy_1_0	pal_111	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+copy_1_0	pal_1001	reference	first	0	READY	0000	0	0:1,1:0,2:0,3:1	
+copy_1_0	pal_1001	reference	terminal	11	ACCEPT	0011	2		RRRRLLLLRRS
+copy_1_0	pal_1001	variant	first	0	READY	0000	0	0:0,1:0,2:0,3:0	
+copy_1_0	pal_1001	variant	terminal	11	ACCEPT	0011	2		RRRRLLLLRRS
+read_01_BACK	pal_1	reference	first	1	READY	0010	1		R
+read_01_BACK	pal_1	reference	terminal	3	ACCEPT	0011	0		RLS
+read_01_BACK	pal_1	variant	first	1	READY	0001	1		R
+read_01_BACK	pal_1	variant	terminal	3	ACCEPT	0011	0		RLS
+read_01_BACK	pal_11	reference	first	1	READY	0010	1	1:1	R
+read_01_BACK	pal_11	reference	terminal	5	ACCEPT	0011	0		RRLLS
+read_01_BACK	pal_11	variant	first	1	READY	0001	1	1:1	R
+read_01_BACK	pal_11	variant	terminal	5	ACCEPT	0011	0		RRLLS
+read_01_BACK	pal_010	reference	first	2	READY	0001	2	1:1,2:0	RR
+read_01_BACK	pal_010	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_010	variant	first	2	READY	0001	2	1:0,2:0	RR
+read_01_BACK	pal_010	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_101	reference	first	1	READY	0010	1	1:0,2:1	R
+read_01_BACK	pal_101	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_101	variant	first	1	READY	0001	1	1:0,2:1	R
+read_01_BACK	pal_101	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_111	reference	first	1	READY	0010	1	1:1,2:1	R
+read_01_BACK	pal_111	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_111	variant	first	1	READY	0001	1	1:1,2:1	R
+read_01_BACK	pal_111	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+read_01_BACK	pal_1001	reference	first	1	READY	0010	1	1:0,2:0,3:1	R
+read_01_BACK	pal_1001	reference	terminal	11	ACCEPT	0011	2		RRRRLLLLRRS
+read_01_BACK	pal_1001	variant	first	1	READY	0001	1	1:0,2:0,3:1	R
+read_01_BACK	pal_1001	variant	terminal	11	ACCEPT	0011	2		RRRRLLLLRRS
+write_00_1	pal_101	reference	first	2	READY	0010	2	1:0,2:1	RR
+write_00_1	pal_101	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+write_00_1	pal_101	variant	first	2	READY	0010	2	1:1,2:1	RR
+write_00_1	pal_101	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
+write_11_0	pal_010	reference	first	2	READY	0001	2	1:1,2:0	RR
+write_11_0	pal_010	reference	terminal	8	ACCEPT	0011	1		RRRLLLRS
+write_11_0	pal_010	variant	first	2	READY	0001	2	1:0,2:0	RR
+write_11_0	pal_010	variant	terminal	8	ACCEPT	0011	1		RRRLLLRS
