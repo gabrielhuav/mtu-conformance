@@ -1,0 +1,271 @@
+{
+  "bound": 32,
+  "distinct_guards": 44,
+  "active_guards": 29,
+  "pooled": {
+    "pairs": {
+      "active_undetected": 12,
+      "cut_active": 6,
+      "cut_inactive": 270,
+      "cut_prefix_diff": 564,
+      "detected": 1807,
+      "inactive": 4147
+    },
+    "active_pairs": 2389,
+    "infected_pairs": 2389,
+    "complete_active_pairs": 1819,
+    "complete_detections": {
+      "decision": 1003,
+      "configuration": 1777,
+      "terminal": 1787,
+      "every4": 1805,
+      "every2": 1807,
+      "no_initial": 1807,
+      "all": 1807
+    },
+    "active_variants": 50,
+    "complete_active_variants": 48,
+    "detected_variants": 47,
+    "inactive": [
+      "copy_X_0",
+      "copy_X_1",
+      "load_1_0",
+      "read_10_BACK",
+      "read_B0_BACK",
+      "read_BX_BACK",
+      "read_X0_BACK",
+      "read_X1_BACK",
+      "write_01_0",
+      "write_01_B",
+      "write_01_X",
+      "write_0X_0",
+      "write_0X_1",
+      "write_0X_B",
+      "write_10_1",
+      "write_10_B",
+      "write_10_X",
+      "write_B0_1",
+      "write_B0_B",
+      "write_B0_X",
+      "write_BX_0",
+      "write_BX_1",
+      "write_BX_B",
+      "write_X0_1",
+      "write_X0_B",
+      "write_X0_X",
+      "write_X1_0",
+      "write_X1_B",
+      "write_X1_X",
+      "write_XB_0",
+      "write_XB_1",
+      "write_XB_X"
+    ],
+    "active_only_censored": [
+      "read_1B_BACK",
+      "read_XB_BACK"
+    ],
+    "active_evaluable_undetected": [
+      "read_0B_BACK"
+    ]
+  },
+  "operators": {
+    "copy": {
+      "pairs": {
+        "cut_inactive": 12,
+        "cut_prefix_diff": 24,
+        "detected": 152,
+        "inactive": 310
+      },
+      "active_pairs": 176,
+      "infected_pairs": 176,
+      "complete_active_pairs": 152,
+      "complete_detections": {
+        "decision": 99,
+        "configuration": 140,
+        "terminal": 140,
+        "every4": 152,
+        "every2": 152,
+        "no_initial": 152,
+        "all": 152
+      },
+      "active_variants": 4,
+      "complete_active_variants": 4,
+      "detected_variants": 4,
+      "inactive": [
+        "copy_X_0",
+        "copy_X_1"
+      ],
+      "active_only_censored": [],
+      "active_evaluable_undetected": []
+    },
+    "load": {
+      "pairs": {
+        "cut_inactive": 6,
+        "cut_prefix_diff": 6,
+        "detected": 77,
+        "inactive": 77
+      },
+      "active_pairs": 83,
+      "infected_pairs": 83,
+      "complete_active_pairs": 77,
+      "complete_detections": {
+        "decision": 61,
+        "configuration": 77,
+        "terminal": 77,
+        "every4": 77,
+        "every2": 77,
+        "no_initial": 77,
+        "all": 77
+      },
+      "active_variants": 1,
+      "complete_active_variants": 1,
+      "detected_variants": 1,
+      "inactive": [
+        "load_1_0"
+      ],
+      "active_only_censored": [],
+      "active_evaluable_undetected": []
+    },
+    "move": {
+      "pairs": {
+        "cut_inactive": 12,
+        "cut_prefix_diff": 134,
+        "detected": 280,
+        "inactive": 72
+      },
+      "active_pairs": 414,
+      "infected_pairs": 414,
+      "complete_active_pairs": 280,
+      "complete_detections": {
+        "decision": 100,
+        "configuration": 280,
+        "terminal": 280,
+        "every4": 280,
+        "every2": 280,
+        "no_initial": 280,
+        "all": 280
+      },
+      "active_variants": 6,
+      "complete_active_variants": 6,
+      "detected_variants": 6,
+      "inactive": [],
+      "active_only_censored": [],
+      "active_evaluable_undetected": []
+    },
+    "read": {
+      "pairs": {
+        "active_undetected": 12,
+        "cut_active": 6,
+        "cut_inactive": 42,
+        "cut_prefix_diff": 184,
+        "detected": 263,
+        "inactive": 821
+      },
+      "active_pairs": 465,
+      "infected_pairs": 465,
+      "complete_active_pairs": 275,
+      "complete_detections": {
+        "decision": 203,
+        "configuration": 257,
+        "terminal": 257,
+        "every4": 261,
+        "every2": 263,
+        "no_initial": 263,
+        "all": 263
+      },
+      "active_variants": 11,
+      "complete_active_variants": 9,
+      "detected_variants": 8,
+      "inactive": [
+        "read_10_BACK",
+        "read_B0_BACK",
+        "read_BX_BACK",
+        "read_X0_BACK",
+        "read_X1_BACK"
+      ],
+      "active_only_censored": [
+        "read_1B_BACK",
+        "read_XB_BACK"
+      ],
+      "active_evaluable_undetected": [
+        "read_0B_BACK"
+      ]
+    },
+    "update": {
+      "pairs": {
+        "cut_prefix_diff": 66,
+        "detected": 255,
+        "inactive": 11
+      },
+      "active_pairs": 321,
+      "infected_pairs": 321,
+      "complete_active_pairs": 255,
+      "complete_detections": {
+        "decision": 164,
+        "configuration": 248,
+        "terminal": 255,
+        "every4": 255,
+        "every2": 255,
+        "no_initial": 255,
+        "all": 255
+      },
+      "active_variants": 4,
+      "complete_active_variants": 4,
+      "detected_variants": 4,
+      "inactive": [],
+      "active_only_censored": [],
+      "active_evaluable_undetected": []
+    },
+    "write": {
+      "pairs": {
+        "cut_inactive": 198,
+        "cut_prefix_diff": 150,
+        "detected": 780,
+        "inactive": 2856
+      },
+      "active_pairs": 930,
+      "infected_pairs": 930,
+      "complete_active_pairs": 780,
+      "complete_detections": {
+        "decision": 376,
+        "configuration": 775,
+        "terminal": 778,
+        "every4": 780,
+        "every2": 780,
+        "no_initial": 780,
+        "all": 780
+      },
+      "active_variants": 24,
+      "complete_active_variants": 24,
+      "detected_variants": 24,
+      "inactive": [
+        "write_01_0",
+        "write_01_B",
+        "write_01_X",
+        "write_0X_0",
+        "write_0X_1",
+        "write_0X_B",
+        "write_10_1",
+        "write_10_B",
+        "write_10_X",
+        "write_B0_1",
+        "write_B0_B",
+        "write_B0_X",
+        "write_BX_0",
+        "write_BX_1",
+        "write_BX_B",
+        "write_X0_1",
+        "write_X0_B",
+        "write_X0_X",
+        "write_X1_0",
+        "write_X1_B",
+        "write_X1_X",
+        "write_XB_0",
+        "write_XB_1",
+        "write_XB_X"
+      ],
+      "active_only_censored": [],
+      "active_evaluable_undetected": []
+    }
+  }
+}

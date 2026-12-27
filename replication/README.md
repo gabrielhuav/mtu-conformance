@@ -42,6 +42,25 @@ El incremento de 774 al observar la configuración final es mayor que el de 20 a
 
 En doce pares la primera diferencia apareció al copiar la entrada. Otros seis corresponden a una decisión equivocada de lectura y dos a una escritura. En `pal_0` con `copy_0_1`, el modelo alterado empieza con 1 y la referencia con 0. Al finalizar, ambos aceptan al tercer paso con la cinta vacía y la misma trayectoria RLS. El [archivo de testigos](results/witnesses.tsv) permite revisar cada uno de los 20 pares.
 
+## Qué pudo observarse al ejecutar el XML
+
+La [instrumentación posterior de las transiciones](coverage/README.md) distingue una variante que nunca se activó de otra que cambió el recorrido físico. Del total de 82 variantes, 32 no se activaron, dos solo se activaron en pares acotados y 48 se activaron en al menos un par que terminó por ambos lados. De estas últimas, 47 produjeron diferencias lógicas en algún par concluido.
+
+```mermaid
+flowchart TD
+    A["6 806 pares"] --> B["5 966 terminados"]
+    A --> C["840 con corte"]
+    B --> D["4 147 sin activar la fila"]
+    B --> E["1 819 con cambio físico"]
+    E --> F["1 787 visibles al final"]
+    E --> G["20 visibles solo en vistas intermedias"]
+    E --> H["12 con la misma trayectoria lógica"]
+    C --> I["564 con diferencia de prefijo"]
+    C --> J["276 sin diferencia observada"]
+```
+
+Los 12 pares que conservan la trayectoria lógica usan la tarea de concatenación. En ellos la MTU alterada ejecuta una regla anterior con idéntico efecto. El [análisis del coste](cost_hypothesis.md) muestra cuándo se puede distinguir ese recorrido físico sin atribuirle una diferencia semántica.
+
 ## Comprobación posterior sobre palíndromos
 
 El [análisis de la tabla publicada](../source_case/README.md) encontró una discrepancia entre su comportamiento y su objetivo. El contraste principal usa la tabla sin modificar. Para comprobar si ese problema explica los 20 pares adicionales se repitió la evaluación con un cambio local de destino en la regla de la línea 37.
@@ -69,6 +88,8 @@ python -B -m replication.programs
 python -B -m replication.study_external $jar --verify
 python -B -m source_case.palindrome --verify
 python -B -m replication.sensitivity $jar --verify
+python -B -m replication.coverage.check --jar $jar --verify
+python -B -m replication.cost_check $jar --verify
 ```
 
 Los modos `--verify` comparan archivos generados en directorios temporales con los depositados. El TSV de pares usa `NA` para una comparación terminal inconclusa. En `ref_end` y `u_end`, READY significa que se alcanzó la cota. La columna `prefix_diff` señala una diferencia en las vistas emparejables, incluso en cortes. La primera diferencia se numera desde cero. Las codificaciones de estados se comparan literalmente, incluidos valores que un fallo de bits puede dejar sin nombre en el programa. Las huellas del [JFF de cada variante](results/variants.tsv) y las de las entradas permiten identificar exactamente lo ejecutado.
