@@ -1,0 +1,105 @@
+{
+  "published": {
+    "cases": 511,
+    "views": 7386,
+    "steps": 6467,
+    "micro": 2401301,
+    "task_errors": 62
+  },
+  "hypothesis": {
+    "cases": 511,
+    "views": 8194,
+    "steps": 7233,
+    "micro": 2950749,
+    "task_errors": 0
+  },
+  "hypothesis_variants": {
+    "total": 2542,
+    "completed": 2442,
+    "censored": 100,
+    "different_before_cut": 100,
+    "pairs": {
+      "decision": 335,
+      "configuration": 833,
+      "terminal": 844,
+      "every4": 870,
+      "every2": 872,
+      "no_initial": 872,
+      "all": 872
+    },
+    "variants": {
+      "decision": 29,
+      "configuration": 34,
+      "terminal": 34,
+      "every4": 34,
+      "every2": 34,
+      "no_initial": 34,
+      "all": 34
+    },
+    "extra_pairs": 28,
+    "variants_with_extra_pair": 5,
+    "variants_only_stepwise": [],
+    "programs_with_extra_pair": [
+      "pal_fixed"
+    ]
+  },
+  "overlap": {
+    "completed_in_both_versions": 2442,
+    "only_published_complete": 2,
+    "only_hypothesis_complete": 0,
+    "extra_in_both": 20,
+    "extra_only_published": [],
+    "extra_only_hypothesis": [
+      [
+        "pal_0000",
+        "copy_0_1"
+      ],
+      [
+        "pal_0110",
+        "copy_1_0"
+      ],
+      [
+        "pal_0110",
+        "read_01_BACK"
+      ],
+      [
+        "pal_0110",
+        "write_11_0"
+      ],
+      [
+        "pal_1001",
+        "copy_0_1"
+      ],
+      [
+        "pal_1001",
+        "write_00_1"
+      ],
+      [
+        "pal_1111",
+        "copy_1_0"
+      ],
+      [
+        "pal_1111",
+        "read_01_BACK"
+      ]
+    ],
+    "published_detections": {
+      "decision": 332,
+      "configuration": 842,
+      "terminal": 852,
+      "every4": 870,
+      "every2": 872,
+      "no_initial": 872,
+      "all": 872
+    },
+    "hypothesis_detections": {
+      "decision": 335,
+      "configuration": 833,
+      "terminal": 844,
+      "every4": 870,
+      "every2": 872,
+      "no_initial": 872,
+      "all": 872
+    }
+  }
+}

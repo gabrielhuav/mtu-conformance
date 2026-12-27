@@ -1,0 +1,2543 @@
+program	case	variant	decision	configuration	terminal	every4	every2	no_initial	all	first	fields	prefix_diff
+pal_fixed	pal_empty	copy_0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_1	copy_0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_01	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_10	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_11	copy_0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_001	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_010	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_011	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_100	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_101	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_110	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_111	copy_0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_0001	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0010	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0011	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0100	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0101	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0110	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_0111	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1000	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1001	copy_0_1	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_1010	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1011	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1100	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1101	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1110	copy_0_1	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1111	copy_0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	copy_0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1	copy_0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_01	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_10	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_11	copy_0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_001	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_010	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_011	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_100	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_101	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_110	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_111	copy_0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0001	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0010	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0011	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0100	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0101	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0110	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0111	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1000	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1001	copy_0_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1010	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1011	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1100	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1101	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1110	copy_0_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1111	copy_0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	copy_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_00	copy_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_10	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_11	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_000	copy_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_010	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_011	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_100	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_101	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_110	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_111	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_0000	copy_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0010	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0011	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0100	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0101	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0110	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_0111	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1000	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1001	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_1010	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1011	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1100	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1101	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1110	copy_1_0	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1111	copy_1_0	0	0	0	1	1	1	1	0	data	1
+pal_fixed	pal_empty	copy_1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_00	copy_1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_10	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_11	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_000	copy_1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_010	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_011	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_100	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_101	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_110	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_111	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0000	copy_1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0010	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0011	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0100	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0101	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0110	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_0111	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1000	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1001	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1010	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1011	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1100	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1101	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1110	copy_1_X	0	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_1111	copy_1_X	1	1	1	1	1	1	1	0	data	1
+pal_fixed	pal_empty	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	copy_X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	copy_X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_00	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_01	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_10	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_11	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_000	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_001	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_010	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_011	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_100	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_101	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_110	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_111	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0000	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0001	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0010	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0011	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0100	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0101	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0110	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_0111	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1000	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1001	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1010	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1011	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1100	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1101	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1110	load_0_1	0	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_1111	load_0_1	1	1	1	1	1	1	1	0	state	1
+pal_fixed	pal_empty	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	load_1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	move_L_R	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	move_L_R	0	1	1	1	1	1	1	2	head,trace	1
+pal_fixed	pal_1	move_L_R	0	1	1	1	1	1	1	2	head,trace	1
+pal_fixed	pal_00	move_L_R	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_01	move_L_R	1	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_10	move_L_R	1	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_11	move_L_R	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_000	move_L_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_001	move_L_R	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_010	move_L_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_011	move_L_R	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_100	move_L_R	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_101	move_L_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_110	move_L_R	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_111	move_L_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_0000	move_L_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0001	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0010	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0011	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0100	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0101	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0110	move_L_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0111	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1000	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1001	move_L_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1010	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1011	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1100	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1101	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1110	move_L_R	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1111	move_L_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_empty	move_L_S	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	move_L_S	0	1	1	1	1	1	1	2	head,trace	1
+pal_fixed	pal_1	move_L_S	0	1	1	1	1	1	1	2	head,trace	1
+pal_fixed	pal_00	move_L_S	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_01	move_L_S	1	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_10	move_L_S	1	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_11	move_L_S	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_000	move_L_S	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_001	move_L_S	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_010	move_L_S	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_011	move_L_S	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_100	move_L_S	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_101	move_L_S	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_110	move_L_S	1	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_111	move_L_S	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_0000	move_L_S	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0001	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0010	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0011	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0100	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0101	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0110	move_L_S	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_0111	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1000	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1001	move_L_S	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1010	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1011	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1100	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1101	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1110	move_L_S	1	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_1111	move_L_S	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_empty	move_R_L	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_00	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_01	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_10	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_11	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_000	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_001	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_010	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_011	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_100	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_101	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_110	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_111	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0000	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0001	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0010	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0011	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0100	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0101	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0110	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0111	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1000	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1001	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1010	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1011	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1100	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1101	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1110	move_R_L	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1111	move_R_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_empty	move_R_S	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_00	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_01	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_10	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_11	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_000	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_001	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_010	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_011	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_100	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_101	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_110	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_111	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0000	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0001	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0010	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0011	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0100	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0101	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0110	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0111	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1000	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1001	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1010	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1011	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1100	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1101	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1110	move_R_S	1	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_1111	move_R_S	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_empty	move_S_L	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0	move_S_L	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_1	move_S_L	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_00	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_01	move_S_L	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_10	move_S_L	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_11	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_000	move_S_L	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_001	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_010	move_S_L	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_011	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_100	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_101	move_S_L	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_110	move_S_L	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_111	move_S_L	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_0000	move_S_L	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_0001	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0010	move_S_L	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_0011	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0100	move_S_L	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_0101	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0110	move_S_L	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_0111	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1000	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1001	move_S_L	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_1010	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1011	move_S_L	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_1100	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1101	move_S_L	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_1110	move_S_L	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1111	move_S_L	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_empty	move_S_R	0	1	1	1	1	1	1	1	head,trace	1
+pal_fixed	pal_0	move_S_R	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_1	move_S_R	0	1	1	1	1	1	1	3	head,trace	1
+pal_fixed	pal_00	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_01	move_S_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_10	move_S_R	0	1	1	1	1	1	1	4	head,trace	1
+pal_fixed	pal_11	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_000	move_S_R	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_001	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_010	move_S_R	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_011	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_100	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_101	move_S_R	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_110	move_S_R	0	1	1	1	1	1	1	5	head,trace	1
+pal_fixed	pal_111	move_S_R	0	1	1	1	1	1	1	8	head,trace	1
+pal_fixed	pal_0000	move_S_R	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_0001	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0010	move_S_R	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_0011	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0100	move_S_R	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_0101	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_0110	move_S_R	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_0111	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1000	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1001	move_S_R	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_1010	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1011	move_S_R	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_1100	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1101	move_S_R	0	1	1	1	1	1	1	10	head,trace	1
+pal_fixed	pal_1110	move_S_R	0	1	1	1	1	1	1	6	head,trace	1
+pal_fixed	pal_1111	move_S_R	0	1	1	1	1	1	1	11	head,trace	1
+pal_fixed	pal_empty	read_00_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1	read_00_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_01	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_10	read_00_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_11	read_00_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_001	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_010	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_011	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_100	read_00_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_101	read_00_SKIP	1	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_110	read_00_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_111	read_00_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0001	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0010	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0011	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0100	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0101	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0110	read_00_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0111	read_00_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1000	read_00_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_1001	read_00_SKIP	1	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_1010	read_00_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_1011	read_00_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_1100	read_00_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_1101	read_00_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_1110	read_00_SKIP	0	1	1	1	1	1	1	4	step,phase,head,trace	1
+pal_fixed	pal_1111	read_00_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_01_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_01_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_01_BACK	0	0	0	0	1	1	1	1	state	1
+pal_fixed	pal_00	read_01_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_01_BACK	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_10	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_11	read_01_BACK	0	0	0	0	1	1	1	1	state	1
+pal_fixed	pal_000	read_01_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_01_BACK	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_010	read_01_BACK	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_011	read_01_BACK	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_100	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_101	read_01_BACK	0	0	0	1	1	1	1	1	state	1
+pal_fixed	pal_110	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_111	read_01_BACK	0	0	0	1	1	1	1	1	state	1
+pal_fixed	pal_0000	read_01_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_01_BACK	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0010	read_01_BACK	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0011	read_01_BACK	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0100	read_01_BACK	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0101	read_01_BACK	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0110	read_01_BACK	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_0111	read_01_BACK	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1000	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1001	read_01_BACK	0	0	0	1	1	1	1	1	state	1
+pal_fixed	pal_1010	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1011	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1100	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1101	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1110	read_01_BACK	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1111	read_01_BACK	0	0	0	1	1	1	1	1	state	1
+pal_fixed	pal_empty	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	1	phase,state,head,trace	1
+pal_fixed	pal_0	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_1	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_00	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_01	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_10	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_11	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_000	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_001	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_010	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_011	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_100	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_101	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_110	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_111	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_0000	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0001	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0010	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0011	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0100	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0101	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0110	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0111	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1000	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1001	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1010	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1011	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1100	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1101	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1110	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1111	read_0B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_empty	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_0X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_10_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_11_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_11_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_00	read_11_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_11_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_10	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_11	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_000	read_11_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_11_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_010	read_11_SKIP	1	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_011	read_11_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_100	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_101	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_110	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_111	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_0000	read_11_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_11_SKIP	0	1	1	1	1	1	1	4	step,phase,head,trace	1
+pal_fixed	pal_0010	read_11_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_0011	read_11_SKIP	0	1	1	1	1	1	1	3	step,phase,head,trace	1
+pal_fixed	pal_0100	read_11_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_0101	read_11_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_0110	read_11_SKIP	1	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_0111	read_11_SKIP	0	1	1	1	1	1	1	2	step,phase,head,trace	1
+pal_fixed	pal_1000	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1001	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1010	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1011	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1100	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1101	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1110	read_11_SKIP	0	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_1111	read_11_SKIP	1	1	1	1	1	1	1	1	step,phase,state,head,data,trace	1
+pal_fixed	pal_empty	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	1	phase,state,head,trace	1
+pal_fixed	pal_0	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_1	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_00	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_01	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_10	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_11	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_000	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_001	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_010	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_011	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_100	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_101	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_110	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_111	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_0000	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0001	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0010	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0011	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0100	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0101	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0110	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0111	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1000	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1001	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1010	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1011	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1100	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1101	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1110	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1111	read_1B_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_empty	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_1X_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_B0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_B1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_BB_SKIP	1	1	1	1	1	1	1	1	step,phase,state,trace	1
+pal_fixed	pal_0	read_BB_SKIP	1	1	1	1	1	1	1	2	step,phase,state,head,trace	1
+pal_fixed	pal_1	read_BB_SKIP	1	1	1	1	1	1	1	2	step,phase,state,head,trace	1
+pal_fixed	pal_00	read_BB_SKIP	1	1	1	1	1	1	1	3	step,phase,state,head,trace	1
+pal_fixed	pal_01	read_BB_SKIP	0	1	1	1	1	1	1	3	step,phase,state,head,trace	1
+pal_fixed	pal_10	read_BB_SKIP	0	1	1	1	1	1	1	3	step,phase,state,head,trace	1
+pal_fixed	pal_11	read_BB_SKIP	1	1	1	1	1	1	1	3	step,phase,state,head,trace	1
+pal_fixed	pal_000	read_BB_SKIP	1	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_001	read_BB_SKIP	0	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_010	read_BB_SKIP	1	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_011	read_BB_SKIP	0	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_100	read_BB_SKIP	0	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_101	read_BB_SKIP	1	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_110	read_BB_SKIP	0	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_111	read_BB_SKIP	1	1	1	1	1	1	1	4	step,phase,state,head,trace	1
+pal_fixed	pal_0000	read_BB_SKIP	1	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0001	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0010	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0011	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0100	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0101	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0110	read_BB_SKIP	1	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_0111	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1000	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1001	read_BB_SKIP	1	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1010	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1011	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1100	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1101	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1110	read_BB_SKIP	0	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_1111	read_BB_SKIP	1	1	1	1	1	1	1	5	step,phase,state,head,trace	1
+pal_fixed	pal_empty	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_BX_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_X0_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_X1_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	read_XB_BACK	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_1	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	2	state,head,data,trace	1
+pal_fixed	pal_00	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_01	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_10	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_11	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	3	state,head,data,trace	1
+pal_fixed	pal_000	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_001	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_010	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_011	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_100	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_101	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_110	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_111	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	4	state,head,data,trace	1
+pal_fixed	pal_0000	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0001	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0010	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0011	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0100	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0101	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0110	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_0111	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1000	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1001	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1010	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1011	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1100	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1101	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1110	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_1111	read_XB_BACK	NA	NA	NA	NA	NA	NA	NA	5	state,head,data,trace	1
+pal_fixed	pal_empty	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	read_XX_SKIP	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_00	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_01	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_10	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_11	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_000	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_001	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_010	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_011	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_100	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_101	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_110	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_111	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0000	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0001	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0010	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0011	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0100	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0101	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0110	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0111	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1000	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1001	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1010	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1011	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1100	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1101	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1110	update_00_1	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1111	update_00_1	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_empty	update_01_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	update_01_1	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1	update_01_1	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_00	update_01_1	1	1	1	1	1	1	1	3	state	1
+pal_fixed	pal_01	update_01_1	0	1	1	1	1	1	1	3	state	1
+pal_fixed	pal_10	update_01_1	0	0	1	1	1	1	1	3	state	1
+pal_fixed	pal_11	update_01_1	1	1	1	1	1	1	1	3	state	1
+pal_fixed	pal_000	update_01_1	1	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_001	update_01_1	0	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_010	update_01_1	1	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_011	update_01_1	0	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_100	update_01_1	0	0	1	1	1	1	1	4	state	1
+pal_fixed	pal_101	update_01_1	1	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_110	update_01_1	0	0	1	1	1	1	1	4	state	1
+pal_fixed	pal_111	update_01_1	1	1	1	1	1	1	1	4	state	1
+pal_fixed	pal_0000	update_01_1	1	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0001	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0010	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0011	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0100	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0101	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0110	update_01_1	1	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_0111	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_1000	update_01_1	0	0	1	1	1	1	1	5	state	1
+pal_fixed	pal_1001	update_01_1	1	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_1010	update_01_1	0	0	1	1	1	1	1	5	state	1
+pal_fixed	pal_1011	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_1100	update_01_1	0	0	1	1	1	1	1	5	state	1
+pal_fixed	pal_1101	update_01_1	0	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_1110	update_01_1	0	0	1	1	1	1	1	5	state	1
+pal_fixed	pal_1111	update_01_1	1	1	1	1	1	1	1	5	state	1
+pal_fixed	pal_empty	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_00	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_01	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_10	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_11	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_000	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_001	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_010	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_011	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_100	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_101	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_110	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_111	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0000	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0001	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0010	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0011	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0100	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0101	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0110	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_0111	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1000	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1001	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1010	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1011	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1100	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1101	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1110	update_10_0	1	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_1111	update_10_0	0	1	1	1	1	1	1	1	state	1
+pal_fixed	pal_empty	update_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	update_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	update_11_0	0	1	1	1	1	1	1	3	state	1
+pal_fixed	pal_00	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_01	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_10	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_11	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_000	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_001	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_010	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_011	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_100	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_101	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_110	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_111	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0000	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0001	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0010	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0011	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0100	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0101	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0110	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_0111	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1000	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1001	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1010	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1011	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1100	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1101	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1110	update_11_0	1	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_1111	update_11_0	0	1	1	1	1	1	1	2	state	1
+pal_fixed	pal_empty	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_01	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_11	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_001	write_00_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_010	write_00_1	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_011	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_101	write_00_1	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_110	write_00_1	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_111	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0001	write_00_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0010	write_00_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0011	write_00_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0100	write_00_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0101	write_00_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0110	write_00_1	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0111	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1001	write_00_1	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_1010	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1011	write_00_1	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1100	write_00_1	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1101	write_00_1	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1110	write_00_1	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1111	write_00_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_01	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_11	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_001	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_010	write_00_B	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_011	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_101	write_00_B	0	0	1	1	1	1	1	2	data	1
+pal_fixed	pal_110	write_00_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_111	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0001	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0010	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0011	write_00_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0100	write_00_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0101	write_00_B	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0110	write_00_B	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0111	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1001	write_00_B	0	0	1	1	1	1	1	2	data	1
+pal_fixed	pal_1010	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1011	write_00_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1100	write_00_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1101	write_00_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1110	write_00_B	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1111	write_00_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_00_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_01	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_11	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_00_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_001	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_010	write_00_X	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_011	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_101	write_00_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_110	write_00_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_111	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_00_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0001	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0010	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0011	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0100	write_00_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0101	write_00_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0110	write_00_X	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0111	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1001	write_00_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1010	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1011	write_00_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1100	write_00_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1101	write_00_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1110	write_00_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1111	write_00_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_01_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_01_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_01_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0B_0	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_01	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_10	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0B_0	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_001	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_010	write_0B_0	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_011	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_100	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0B_0	0	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_110	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0B_0	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_0001	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0010	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0011	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0100	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0101	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0110	write_0B_0	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0111	write_0B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1000	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0B_0	NA	NA	NA	NA	NA	NA	NA	7	data	1
+pal_fixed	pal_1010	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0B_0	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_1110	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0B_1	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_01	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_10	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0B_1	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_001	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_010	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_011	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_100	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0B_1	1	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_110	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0B_1	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0001	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0010	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0011	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0100	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0101	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0110	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0111	write_0B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1000	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0B_1	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_1010	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0B_1	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_1110	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_01	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_10	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_001	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_010	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_011	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_100	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0B_X	1	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_110	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0001	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0010	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0011	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0100	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0101	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0110	write_0B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0111	write_0B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1000	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0B_X	1	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_1010	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0B_X	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_1110	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_0X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_10_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_10_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_10_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_10	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_000	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_11_0	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_010	write_11_0	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_011	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_100	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_11_0	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_110	write_11_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_111	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0000	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_11_0	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0010	write_11_0	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0011	write_11_0	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0100	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0101	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0110	write_11_0	0	0	0	1	1	1	1	2	data	1
+pal_fixed	pal_0111	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1000	write_11_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_11_0	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1010	write_11_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1011	write_11_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1100	write_11_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1101	write_11_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1110	write_11_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1111	write_11_0	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_empty	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_10	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_000	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_11_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_010	write_11_B	0	0	1	1	1	1	1	2	data	1
+pal_fixed	pal_011	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_100	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_11_B	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_110	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_111	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0000	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_11_B	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0010	write_11_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0011	write_11_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0100	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0101	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0110	write_11_B	0	0	1	1	1	1	1	2	data	1
+pal_fixed	pal_0111	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1000	write_11_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_11_B	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1010	write_11_B	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1011	write_11_B	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1100	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1101	write_11_B	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1110	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1111	write_11_B	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_empty	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_10	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_11_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_000	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_11_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_010	write_11_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_011	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_100	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_11_X	1	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_110	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_111	write_11_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0000	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_11_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0010	write_11_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0011	write_11_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_0100	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0101	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0110	write_11_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_0111	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1000	write_11_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_11_X	1	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_1010	write_11_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1011	write_11_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_1100	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1101	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1110	write_11_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1111	write_11_X	1	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_empty	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1B_0	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_00	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_11	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_000	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1B_0	1	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_011	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_101	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_110	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_111	write_1B_0	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0000	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1B_0	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_0011	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1B_0	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_0111	write_1B_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1001	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1010	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1011	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1100	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1101	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1110	write_1B_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1111	write_1B_0	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_empty	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_00	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_11	write_1B_1	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_000	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1B_1	0	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_011	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_101	write_1B_1	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_110	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_111	write_1B_1	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_0000	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1B_1	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_0011	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1B_1	NA	NA	NA	NA	NA	NA	NA	7	data	1
+pal_fixed	pal_0111	write_1B_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1001	write_1B_1	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1010	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1011	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1100	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1101	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1110	write_1B_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1111	write_1B_1	NA	NA	NA	NA	NA	NA	NA	1	data	1
+pal_fixed	pal_empty	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_00	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_11	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_000	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1B_X	1	1	1	1	1	1	1	6	data	1
+pal_fixed	pal_011	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_101	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_110	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_111	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0000	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1B_X	0	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_0011	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1B_X	1	1	1	1	1	1	1	7	data	1
+pal_fixed	pal_0111	write_1B_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1001	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1010	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1011	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1100	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1101	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1110	write_1B_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_1111	write_1B_X	1	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_empty	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_1X_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_1X_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_1X_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_B1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_BB_0	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0	write_BB_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1	write_BB_0	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_00	write_BB_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_01	write_BB_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_10	write_BB_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_11	write_BB_0	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_000	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_001	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_010	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_011	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_100	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_101	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_110	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_111	write_BB_0	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0000	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0001	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0010	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0011	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0100	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0101	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0110	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0111	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1000	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1001	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1010	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1011	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1100	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1101	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1110	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1111	write_BB_0	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_empty	write_BB_1	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0	write_BB_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1	write_BB_1	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_00	write_BB_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_01	write_BB_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_10	write_BB_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_11	write_BB_1	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_000	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_001	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_010	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_011	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_100	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_101	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_110	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_111	write_BB_1	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0000	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0001	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0010	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0011	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0100	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0101	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0110	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0111	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1000	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1001	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1010	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1011	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1100	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1101	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1110	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1111	write_BB_1	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_empty	write_BB_X	0	1	1	1	1	1	1	1	data	1
+pal_fixed	pal_0	write_BB_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_1	write_BB_X	0	1	1	1	1	1	1	2	data	1
+pal_fixed	pal_00	write_BB_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_01	write_BB_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_10	write_BB_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_11	write_BB_X	0	1	1	1	1	1	1	3	data	1
+pal_fixed	pal_000	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_001	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_010	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_011	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_100	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_101	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_110	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_111	write_BB_X	0	1	1	1	1	1	1	4	data	1
+pal_fixed	pal_0000	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0001	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0010	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0011	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0100	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0101	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0110	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_0111	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1000	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1001	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1010	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1011	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1100	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1101	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1110	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_1111	write_BB_X	0	1	1	1	1	1	1	5	data	1
+pal_fixed	pal_empty	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_BX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_BX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_BX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X0_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X0_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X0_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X1_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X1_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_X1_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XB_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XB_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XB_X	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XX_0	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XX_1	0	0	0	0	0	0	0			0
+pal_fixed	pal_empty	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_00	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_01	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_10	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_11	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_000	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_001	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_010	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_011	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_100	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_101	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_110	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_111	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0000	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0001	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0010	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0011	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0100	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0101	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0110	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_0111	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1000	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1001	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1010	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1011	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1100	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1101	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1110	write_XX_B	0	0	0	0	0	0	0			0
+pal_fixed	pal_1111	write_XX_B	0	0	0	0	0	0	0			0
