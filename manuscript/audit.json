@@ -1,0 +1,76 @@
+{
+  "catalog": {
+    "attempts": 6806,
+    "scorable": 5966,
+    "decision": 1003,
+    "configuration": 1777,
+    "terminal": 1787,
+    "all": 1807,
+    "both_ends": 1799,
+    "gain_initial": 12,
+    "gain_interior": 8,
+    "extra_inputs": 10,
+    "extra_variants": 5,
+    "distinct": 47,
+    "excluded_prefix_only_variants": [
+      "read_0B_BACK",
+      "read_1B_BACK",
+      "read_XB_BACK"
+    ]
+  },
+  "tasks32": {
+    "attempts": 10414,
+    "scorable": 9427,
+    "decision": 1579,
+    "configuration": 3906,
+    "terminal": 3910,
+    "all": 3928,
+    "both_ends": 3918,
+    "gain_initial": 8,
+    "gain_interior": 10,
+    "extra_inputs": 18,
+    "extra_variants": 3,
+    "distinct": 73,
+    "excluded_prefix_only_variants": [
+      "read_0B_BACK",
+      "read_1B_BACK",
+      "read_XB_BACK"
+    ]
+  },
+  "tasks64": {
+    "attempts": 10414,
+    "scorable": 9853,
+    "decision": 1685,
+    "configuration": 4104,
+    "terminal": 4108,
+    "all": 4126,
+    "both_ends": 4116,
+    "gain_initial": 8,
+    "gain_interior": 10,
+    "extra_inputs": 18,
+    "extra_variants": 3,
+    "distinct": 73,
+    "excluded_prefix_only_variants": [
+      "read_0B_BACK",
+      "read_1B_BACK",
+      "read_XB_BACK"
+    ]
+  },
+  "unary": {
+    "attempts": 4150,
+    "scorable": 1253,
+    "decision": 100,
+    "configuration": 366,
+    "terminal": 377,
+    "all": 379,
+    "both_ends": 379,
+    "gain_initial": 2,
+    "gain_interior": 0,
+    "extra_inputs": 1,
+    "extra_variants": 2,
+    "distinct": 11,
+    "excluded_prefix_only_variants": [
+      "erase_052"
+    ]
+  }
+}
