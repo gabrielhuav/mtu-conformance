@@ -1,0 +1,5 @@
+variant	case	step	diff	ref_state	ref_head	ref_relative	state	head	relative
+erase_014	bb2_0008	0	1	q0	0		q0	0	0:1
+erase_014	bb2_0008	4	0	H	2	-2:1,-1:1	H	2	-2:1,-1:1
+erase_017	bb2_0008	0	1	q0	0		q0	0	0:1
+erase_017	bb2_0008	4	0	H	2	-2:1,-1:1	H	2	-2:1,-1:1

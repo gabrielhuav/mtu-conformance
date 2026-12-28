@@ -1,0 +1,301 @@
+variant	case	active	ref_end	end	raw_end	control	micro	views	invalid_at	reason	status	first	fields	prefix_diff	decision	configuration	terminal	all
+flip_007	cat_311	1	A	STUCK	STUCK	A6	765	0			STUCK			0	NA	NA	NA	NA
+flip_007	cat_312	1	A	STUCK	STUCK	A6	774	0			STUCK			0	NA	NA	NA	NA
+flip_007	cat_313	1	A	STUCK	STUCK	A6	783	0			STUCK			0	NA	NA	NA	NA
+flip_007	cat_321	1	A	STUCK	STUCK	A6	771	0			STUCK			0	NA	NA	NA	NA
+flip_007	cat_322	1	A	STUCK	STUCK	A6	780	0			STUCK			0	NA	NA	NA	NA
+flip_007	cat_323	1	A	STUCK	STUCK	A6	789	0			STUCK			0	NA	NA	NA	NA
+erase_007	cat_311	1	A	INVALID	R	C6	1259	0	759	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_007	cat_312	1	A	INVALID	R	C6	1265	0	765	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_007	cat_313	1	A	INVALID	R	C6	1271	0	771	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_007	cat_321	1	A	INVALID	R	C6	1263	0	763	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_007	cat_322	1	A	INVALID	R	C6	1269	0	769	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_007	cat_323	1	A	INVALID	R	C6	1275	0	775	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_311	1	A	INVALID	R	C6	1267	0	767	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_312	1	A	INVALID	R	C6	1276	0	776	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_313	1	A	INVALID	R	C6	1285	0	785	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_321	1	A	INVALID	R	C6	1273	0	773	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_322	1	A	INVALID	R	C6	1282	0	782	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_008	cat_323	1	A	INVALID	R	C6	1291	0	791	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_311	1	A	INVALID	STUCK	F6	807	0	756	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_312	1	A	INVALID	STUCK	F6	816	0	762	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_313	1	A	INVALID	STUCK	F6	822	0	768	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_321	1	A	INVALID	STUCK	F6	811	0	760	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_322	1	A	INVALID	STUCK	F6	820	0	766	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_008	cat_323	1	A	INVALID	STUCK	F6	826	0	772	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_014	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_014	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_014	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_014	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_014	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_014	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_014	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_014	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_014	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_014	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_014	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_014	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_016	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_016	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_016	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_016	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_016	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_016	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_016	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_016	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_016	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_016	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_016	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_016	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_017	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_017	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_017	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_017	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_017	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_017	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_017	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_017	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_017	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_017	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_017	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_017	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_020	cat_311	1	A	INVALID	STUCK	C1	767	0	767	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_020	cat_312	1	A	INVALID	STUCK	C1	776	0	776	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_020	cat_313	1	A	INVALID	STUCK	C1	785	0	785	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_020	cat_321	1	A	INVALID	STUCK	C1	773	0	773	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_020	cat_322	1	A	INVALID	STUCK	C1	782	0	782	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_020	cat_323	1	A	INVALID	STUCK	C1	791	0	791	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_311	1	A	INVALID	STUCK	C9	783	0	767	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_312	1	A	INVALID	STUCK	C9	792	0	776	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_313	1	A	INVALID	STUCK	C9	801	0	785	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_321	1	A	INVALID	STUCK	C9	789	0	773	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_322	1	A	INVALID	STUCK	C9	798	0	782	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_020	cat_323	1	A	INVALID	STUCK	C9	807	0	791	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_311	1	A	INVALID	R	C6	1482	1	915	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_312	1	A	INVALID	R	C6	1503	1	936	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_313	1	A	INVALID	R	C6	1524	1	957	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_321	1	A	INVALID	R	C6	1496	1	929	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_322	1	A	INVALID	R	C6	1517	1	950	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_052	cat_323	1	A	INVALID	R	C6	1538	1	971	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_052	cat_311	1	A	STUCK	STUCK	F7	835	1			STUCK			0	NA	NA	NA	NA
+erase_052	cat_312	1	A	STUCK	STUCK	F7	850	1			STUCK			0	NA	NA	NA	NA
+erase_052	cat_313	1	A	STUCK	STUCK	F7	865	1			STUCK			0	NA	NA	NA	NA
+erase_052	cat_321	1	A	STUCK	STUCK	F7	845	1			STUCK			0	NA	NA	NA	NA
+erase_052	cat_322	1	A	STUCK	STUCK	F7	860	1			STUCK			0	NA	NA	NA	NA
+erase_052	cat_323	1	A	STUCK	STUCK	F7	875	1			STUCK			0	NA	NA	NA	NA
+flip_053	cat_311	1	A	INVALID	R	C6	1489	1	915	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_053	cat_312	1	A	INVALID	R	C6	1510	1	936	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_053	cat_313	1	A	INVALID	R	C6	1531	1	957	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_053	cat_321	1	A	INVALID	R	C6	1503	1	929	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_053	cat_322	1	A	INVALID	R	C6	1524	1	950	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_053	cat_323	1	A	INVALID	R	C6	1545	1	971	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_053	cat_311	1	A	STUCK	STUCK	F8	839	1			STUCK			0	NA	NA	NA	NA
+erase_053	cat_312	1	A	STUCK	STUCK	F8	854	1			STUCK			0	NA	NA	NA	NA
+erase_053	cat_313	1	A	STUCK	STUCK	F8	869	1			STUCK			0	NA	NA	NA	NA
+erase_053	cat_321	1	A	STUCK	STUCK	F8	849	1			STUCK			0	NA	NA	NA	NA
+erase_053	cat_322	1	A	STUCK	STUCK	F8	864	1			STUCK			0	NA	NA	NA	NA
+erase_053	cat_323	1	A	STUCK	STUCK	F8	879	1			STUCK			0	NA	NA	NA	NA
+flip_055	cat_311	1	A	INVALID	R	C6	1478	1	911	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_055	cat_312	1	A	INVALID	R	C6	1499	1	932	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_055	cat_313	1	A	INVALID	R	C6	1520	1	953	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_055	cat_321	1	A	INVALID	R	C6	1492	1	925	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_055	cat_322	1	A	INVALID	R	C6	1513	1	946	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_055	cat_323	1	A	INVALID	R	C6	1534	1	967	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_055	cat_311	1	A	STUCK	STUCK	F7	846	1			STUCK			0	NA	NA	NA	NA
+erase_055	cat_312	1	A	STUCK	STUCK	F7	864	1			STUCK			0	NA	NA	NA	NA
+erase_055	cat_313	1	A	STUCK	STUCK	F7	882	1			STUCK			0	NA	NA	NA	NA
+erase_055	cat_321	1	A	STUCK	STUCK	F7	858	1			STUCK			0	NA	NA	NA	NA
+erase_055	cat_322	1	A	STUCK	STUCK	F7	876	1			STUCK			0	NA	NA	NA	NA
+erase_055	cat_323	1	A	STUCK	STUCK	F7	894	1			STUCK			0	NA	NA	NA	NA
+flip_059	cat_311	1	A	INVALID	R	C6	2055	1	918	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_059	cat_312	1	A	INVALID	R	C6	2102	1	939	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_059	cat_313	1	A	INVALID	R	C6	2466	1	960	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_059	cat_321	1	A	INVALID	R	C6	2050	1	932	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_059	cat_322	1	A	INVALID	R	C6	3922	1	953	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_059	cat_323	1	A	INVALID	R	C6	3257	1	974	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_059	cat_311	1	A	STUCK	STUCK	F8	855	1			STUCK			0	NA	NA	NA	NA
+erase_059	cat_312	1	A	STUCK	STUCK	F8	876	1			STUCK			0	NA	NA	NA	NA
+erase_059	cat_313	1	A	STUCK	STUCK	F8	897	1			STUCK			0	NA	NA	NA	NA
+erase_059	cat_321	1	A	STUCK	STUCK	F8	869	1			STUCK			0	NA	NA	NA	NA
+erase_059	cat_322	1	A	STUCK	STUCK	F8	890	1			STUCK			0	NA	NA	NA	NA
+erase_059	cat_323	1	A	STUCK	STUCK	F8	911	1			STUCK			0	NA	NA	NA	NA
+flip_065	cat_311	1	A	INVALID	R	C6	1478	1	911	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_065	cat_312	1	A	INVALID	R	C6	1499	1	932	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_065	cat_313	1	A	INVALID	R	C6	1520	1	953	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_065	cat_321	1	A	INVALID	R	C6	1492	1	925	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_065	cat_322	1	A	INVALID	R	C6	1513	1	946	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_065	cat_323	1	A	INVALID	R	C6	1534	1	967	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_311	1	A	INVALID	R	C6	1491	1	917	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_312	1	A	INVALID	R	C6	1512	1	938	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_313	1	A	INVALID	R	C6	1533	1	959	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_321	1	A	INVALID	R	C6	1505	1	931	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_322	1	A	INVALID	R	C6	1526	1	952	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_065	cat_323	1	A	INVALID	R	C6	1547	1	973	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_311	1	A	INVALID	R	C6	1506	1	932	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_312	1	A	INVALID	R	C6	1530	1	956	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_313	1	A	INVALID	R	C6	1554	1	980	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_321	1	A	INVALID	R	C6	1522	1	948	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_322	1	A	INVALID	R	C6	1546	1	972	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_066	cat_323	1	A	INVALID	R	C6	1570	1	996	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_066	cat_311	1	A	STUCK	STUCK	R1	885	1			STUCK			0	NA	NA	NA	NA
+erase_066	cat_312	1	A	STUCK	STUCK	R1	906	1			STUCK			0	NA	NA	NA	NA
+erase_066	cat_313	1	A	STUCK	STUCK	R1	927	1			STUCK			0	NA	NA	NA	NA
+erase_066	cat_321	1	A	STUCK	STUCK	R1	899	1			STUCK			0	NA	NA	NA	NA
+erase_066	cat_322	1	A	STUCK	STUCK	R1	920	1			STUCK			0	NA	NA	NA	NA
+erase_066	cat_323	1	A	STUCK	STUCK	R1	941	1			STUCK			0	NA	NA	NA	NA
+flip_072	cat_311	1	A	INVALID	R	C6	3312	2	1181	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_072	cat_312	1	A	INVALID	R	C6	3932	2	1214	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_072	cat_313	1	A	INVALID	R	C6	4582	2	1247	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_072	cat_321	1	A	INVALID	R	C6	3715	2	1203	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_072	cat_322	1	A	INVALID	R	C6	4359	2	1236	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_072	cat_323	1	A	INVALID	R	C6	5033	2	1269	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_311	1	A	INVALID	STUCK	F6	1317	2	1181	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_312	1	A	INVALID	STUCK	F6	1356	2	1214	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_313	1	A	INVALID	STUCK	F6	1395	2	1247	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_321	1	A	INVALID	STUCK	F6	1343	2	1203	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_322	1	A	INVALID	STUCK	F6	1382	2	1236	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_072	cat_323	1	A	INVALID	STUCK	F6	1421	2	1269	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_311	1	A	INVALID	STUCK	C7	915	1	915	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_312	1	A	INVALID	STUCK	C7	936	1	936	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_313	1	A	INVALID	STUCK	C7	957	1	957	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_321	1	A	INVALID	STUCK	C7	929	1	929	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_322	1	A	INVALID	STUCK	C7	950	1	950	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_081	cat_323	1	A	INVALID	STUCK	C7	971	1	971	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_311	1	A	INVALID	STUCK	C9	917	1	915	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_312	1	A	INVALID	STUCK	C9	938	1	936	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_313	1	A	INVALID	STUCK	C9	959	1	957	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_321	1	A	INVALID	STUCK	C9	931	1	929	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_322	1	A	INVALID	STUCK	C9	952	1	950	Estado Rico	INVALID			0	NA	NA	NA	NA
+erase_081	cat_323	1	A	INVALID	STUCK	C9	973	1	971	Estado Rico	INVALID			0	NA	NA	NA	NA
+flip_089	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_089	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_089	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_089	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_089	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_089	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_089	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_089	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_089	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_089	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_089	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_089	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_090	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_090	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_090	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_090	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_090	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_090	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_090	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_090	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_090	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_090	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_090	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_090	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_091	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_091	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_091	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_091	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_091	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_091	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_091	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_091	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_091	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_091	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_091	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_091	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+move_L_R	cat_311	1	A	R	R	C6	3300	7			complete	6	head,relative	1	1	1	1	1
+move_L_R	cat_312	1	A	R	R	C6	3917	8			complete	7	head,relative	1	1	1	1	1
+move_L_R	cat_313	1	A	R	R	C6	4564	9			complete	8	head,relative	1	1	1	1	1
+move_L_R	cat_321	1	A	R	R	C6	3701	8			complete	7	head,relative	1	1	1	1	1
+move_L_R	cat_322	1	A	R	R	C6	4342	9			complete	8	head,relative	1	1	1	1	1
+move_L_R	cat_323	1	A	R	R	C6	5013	10			complete	9	head,relative	1	1	1	1	1
+move_L_S	cat_311	1	A	BOUND	BOUND	C7	44141	65			BOUND	6	head,relative	1	NA	NA	NA	NA
+move_L_S	cat_312	1	A	BOUND	BOUND	C7	45069	65			BOUND	7	head,relative	1	NA	NA	NA	NA
+move_L_S	cat_313	1	A	BOUND	BOUND	C7	45991	65			BOUND	8	head,relative	1	NA	NA	NA	NA
+move_L_S	cat_321	1	A	BOUND	BOUND	C7	44511	65			BOUND	7	head,relative	1	NA	NA	NA	NA
+move_L_S	cat_322	1	A	BOUND	BOUND	C7	45433	65			BOUND	8	head,relative	1	NA	NA	NA	NA
+move_L_S	cat_323	1	A	BOUND	BOUND	C7	46349	65			BOUND	9	head,relative	1	NA	NA	NA	NA
+flip_095	cat_311	1	A	INVALID	R	C6	2691	5	2079	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_095	cat_312	1	A	INVALID	R	C6	3290	6	2678	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_095	cat_313	1	A	INVALID	R	C6	3919	7	3307	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_095	cat_321	1	A	INVALID	R	C6	3080	6	2468	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_095	cat_322	1	A	INVALID	R	C6	3703	7	3091	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_095	cat_323	1	A	INVALID	R	C6	4356	8	3744	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_311	1	A	INVALID	A	ACEPTA	20147	5	2076	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_312	1	A	INVALID	A	ACEPTA	24533	6	2675	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_313	1	A	INVALID	A	ACEPTA	29099	7	3304	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_321	1	A	INVALID	A	ACEPTA	23987	6	2465	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_322	1	A	INVALID	A	ACEPTA	28517	7	3088	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_095	cat_323	1	A	INVALID	A	ACEPTA	33227	8	3741	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_098	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+flip_098	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+flip_098	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+flip_098	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+flip_098	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+flip_098	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+erase_098	cat_311	0	A	A	A	ACEPTA	20147	34			complete			0	0	0	0	0
+erase_098	cat_312	0	A	A	A	ACEPTA	24533	40			complete			0	0	0	0	0
+erase_098	cat_313	0	A	A	A	ACEPTA	29099	46			complete			0	0	0	0	0
+erase_098	cat_321	0	A	A	A	ACEPTA	23987	40			complete			0	0	0	0	0
+erase_098	cat_322	0	A	A	A	ACEPTA	28517	46			complete			0	0	0	0	0
+erase_098	cat_323	0	A	A	A	ACEPTA	33227	52			complete			0	0	0	0	0
+flip_107	cat_311	1	A	INVALID	BOUND	C7	75117	5	2075	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_107	cat_312	1	A	INVALID	BOUND	C7	74826	6	2674	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_107	cat_313	1	A	INVALID	BOUND	C7	74553	7	3303	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_107	cat_321	1	A	INVALID	BOUND	C7	74268	6	2464	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_107	cat_322	1	A	INVALID	BOUND	C7	73995	7	3087	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_107	cat_323	1	A	INVALID	BOUND	C7	73740	8	3740	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_311	1	A	INVALID	BOUND	C7	75117	5	2075	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_312	1	A	INVALID	BOUND	C7	74826	6	2674	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_313	1	A	INVALID	BOUND	C7	74553	7	3303	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_321	1	A	INVALID	BOUND	C7	74268	6	2464	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_322	1	A	INVALID	BOUND	C7	73995	7	3087	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_107	cat_323	1	A	INVALID	BOUND	C7	73740	8	3740	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_108	cat_311	1	A	INVALID	BOUND	C7	44341	5	2074	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+flip_108	cat_312	1	A	INVALID	BOUND	C7	44336	6	2673	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+flip_108	cat_313	1	A	INVALID	BOUND	C7	45527	7	3302	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+flip_108	cat_321	1	A	INVALID	BOUND	C7	44234	6	2463	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+flip_108	cat_322	1	A	INVALID	BOUND	C7	44682	7	3086	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+flip_108	cat_323	1	A	INVALID	BOUND	C7	45329	8	3739	Cambio de extensión	INVALID			0	NA	NA	NA	NA
+erase_108	cat_311	1	A	INVALID	BOUND	C7	44341	5	2074	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_108	cat_312	1	A	INVALID	BOUND	C7	44336	6	2673	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_108	cat_313	1	A	INVALID	BOUND	C7	45527	7	3302	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_108	cat_321	1	A	INVALID	BOUND	C7	44234	6	2463	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_108	cat_322	1	A	INVALID	BOUND	C7	44682	7	3086	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_108	cat_323	1	A	INVALID	BOUND	C7	45329	8	3739	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_311	1	A	INVALID	R	C6	3210	5	2076	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_312	1	A	INVALID	R	C6	3827	6	2675	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_313	1	A	INVALID	R	C6	4474	7	3304	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_321	1	A	INVALID	R	C6	3611	6	2465	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_322	1	A	INVALID	R	C6	4252	7	3088	Cinta Rico	INVALID			0	NA	NA	NA	NA
+flip_109	cat_323	1	A	INVALID	R	C6	4923	8	3741	Cinta Rico	INVALID			0	NA	NA	NA	NA
+erase_109	cat_311	1	A	BOUND	BOUND	C7	64557	65			BOUND	5	relative	1	NA	NA	NA	NA
+erase_109	cat_312	1	A	BOUND	BOUND	C7	64619	65			BOUND	6	relative	1	NA	NA	NA	NA
+erase_109	cat_313	1	A	BOUND	BOUND	C7	64693	65			BOUND	7	relative	1	NA	NA	NA	NA
+erase_109	cat_321	1	A	BOUND	BOUND	C7	64061	65			BOUND	6	relative	1	NA	NA	NA	NA
+erase_109	cat_322	1	A	BOUND	BOUND	C7	64135	65			BOUND	7	relative	1	NA	NA	NA	NA
+erase_109	cat_323	1	A	BOUND	BOUND	C7	64221	65			BOUND	8	relative	1	NA	NA	NA	NA
+move_S_L	cat_311	1	A	A	A	ACEPTA	20154	34			complete	33	head,relative	1	0	1	1	1
+move_S_L	cat_312	1	A	A	A	ACEPTA	24540	40			complete	39	head,relative	1	0	1	1	1
+move_S_L	cat_313	1	A	A	A	ACEPTA	29106	46			complete	45	head,relative	1	0	1	1	1
+move_S_L	cat_321	1	A	A	A	ACEPTA	23994	40			complete	39	head,relative	1	0	1	1	1
+move_S_L	cat_322	1	A	A	A	ACEPTA	28524	46			complete	45	head,relative	1	0	1	1	1
+move_S_L	cat_323	1	A	A	A	ACEPTA	33234	52			complete	51	head,relative	1	0	1	1	1
+move_S_R	cat_311	1	A	A	A	ACEPTA	20152	34			complete	33	head,relative	1	0	1	1	1
+move_S_R	cat_312	1	A	A	A	ACEPTA	24538	40			complete	39	head,relative	1	0	1	1	1
+move_S_R	cat_313	1	A	A	A	ACEPTA	29104	46			complete	45	head,relative	1	0	1	1	1
+move_S_R	cat_321	1	A	A	A	ACEPTA	23992	40			complete	39	head,relative	1	0	1	1	1
+move_S_R	cat_322	1	A	A	A	ACEPTA	28522	46			complete	45	head,relative	1	0	1	1	1
+move_S_R	cat_323	1	A	A	A	ACEPTA	33232	52			complete	51	head,relative	1	0	1	1	1
+move_R_L	cat_311	1	A	R	R	C6	1489	2			complete	1	head,relative	1	1	1	1	1
+move_R_L	cat_312	1	A	R	R	C6	1510	2			complete	1	head,relative	1	1	1	1	1
+move_R_L	cat_313	1	A	R	R	C6	1531	2			complete	1	head,relative	1	1	1	1	1
+move_R_L	cat_321	1	A	R	R	C6	1503	2			complete	1	head,relative	1	1	1	1	1
+move_R_L	cat_322	1	A	R	R	C6	1524	2			complete	1	head,relative	1	1	1	1	1
+move_R_L	cat_323	1	A	R	R	C6	1545	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_311	1	A	R	R	C6	1484	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_312	1	A	R	R	C6	1505	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_313	1	A	R	R	C6	1526	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_321	1	A	R	R	C6	1498	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_322	1	A	R	R	C6	1519	2			complete	1	head,relative	1	1	1	1	1
+move_R_S	cat_323	1	A	R	R	C6	1540	2			complete	1	head,relative	1	1	1	1	1

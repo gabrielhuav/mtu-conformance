@@ -1,0 +1,51 @@
+variant	row	field	tape	old	new
+flip_007	7	write	2	0	1
+erase_007	7	write	2	0	_
+flip_008	8	write	2	1	0
+erase_008	8	write	2	1	_
+flip_014	14	write	2	0	1
+erase_014	14	write	2	0	_
+flip_016	16	write	2	0	1
+erase_016	16	write	2	0	_
+flip_017	17	write	2	0	1
+erase_017	17	write	2	0	_
+flip_020	20	write	3	0	1
+erase_020	20	write	3	0	_
+flip_052	52	write	4	0	1
+erase_052	52	write	4	0	_
+flip_053	53	write	4	1	0
+erase_053	53	write	4	1	_
+flip_055	55	write	4	0	1
+erase_055	55	write	4	0	_
+flip_059	59	write	4	1	0
+erase_059	59	write	4	1	_
+flip_065	65	write	2	0	1
+erase_065	65	write	2	0	_
+flip_066	66	write	2	1	0
+erase_066	66	write	2	1	_
+flip_072	72	write	2	1	0
+erase_072	72	write	2	1	_
+flip_081	81	write	3	0	1
+erase_081	81	write	3	0	_
+flip_089	89	write	2	0	1
+erase_089	89	write	2	0	_
+flip_090	90	write	2	0	1
+erase_090	90	write	2	0	_
+flip_091	91	write	2	0	1
+erase_091	91	write	2	0	_
+move_L_R	94	to		19	18
+move_L_S	94	to		19	20
+flip_095	95	write	2	1	0
+erase_095	95	write	2	1	_
+flip_098	98	write	2	1	0
+erase_098	98	write	2	1	_
+flip_107	107	write	2	0	1
+erase_107	107	write	2	0	_
+flip_108	108	write	2	0	1
+erase_108	108	write	2	0	_
+flip_109	109	write	2	0	1
+erase_109	109	write	2	0	_
+move_S_L	113	to		20	19
+move_S_R	113	to		20	18
+move_R_L	114	to		18	19
+move_R_S	114	to		18	20

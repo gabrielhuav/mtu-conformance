@@ -1,0 +1,316 @@
+{
+  "bound": 64,
+  "micro_limit": 100000,
+  "attempted": 6,
+  "admitted": 6,
+  "programs": 1,
+  "models": {
+    "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+    "rico": "84603c60ae027fae9dfc357ec69cf77c8290c9d288591d76efc20efe146943b8",
+    "trace": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9"
+  },
+  "reference_views": 258,
+  "pooled": {
+    "total": 300,
+    "status": {
+      "BOUND": 12,
+      "INVALID": 138,
+      "STUCK": 36,
+      "complete": 114
+    },
+    "invalid": {
+      "Cambio de extensión": 6,
+      "Cinta Rico": 108,
+      "Estado Rico": 24
+    },
+    "raw_end": {
+      "A": 102,
+      "BOUND": 36,
+      "R": 90,
+      "STUCK": 72
+    },
+    "active_pairs": 216,
+    "complete_active_pairs": 30,
+    "active_variants": 36,
+    "complete_active_variants": 5,
+    "variants_active_only_unscored": [
+      "erase_007",
+      "erase_008",
+      "erase_020",
+      "erase_052",
+      "erase_053",
+      "erase_055",
+      "erase_059",
+      "erase_065",
+      "erase_066",
+      "erase_072",
+      "erase_081",
+      "erase_095",
+      "erase_107",
+      "erase_108",
+      "erase_109",
+      "flip_007",
+      "flip_008",
+      "flip_020",
+      "flip_052",
+      "flip_053",
+      "flip_055",
+      "flip_059",
+      "flip_065",
+      "flip_066",
+      "flip_072",
+      "flip_081",
+      "flip_095",
+      "flip_107",
+      "flip_108",
+      "flip_109",
+      "move_L_S"
+    ],
+    "variants_active_complete_undetected": [],
+    "unscored_prefix_diff": 12,
+    "detections": {
+      "decision": 18,
+      "configuration": 30,
+      "terminal": 30,
+      "all": 30
+    },
+    "variants": {
+      "decision": 3,
+      "configuration": 5,
+      "terminal": 5,
+      "all": 5
+    },
+    "extra_pairs": 0,
+    "variants_with_extra_pair": [],
+    "variants_only_stepwise": []
+  },
+  "operators": {
+    "erase": {
+      "total": 132,
+      "status": {
+        "BOUND": 6,
+        "INVALID": 54,
+        "STUCK": 30,
+        "complete": 42
+      },
+      "invalid": {
+        "Cinta Rico": 42,
+        "Estado Rico": 12
+      },
+      "raw_end": {
+        "A": 48,
+        "BOUND": 18,
+        "R": 12,
+        "STUCK": 54
+      },
+      "active_pairs": 90,
+      "complete_active_pairs": 0,
+      "active_variants": 15,
+      "complete_active_variants": 0,
+      "variants_active_only_unscored": [
+        "erase_007",
+        "erase_008",
+        "erase_020",
+        "erase_052",
+        "erase_053",
+        "erase_055",
+        "erase_059",
+        "erase_065",
+        "erase_066",
+        "erase_072",
+        "erase_081",
+        "erase_095",
+        "erase_107",
+        "erase_108",
+        "erase_109"
+      ],
+      "variants_active_complete_undetected": [],
+      "unscored_prefix_diff": 6,
+      "detections": {
+        "decision": 0,
+        "configuration": 0,
+        "terminal": 0,
+        "all": 0
+      },
+      "variants": {
+        "decision": 0,
+        "configuration": 0,
+        "terminal": 0,
+        "all": 0
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": [],
+      "variants_only_stepwise": []
+    },
+    "flip": {
+      "total": 132,
+      "status": {
+        "INVALID": 84,
+        "STUCK": 6,
+        "complete": 42
+      },
+      "invalid": {
+        "Cambio de extensión": 6,
+        "Cinta Rico": 66,
+        "Estado Rico": 12
+      },
+      "raw_end": {
+        "A": 42,
+        "BOUND": 12,
+        "R": 60,
+        "STUCK": 18
+      },
+      "active_pairs": 90,
+      "complete_active_pairs": 0,
+      "active_variants": 15,
+      "complete_active_variants": 0,
+      "variants_active_only_unscored": [
+        "flip_007",
+        "flip_008",
+        "flip_020",
+        "flip_052",
+        "flip_053",
+        "flip_055",
+        "flip_059",
+        "flip_065",
+        "flip_066",
+        "flip_072",
+        "flip_081",
+        "flip_095",
+        "flip_107",
+        "flip_108",
+        "flip_109"
+      ],
+      "variants_active_complete_undetected": [],
+      "unscored_prefix_diff": 0,
+      "detections": {
+        "decision": 0,
+        "configuration": 0,
+        "terminal": 0,
+        "all": 0
+      },
+      "variants": {
+        "decision": 0,
+        "configuration": 0,
+        "terminal": 0,
+        "all": 0
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": [],
+      "variants_only_stepwise": []
+    },
+    "move": {
+      "total": 36,
+      "status": {
+        "BOUND": 6,
+        "complete": 30
+      },
+      "invalid": {},
+      "raw_end": {
+        "A": 12,
+        "BOUND": 6,
+        "R": 18
+      },
+      "active_pairs": 36,
+      "complete_active_pairs": 30,
+      "active_variants": 6,
+      "complete_active_variants": 5,
+      "variants_active_only_unscored": [
+        "move_L_S"
+      ],
+      "variants_active_complete_undetected": [],
+      "unscored_prefix_diff": 6,
+      "detections": {
+        "decision": 18,
+        "configuration": 30,
+        "terminal": 30,
+        "all": 30
+      },
+      "variants": {
+        "decision": 3,
+        "configuration": 5,
+        "terminal": 5,
+        "all": 5
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": [],
+      "variants_only_stepwise": []
+    }
+  },
+  "families": {
+    "cat": {
+      "total": 300,
+      "status": {
+        "BOUND": 12,
+        "INVALID": 138,
+        "STUCK": 36,
+        "complete": 114
+      },
+      "invalid": {
+        "Cambio de extensión": 6,
+        "Cinta Rico": 108,
+        "Estado Rico": 24
+      },
+      "raw_end": {
+        "A": 102,
+        "BOUND": 36,
+        "R": 90,
+        "STUCK": 72
+      },
+      "active_pairs": 216,
+      "complete_active_pairs": 30,
+      "active_variants": 36,
+      "complete_active_variants": 5,
+      "variants_active_only_unscored": [
+        "erase_007",
+        "erase_008",
+        "erase_020",
+        "erase_052",
+        "erase_053",
+        "erase_055",
+        "erase_059",
+        "erase_065",
+        "erase_066",
+        "erase_072",
+        "erase_081",
+        "erase_095",
+        "erase_107",
+        "erase_108",
+        "erase_109",
+        "flip_007",
+        "flip_008",
+        "flip_020",
+        "flip_052",
+        "flip_053",
+        "flip_055",
+        "flip_059",
+        "flip_065",
+        "flip_066",
+        "flip_072",
+        "flip_081",
+        "flip_095",
+        "flip_107",
+        "flip_108",
+        "flip_109",
+        "move_L_S"
+      ],
+      "variants_active_complete_undetected": [],
+      "unscored_prefix_diff": 12,
+      "detections": {
+        "decision": 18,
+        "configuration": 30,
+        "terminal": 30,
+        "all": 30
+      },
+      "variants": {
+        "decision": 3,
+        "configuration": 5,
+        "terminal": 5,
+        "all": 5
+      },
+      "extra_pairs": 0,
+      "variants_with_extra_pair": [],
+      "variants_only_stepwise": []
+    }
+  }
+}
