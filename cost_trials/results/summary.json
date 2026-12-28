@@ -1,0 +1,22 @@
+{
+  "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+  "model": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+  "variants": "read_01_BACK",
+  "comparisons": 760,
+  "groups": {
+    "same_action": 380,
+    "write_control": 380
+  },
+  "runs": 1520,
+  "paired_views": 4104,
+  "same_action_views": 2052,
+  "direct_acceptance": 76,
+  "continuation": 304,
+  "heterogeneous": 280,
+  "hits": 1368,
+  "min_gap": 10,
+  "max_gap": 2259,
+  "observed_gap": 134872,
+  "prediction_errors": 0,
+  "negative_control_tape_differences": 380
+}
