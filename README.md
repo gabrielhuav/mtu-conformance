@@ -2,6 +2,16 @@
 
 **Paper 2 · Prototipo privado de investigación · Autor propuesto del manuscrito, Gabriel Hurtado Avilés**
 
+## Primer borrador integrado · 28 de diciembre de 2026
+
+[Artículo en inglés, 15 páginas](manuscript/paper-2.pdf) · [Fuentes editables](manuscript/paper-2-source.zip) · [Simulador portátil](simulator/MTU.html) · [Arbitraje simulado y respuestas](review/README.md) · [ZIP para revisión](review/paper-2-review.zip)
+
+Para reproducir la lámina III-225, descarga y abre `simulator/MTU.html` sin conexión. Con `0101` pulsa dos veces **Regla**. Se alcanza q3 en 90 micropasos y quedan dos símbolos por leer. La entrada `0000` termina sin aceptación en 250 micropasos. El ejemplo de recuperación permite ver una escritura que luego desaparece.
+
+Los cuatro intérpretes coincidieron en 2.210 configuraciones de 877 casos. Al comprobar la configuración final en vez de usar solo el veredicto, el primer catálogo revela 774 discrepancias adicionales. Al conservar también el historial y la carga, observar pasos interiores aporta 8, 10 y 0 pares más en las tres baterías externas. En los pares concluyentes, la observación completa y el registro terminal con historial detectan las mismas variantes en cada batería. La [auditoría](manuscript/audit.json), la [medición de la observación](observation_cost/README.md) y el [contraste de órdenes](replication/order.tsv) respaldan el borrador.
+
+El [mapa de la Unidad III](manuscript/course-notes.md) y las [notas de reproducción](manuscript/README.md) acompañan al artículo. Los dictámenes son simulados. El manuscrito sigue pendiente de validación del autor y de depósito antes de presentarlo a una revista.
+
 ¿Podemos detectar una simulación equivocada incluso cuando el resultado final coincide? Este proyecto surgió en un curso de Teoría de la Computación de ESCOM-IPN. La lámina III-225 mostró dos discrepancias en una máquina universal de cuatro cintas. Aquí se genera un intérprete nuevo para JFLAP 7.1 y se comparan sus configuraciones con las de una máquina ordinaria ejecutada en Python.
 
 [Máquina JFLAP](model/mtu.jff) · [Diseño y argumento de corrección](docs/diseno.md) · [Estudio y resultados](docs/estudio.md) · [Antecedentes y autoría](docs/procedencia.md)

@@ -1,0 +1,50 @@
+INTERNAL REVIEW EXERCISE
+Beyond output equivalence
+Research article • First draft • 28 December 2026
+
+This is a simulated review. No journal has received the work.
+Start with manuscript/paper-2-anonymous.pdf. Software citations are retained
+and may indirectly identify the course. Do not distribute this private packet.
+
+1. Is the difference between detecting a pair and detecting a variant clear?
+2. Do the exclusions change the scope of the empirical conclusions?
+3. Does the mathematical argument distinguish the phase assumptions from
+   the machine-checked theorem? Can the changed-write controls refute a
+   stronger claim?
+4. Which result would require new independent data before publication?
+5. Recommend acceptance, minor revision, major revision or rejection.
+   List the decisive evidence and identify any claims that need correction.
+
+Offline demonstration
+Open simulator/MTU.html directly in a current browser. The interface is in
+Spanish. Choose III-225 / 0101. Press Regla twice to see acceptance after
+two source steps and 90 physical transitions. For 0000, after four source
+steps the next search fails at transition 250. The S example restores a
+written symbol. Use Micropaso for a single physical transition.
+The four-tape implementation is model/mtu.jff. The course example in
+examples/slide225.json can also be loaded into the simulator editor.
+
+Evidence checks
+Extract this entire archive. From its root use Python 3.12, standard library.
+
+    python review/check.py
+
+This checks the SHA-256 file manifest, counts in Tables 2 through 5, the
+palindrome classifications, the selection-order replay and the cost gaps.
+The timing check uses the original JVM logs. The script reads recorded rows.
+It does not regenerate experiments, run student software or contact a server.
+Paired rows use 1 for a disagreement and 0 for agreement. NA in terminal
+marks an excluded outcome. The first field records the first differing step,
+starting at zero after initialization. A blank first field denotes no match
+for that criterion. In rodger/results/cases.tsv trace denotes the proposed
+model and book denotes Rodger and Finley.
+
+Optional formal checks with Lean 4.12.0 and its standard library
+
+    lean proof/Simulation.lean
+    lean proof/Blocks.lean
+    lean proof/cost_general/Cost.lean
+
+This packet supports review of recorded evidence. The full experiment code
+remains in the private research repository. The JFLAP binary, third-party
+models, private course materials and the author's correspondence are excluded.
