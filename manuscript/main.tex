@@ -1,0 +1,141 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,fancyhdr,xcolor,hyperref}
+\usepackage[left=24mm,right=24mm,top=23mm,bottom=23mm,headheight=15pt]{geometry}
+\definecolor{navy}{HTML}{183650}
+\definecolor{sea}{HTML}{006860}
+\definecolor{pale}{HTML}{EBF4F2}
+\definecolor{slate}{HTML}{435668}
+\newif\ifblind
+\ifdefined\reviewcopy\blindtrue\else\blindfalse\fi
+\ifblind\def\byline{Anonymous manuscript}\else\def\byline{Gabriel Hurtado Avilés}\fi
+\hypersetup{pdfauthor={\byline},pdftitle={Beyond output equivalence: Semantic and cost-based conformance testing of universal Turing machine interpreters},colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy}\sffamily\bfseries INTERPRETER CONFORMANCE}
+\fancyhead[R]{\small\color{sea}\sffamily RESEARCH ARTICLE \enspace / \enspace DRAFT 1}
+\fancyfoot[L]{\small\sffamily\color{slate}\byline\quad $\cdot$ \quad 28 December 2026}
+\fancyfoot[R]{\small\sffamily\color{navy}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\linespread{1.055}\raggedbottom
+\renewcommand{\arraystretch}{1.17}
+\newcommand{\head}[2]{\par{\Large\color{navy}\sffamily\bfseries #1\enspace #2\par}\smallskip}
+\newcommand{\sub}[1]{\par\smallskip{\large\color{sea}\sffamily\bfseries #1\par}}
+\newcommand{\lead}[1]{\textbf{\color{navy}#1}\enspace}
+\newcommand{\labelt}[2]{\par\smallskip{\small\sffamily\color{navy}\textbf{Table #1.}\enspace #2\par}\nobreak}
+\newcommand{\note}[1]{\par\begingroup\small\color{slate}#1\par\endgroup}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{navy}#1}}\par\endgroup}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\blank}{\square}
+\newcommand{\bbar}[1]{\textcolor{sea}{\rule{#1mm}{5pt}}}
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{23}{27}\selectfont Beyond output equivalence\par}
+{\sffamily\bfseries\color{navy}\fontsize{16}{19}\selectfont Semantic and cost-based conformance testing of universal Turing machine interpreters\par}
+\medskip
+{\sffamily\bfseries\color{sea}\byline\par}
+\ifblind{\small Author details withheld for internal review.\par}
+\else{\small Escuela Superior de Cómputo, Instituto Politécnico Nacional, Mexico City, Mexico\par}\fi
+\smallskip
+\head{}{Abstract}
+\begingroup\small
+\lead{Context}A universal interpreter may return the expected output after an incorrect intermediate write. It may also take a different internal path while reproducing every logical state.
+\par\lead{Objectives}We ask what is gained by observing initial and intermediate configurations, and when a change in interpreter cost reveals a path hidden from a semantic check.
+\par\lead{Methods}We align source steps across four JFLAP interpreters. We compare nested observation strategies on two collections of external programs with 82 variants of a new four-tape interpreter, and on a separate unary architecture with 50 variants. We formalize a conditional cost identity in Lean and test its predictions in JFLAP.
+\par\lead{Results}All four unmodified interpreters matched 2,210 source configurations on 877 shared cases. In the first mutation panel, checking the final configuration distinguished 774 more pairs than the decision alone. Relative to a terminal record including movement history, all views distinguished 20 additional executions among 5,966 evaluable pairs in one collection and 18 among 9,427 in another. Once initialization was included, the respective increments were eight and ten. Both additional cases among 1,253 evaluable unary pairs arose at initialization. Among completed pairs in each external panel, the terminal record and all views detected the same variants. The cost identity matched all 380 same-action pairs and also predicted the cost gaps in 380 deliberately incorrect write controls.
+\par\lead{Conclusion}Intermediate observations localized recoverable discrepancies on particular inputs. Their incremental yield depended on the task and the information already retained. An exact transition count can distinguish internal paths, but cannot certify a write.
+\par\medskip\textbf{Keywords}\quad Differential testing, test oracles, mutation testing, universal Turing machines, operational semantics, JFLAP.
+\par\endgroup
+\sub{1 \quad Introduction}
+A simulator is often checked by asking whether the simulated machine accepts a word. A stronger check inspects its final tape. Consider a program that writes a one over a zero, stays on that cell, then writes zero and accepts. A faulty first write can leave the final tape, state, head, step count and movement sequence unchanged. A single observation between the writes exposes the difference. This example proves that a distinction is possible. How often it matters for other programs is an empirical question.
+
+\newpage
+\head{1.1}{From a course example to a testable contract}
+The study grew out of a Theory of Computation course. A laboratory exercise paired a conventional machine with a universal encoding. In a three-rule reconstruction of Example 2 of Copstein and Melo \cite{copstein}, state $q_1$ advances on zero to $q_2$, $q_2$ loops on zero and advances on one to $q_3$. All three rules preserve their symbols and move right. If $q_3$ is final and acceptance is immediate, the language is $0^+1\{0,1\}^*$. Requiring a blank after the one would change the specification.
+
+On \code{0101} this reconstruction accepts after two moves with an unread suffix. On \code{0000} it halts without acceptance on the blank. The historical interpreter in the course produced the opposite decisions under its input convention. The original report already describes the interruption on \code{0101}. Its encoding does not carry the explicit final-state set used in our reconstruction. These observations motivate making the stopping convention explicit. None of the three rules requires a stationary move.
+
+Rico Espluga's published revision \cite{rico} addresses stationary moves and stopping behavior in the earlier design. We use that implementation as a comparator. We designed a different four-tape interpreter with fixed-width state identifiers, local writes and an explicit movement history. Our study asks three questions.
+
+\boxnote{\textbf{RQ1}\quad Can different encodings be compared at the same source steps?\\[3pt]
+\textbf{RQ2}\quad Which discrepancies require initialization or interior observations after a complete terminal check?\\[3pt]
+\textbf{RQ3}\quad When can a transition count distinguish executions with identical logical views, and what does the count fail to establish?}
+
+\sub{1.2 \quad Related work and contribution}
+Weak and firm mutation testing differentiate local changes from effects that survive to later checkpoints \cite{howden,woodward}. Transient errors have been studied across events \cite{memon}. Li and Offutt vary the information and frequency of test oracles \cite{li}. Work on infection, coincidental correctness and propagation explains why reaching a change need not reveal it at the output \cite{voas,assi,patel,du}. These distinctions motivate our separate measurements of activation, immediate physical change, logical disagreement and terminal detection.
+
+Differential monitoring and tests of interpreters and language specifications compare multiple executable accounts of behavior \cite{monitor,jest,polito}. Simulation relations already permit several target steps for one source step \cite{leroy}. Existing work describes universal machines in JFLAP \cite{rodger,sumitha}, state invariants and traces \cite{morazan}, and formalized universal simulation \cite{asperti,forster}. Our contribution is a reproducible comparison of where information is lost in these particular projections, coupled with an implementation-specific cost identity and controls for its converse.
+
+\newpage
+\head{2}{The proposed four-tape interpreter}
+\sub{2.1 \quad Machine and input}
+Let $M=(Q,\Gamma,\blank,q_0,F,\delta)$ have a deterministic partial transition function on $(Q\setminus F)\times\Gamma$. A configuration is $(q,T,h,\tau)$, where $T$ is a tape indexed by the integers with finite nonblank support, $h$ is the head coordinate and $\tau$ records past moves. A rule $\delta(q,T(h))=(y,d,t)$ produces
+\[
+     (t,T[h\gets y],h+v(d),\tau d),\qquad
+     v(L)=-1,\quad v(S)=0,\quad v(R)=1.
+\]
+Initially $h=0$, $\tau$ is empty and the first letter, if present, occupies cell zero. All cells outside the input are blank. A final state accepts immediately. An undefined rule elsewhere halts without acceptance. A finite budget ending at a nonfinal boundary is inconclusive until a missing rule or a terminal state has been established.
+
+The interpreter $U$ has 20 control states and 100 transitions. Its four tapes have separate roles. Let $b=\max(1,\lceil\log_2|Q|\rceil)$. State $q$ receives a zero-padded binary identifier $u(q)$ of length $b$. The bit string is followed, where specified, by a flag $f(q)$ equal to \code{A} for a final state and \code{N} otherwise. The data tape alphabet is $0,1,X,\blank$ with the blank represented by \code{B} inside a rule. For word $w$ and records $\rho_1,\ldots,\rho_r$, the initial string on tape 1 is
+\[
+ \code{i}\,w\,\code{p}\,u(q_0)f(q_0)\rho_1\cdots\rho_r\code{e},
+ \qquad \rho_k=\code{r}\,u(q)\code{c}\,\widehat x\,\widehat y\,d\,u(t)f(t).
+\]
+Each record has length $\ell=2b+6$. The encoder checks identifiers, symbols, directions, uniqueness of keys and absence of outgoing rules from finals. The interpreter assumes well-formed input. The remaining tapes start blank. Figure 1 shows a search boundary after the first rule of the course machine.
+
+\boxnote{\small\sffamily\textbf{Figure 1. A logical boundary on input 0101 after one source rule}\\[5pt]
+\begin{tabular}{@{}lll@{}}
+T1 & Program & \texttt{i0101p00N}\,$\triangleright$\,\texttt{r00c00R01N}\,\ldots\,\texttt{e}\\
+T2 & Data & $\blank\quad 0\quad\boxed{1}\quad 0\quad 1\quad\blank$\\
+T3 & State & $\boxed{\mathtt{0}}\,\mathtt{1}$ \quad (identifier of $q_2$)\\
+T4 & Movement log & $\mathtt{R}\,\boxed{\blank}$\\
+\end{tabular}\\[4pt]
+The triangle marks the next record to scan. Boxes mark tape heads. The next rule reaches the final state while two input symbols remain.}
+
+\sub{2.2 \quad Simulation invariant}
+At a search boundary T1 points to the first record or the terminator. T2 represents $T$ relative to its initial head position. T3 points to the first bit of $u(q)$. T4 points immediately beyond $\tau$. Initialization copies $w$, returns to its start, loads the identifier and reads the initial flag. The invariant also covers the empty word and an initially accepting state.
+
+\newpage
+\head{2.3}{Preservation and observation boundaries}
+\lead{Proposition 1.}For well-formed encodings, the logical projection of $U$ preserves each finite source prefix, both halting outcomes and divergence.
+
+\lead{Argument.}Initialization establishes the invariant in Section 2.2. Assume it holds before a nonfinal step. Scanning compares state bits from left to right. A mismatch consumes the rest of the record and rewinds the state tape. A matching identifier triggers a symbol comparison. Every failed comparison advances to the next record and restores the state cursor, without changing data or history. The finite table therefore yields either the unique matching rule or its terminator. The latter preserves the last logical configuration and reports a missing rule.
+
+On a match the interpreter writes the selected symbol once, moves the data head, appends the movement and replaces all $b$ state bits. A final flag leads to acceptance. Otherwise, returning to the first record and rewinding the state tape restores the invariant for the successor. Every internal loop consumes a finite segment of input, a state code or a scanned table prefix. Induction gives agreement on every finite prefix. No internal phase can diverge while simulating a finite number of steps. This gives the claim for infinite runs as well. \hfill$\square$
+
+\lead{Finite alphabets.}For a larger source alphabet, a compiler assigns distinct binary blocks of width $a=\max(1,\lceil\log_2|\Gamma|\rceil)$ to nonblank symbols and $a$ physical blanks to the logical blank. Logical cell $z$ occupies positions $az$ through $az+a-1$, including negative indices. Reading a block and writing it back in reverse traversal restores its leftmost position. A stationary rule takes $2a$ compiled steps. Moving to an adjacent block takes $3a$. An undefined rule requires $a$ reads. The projection retains only complete logical boundaries and reconstructs the logical movement sequence from the completed actions. The time identity in Section 5 applies to physical compiled steps. We tested this extension separately on 170 inputs. The 345 recorded rows include three missing-rule reports, leaving 342 logical configurations.
+
+\sub{2.4 \quad Recovering a common view}
+The decoder maps a physical configuration to a source identifier, head coordinate and sparse tape. It checks the representation before comparing values. A view with malformed blocks or an impossible cursor has its own outcome. It cannot establish that a source program rejected its input.
+
+The prototype checks the physical displacement against T4. For the other models, decoders track the interval of represented cells. A new cell on the left changes the local index of the origin. We also compare nonblank cells at offsets from the head. Absolute position on an all-blank tape cannot be inferred from one photograph. Our reconstruction depends on each implementation's extension conventions. No expected cell is inserted into a decoded tape.
+
+\newpage
+\head{3}{Experimental design}
+\sub{3.1 \quad Four implementations in one engine}
+We ran JFLAP 7.1 using its Java step simulator. A microstep is one effective transition of the interpreter, irrespective of the number of tapes. A repeated identical successor counts once. A halted copy is discarded. Distinct successors invalidate the deterministic protocol. An ordinary one-tape execution in JFLAP cross-checks the decision and step count of the Python reference in the main comparison. The reference also supplies the logical configurations.
+
+\labelt{1}{Decoding one rule boundary. The number of internal transitions may vary.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{.235\linewidth}p{.305\linewidth}p{.375\linewidth}@{}}
+\toprule
+Interpreter & Data and state & Checkpoint\\ \midrule
+Prototype & Direct cells, fixed-width identifier & \code{READY} or \code{ACCEPT}, plus a terminal rejection check\\
+Rodger and Finley \cite{rodger} & Unary blocks on tape 2, unary state on tape 3 & State 0 at the first record, or state 33 on acceptance\\
+Rico Espluga \cite{rico} & Variable-width unary blocks and state & After initialization and each completed movement, then at exit\\
+CS 154 \cite{cs154} & Marked head and unary fields on one tape & Top-level search entry, then output symbol and terminal block\\
+\bottomrule
+\end{tabular*}}
+
+Table 1 identifies the physical states used to align the four encodings. Each source table is translated in a common rule order. Rodger and Finley begin with three preloaded tapes. Other models start with an encoded first tape. The two unary multitape encoders reserve indices 1 and 2 for start and acceptance. CS 154 requires an explicit output check because both exit blocks are final. For its stationary moves, the adapter writes and moves right, then preserves the neighboring symbol and moves left. We check the auxiliary state against the expanded program and collapse the two moves to a single source step.
+
+\sub{3.2 \quad Programs and selection}
+The common domain contains deterministic programs with at least one rule and one final distinct from the start, without outgoing rules from that final. The left/right panel combines all 511 binary words through length eight for the course machine, 63 each for a CS 154 example and a strict end-blank variant, and 240 cases from 16 acyclic programs. The acyclic generator uses seed 941731, three to five states and strictly increasing destination indices. A separate stationary panel covers all 16 read/write pairs over four symbols on two inputs each.
+
+The pilot informed our design. It used a 20-step limit and 100,000 internal transitions. Of 759 clean runs, 15 reached the logical cutoff. The 54 pilot variants produced 12,096 pairs on 32 generated programs (seed 731027, seven inputs each). Among 11,256 completed pairs a history-sensitive terminal check and all views each detected 925. In contrast, 16 deliberately constructed recovery cases yielded 68 versus 116 detections among 864 pairs. We therefore kept these examples outside the external comparisons.
+
+These exploratory contrasts motivated the external tests. Later protocols fixed program families, bounds and observer comparisons in version control before mutant execution. The same team selected data and built the adapters. The studies use external programs and internal replication. The protocols were not independently preregistered.
+
+\input{study.tex}
+\input{references.tex}
+\end{document}
