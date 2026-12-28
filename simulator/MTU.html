@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTU · Laboratorio de cuatro cintas</title>
+<style>
+:root{font:15px/1.42 "Segoe UI",system-ui,sans-serif;color:#172f3c;background:#f2f5f6;--mint:#076855;--edge:#d5dfe2;--muted:#506571;--mono:Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{padding-bottom:12px}
+button,input,select,textarea{color:inherit;background:white;border:1px solid #b8c9cc;border-radius:7px;font:inherit;font-size:14px;padding:8px 11px;min-width:0}
+button,select,summary{cursor:pointer}
+button,summary{font-weight:600}
+button:hover:enabled,select:hover,summary:hover{background:#e6f3ef;color:#075446}
+button:disabled{cursor:default;opacity:.45}
+:focus-visible{outline:3px solid #cb7023;outline-offset:2px}
+button.primary{background:var(--mint);color:#fff;border-color:var(--mint)}
+button.primary:hover:enabled{background:#054f42;color:white}
+.link,.sub{color:var(--mint)}
+.link{border:0;padding:4px;background:transparent}
+.sub{background:transparent}
+.wrap{margin:auto;width:min(1200px,94%)}
+.line,.controls{display:flex;align-items:center;gap:10px}
+.end{margin-left:auto}
+header{background:#fff;border-bottom:1px solid var(--edge);padding:13px 0}
+header strong{font-size:17px;letter-spacing:-.35px}
+.tag,footer,p,small{color:var(--muted)}
+header .tag{padding-left:15px;border-left:1px solid var(--edge);margin-left:5px}
+.title{padding:20px 0}
+h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1.2px;line-height:1.2}
+h2{font-size:19px;letter-spacing:-.5px}
+h3{font-size:17px;overflow-wrap:anywhere}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
+.panel{border:1px solid var(--edge);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 2px 4px #15394705}
+.board{background:#102836;color:white;padding:22px 26px 14px}
+.top{gap:6%;border-bottom:1px solid #36505e;padding-bottom:13px}
+.top b{display:block;font:600 23px/1.2 var(--mono);margin-top:3px}
+.label{font-size:11px;color:#b9ced7;letter-spacing:1px;font-weight:600;text-transform:uppercase}
+#phase{color:#87ead3}
+#tapes{padding:7px 0}
+.tape{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;padding:12px 0 9px}
+.name b{font-size:14px}
+.name b span{color:var(--t);font-family:var(--mono);margin-right:7px}
+.name small{display:block;color:#b9cdd5;font:13px var(--mono);margin-top:4px}
+.strip{display:flex;gap:3px;text-align:center;position:relative;justify-content:center}
+.cell{background:#1f3948;border:1px solid #385463;border-radius:5px;width:100%;min-width:0;color:#f4f9fc;font:bold 19px/38px var(--mono)}
+.blank{color:#91a6b1;font-size:15px}
+.active{position:relative;background:var(--t);border-color:var(--t);color:#102836}
+.active:after{content:"";position:absolute;top:-10px;left:calc(50% - 5px);border:5px solid transparent;border-top:6px solid var(--t);border-bottom:0}
+.legend{color:#bed0d9;font-size:12px;gap:15px}
+.box,.playback{padding:20px}
+.controls{gap:8px;flex-wrap:wrap}
+.controls button,.controls select{padding:8px 10px;white-space:nowrap}
+.pair{gap:0}
+.pair button:first-child{border-radius:7px 0 0 7px}
+.pair button+button{border-radius:0 7px 7px 0;margin-left:-1px}
+#speed{margin-left:auto}
+#play{min-width:124px}
+.range{margin:13px 0;gap:14px}
+#slider{accent-color:var(--mint);padding:0;flex:1;cursor:pointer}
+.pitch{font-size:14px;align-items:baseline}
+#badge{padding:3px 7px;border-radius:4px;background:#dbf5ec;color:#075745;white-space:nowrap}
+#badge.warn{background:#fff1d8;color:#814709}
+#detail{margin-top:8px;font:13px/1.55 var(--mono);color:#526874;overflow-wrap:anywhere}
+#form{margin:10px 0}
+label{display:block;font-size:13px;font-weight:600;margin:13px 0 5px}
+#demo,#word,textarea{width:100%}
+#word,code,textarea,td{font-family:var(--mono)}
+#word{letter-spacing:2px}
+#warning{display:block;margin-top:6px}
+#warning.warn,#error{color:#9e311b}
+hr{border:0;border-top:1px solid var(--edge);margin:17px 0}
+p{font-size:14px;margin:8px 0 13px;overflow-wrap:anywhere}
+#rules{max-height:205px;overflow:auto;position:relative}
+.rule{display:grid;grid-template-columns:24px 1fr;gap:5px;font:14px/1.4 var(--mono);padding:8px 6px;border-left:3px solid transparent;overflow-wrap:anywhere}
+.rule span{color:var(--muted)}
+.highlight{background:#e0f5ee;color:#045446;border-color:#0e8366;font-weight:bold}
+#meaning{font-size:13px}
+#bits{background:#eef3f5;padding:4px 8px;border-radius:5px}
+details{padding-top:12px;border-top:1px solid var(--edge);font-size:14px;color:var(--mint)}
+#input{display:block;margin-top:8px;word-break:break-all;color:#102836}
+.lower{margin-top:18px}
+.scroll{overflow:auto;max-height:330px}
+table{border-collapse:collapse;text-align:left;width:100%;white-space:nowrap;font-size:14px}
+th,td{border-bottom:1px solid #e4ebee;padding:8px 12px}
+th{font-size:13px;color:var(--muted);position:sticky;top:0;background:#f2f6f6}
+td button{font-family:var(--mono);text-decoration:underline}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#f1f6f5}
+footer{padding:17px 4px;font-size:13px}
+dialog{width:min(92%,560px);border:0;border-radius:14px;padding:24px;color:inherit}
+dialog::backdrop{background:#07182299}
+dialog p{line-height:1.6}
+.close{float:right}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr) 300px}.box,.playback,.board{padding:16px}.tape{grid-template-columns:107px minmax(0,1fr)}.controls{gap:5px}}
+@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr)}.tag{display:none}.board{padding:18px}.top{gap:5%}.controls{justify-content:flex-start}#speed{margin-left:0}}
+@media(max-width:560px){.wrap{width:95%}header strong{font-size:14px}button,input,select{font-size:13px}.title{padding:16px 4px}.board,.playback,.box{padding:13px}.top .label{letter-spacing:0;font-size:11px}.top{gap:10px}.top b{font-size:18px}.tape{grid-template-columns:92px minmax(0,1fr);padding:10px 0}.name b{font-size:13px}.name b span{margin-right:4px}.cell{font-size:16px;line-height:32px}.strip{gap:2px}.legend{gap:12px}.legend .end{display:none}.pitch{flex-wrap:wrap;gap:5px}h2{font-size:16px}.lower .line{flex-wrap:wrap}.controls button,.controls select{padding:8px}.controls #play{min-width:110px}.pair button:first-child{padding-inline:10px}}
+
+</style>
+
+
+
+</head>
+<body>
+<header><div class="wrap line">
+  <svg aria-hidden="true" viewBox="0 0 44 44" width="40" height="40"><rect width="44" height="44" rx="10" fill="#102836"/><path stroke="#80e1ca" stroke-width="2.5" d="M8 12H36M8 19H36M8 26H36M8 33H36"/><path stroke="#ffb461" stroke-width="5" d="M15 9V15M29 16V22M22 23V29M13 30V36"/></svg>
+  <strong>Teoría de la Computación</strong><span class="tag">Laboratorio de máquinas</span>
+  <button class="sub end" id="help">Guía rápida</button>
+</div></header>
+<main class="wrap">
+  <div class="title line"><h1>Máquina de Turing universal</h1><span class="tag end">4 cintas · 20 estados · 100 transiciones</span></div>
+  <noscript>Activa JavaScript para ejecutar el simulador local.</noscript>
+  <div class="layout">
+  <section class="panel">
+    <div class="board">
+      <div class="line top">
+        <div><span class="label">Control de la MTU</span><b id="phase"></b></div>
+        <div class="end"><span class="label">Micropaso</span><b id="micro"></b></div>
+        <div><span class="label">Reglas aplicadas</span><b id="step"></b></div>
+      </div>
+      <div id="tapes"></div>
+      <div class="legend line"><span>▼ Cabezal</span><span>□ Blanco</span><span class="end">Índices relativos al origen de cada cinta</span></div>
+    </div>
+    <div class="playback">
+      <div class="controls">
+        <button class="primary" id="play">▶ Reproducir</button>
+        <div class="line pair"><button id="prevRule" aria-label="Frontera anterior">‹</button><button id="rule">Regla ›</button></div>
+        <div class="line pair"><button id="prevMicro" aria-label="Micropaso anterior">‹</button><button id="nextMicro">Micropaso ›</button></div>
+        <button id="reset">↺ Reiniciar</button>
+        <select id="speed" aria-label="Velocidad de reproducción"><option value="1">1 micropaso/s</option><option value="10">10 micropasos/s</option><option value="30" selected>30 micropasos/s</option><option value="rule">1 regla/s</option></select>
+      </div>
+      <div class="line range"><button class="link" id="begin">Inicio</button><input type="range" id="slider" min="0" value="0" aria-label="Micropaso"><button class="link" id="end">Fin</button></div>
+      <div class="line pitch" role="status"><b id="badge"></b><span id="explain"></span></div>
+      <div id="detail"></div>
+    </div>
+  </section>
+  <aside class="panel box">
+    <div class="line"><h2>Máquina simulada</h2><button class="link end" id="edit">Editar JSON</button></div>
+    <form id="form">
+      <label for="demo">Ejemplo</label>
+      <select id="demo">
+      <option>III-225 · 0101</option><option>III-225 · 0000</option><option>Recuperación · S</option><option>Escritura a la izquierda · L</option>
+      <option id="custom" hidden>Programa propio</option>
+      </select>
+      <label for="word">Palabra de entrada</label>
+      <div class="line"><input id="word" autocomplete="off" spellcheck="false" placeholder="ε"><button>Cargar</button></div>
+      <small id="warning" role="status">Usa 0, 1 o X. Vacío representa ε.</small>
+    </form>
+    <hr>
+    <div class="line"><h3 id="source"></h3><code class="end" id="bits"></code></div>
+    <p id="context"></p>
+    <div id="rules"></div>
+    <p id="meaning"></p>
+    <details><summary>Programa codificado en C1</summary><code id="input"></code></details>
+  </aside>
+  </div>
+  <section class="panel box lower">
+    <div class="line"><h2>Fronteras de la simulación</h2><button id="export" class="sub end">Descargar TSV ↓</button></div>
+    <p>Selecciona una fila para ver la configuración completa en ese instante.</p>
+    <div class="scroll"><table><thead><tr><th>Micropaso</th><th>Paso</th><th>Control</th><th>Estado</th><th>Cabeza C2</th><th>Celdas de C2</th><th>Traza C4</th></tr></thead><tbody id="history"></tbody></table></div>
+  </section>
+  <footer>Modelo local · mtu.jff <code id="hash"></code> · Última frontera o límite de visualización de 64 reglas y 100 000 micropasos.</footer>
+</main>
+<dialog id="guide">
+  <form method="dialog"><button class="close">Cerrar</button></form>
+  <h2>Cómo leer la simulación</h2>
+  <p>La vista se abre en la primera frontera. Pulsa <b>Inicio</b> para observar la preparación desde INIT y <b>Reiniciar</b> para volver a la primera frontera.</p>
+  <p><b>Micropaso</b> aplica una transición de la MTU. <b>Regla</b> avanza hasta la próxima frontera READY, ACCEPT o REJECT. Desde INIT, la primera frontera termina la carga. Cuando falta una regla aparece REJECT sin sumar un paso.</p>
+  <p>Los cuadros coloreados son las celdas leídas por los cuatro cabezales. Cada cinta se centra en su propio cabezal. La posición 0 de C2 es la primera celda de la palabra. La marca temporal m se coloca en −1.</p>
+  <p><b>C1</b> guarda la palabra y el programa. <b>C2</b> contiene los datos. <b>C3</b> codifica el estado en binario. <b>C4</b> registra cada movimiento, incluso S. Durante una actualización, C3 puede estar incompleta y C4 ya puede incluir el nuevo movimiento. El contador cambia al llegar a la frontera.</p>
+  <p>En C1, <b>i</b> inicia la entrada, <b>p</b> abre la cabecera, <b>r</b> inicia una regla, <b>c</b> precede a la lectura y <b>e</b> termina la tabla. A marca un final y N un estado ordinario. B representa el blanco en el programa, □ en las cintas.</p>
+  <p>Para comparar los ejemplos III-225, observa cuándo aparece el primer 1 después de un 0 inicial. En recuperación, compara C2 antes y después de cada S.</p>
+</dialog>
+<dialog id="editor">
+  <form method="dialog"><button class="close">Cancelar</button></form>
+  <h2>Editar máquina</h2>
+  <p>Cada regla indica origen, lectura, escritura, movimiento y destino. Usa 0, 1, X o B para los símbolos y L, R o S para mover el cabezal. Máximo de 32 estados.</p>
+  <textarea aria-label="Programa en JSON" spellcheck="false" id="json" rows="12"></textarea>
+  <p role="alert" id="error"></p><button class="primary" id="apply">Cargar programa</button>
+</dialog>
+<script>
+// Generado por simulator/build.py
+const MODEL = {"sha256": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9", "table": [["INIT", "COPY", ["i", "", "", ""], ["~", "m", "~", "~"], ["R", "R", "S", "S"]], ["COPY", "COPY", ["0", "", "~", "~"], ["~", "0", "~", "~"], ["R", "R", "S", "S"]], ["HOME", "HOME", ["~", "0", "~", "~"], ["~", "~", "~", "~"], ["S", "L", "S", "S"]], ["COPY", "COPY", ["1", "", "~", "~"], ["~", "1", "~", "~"], ["R", "R", "S", "S"]], ["HOME", "HOME", ["~", "1", "~", "~"], ["~", "~", "~", "~"], ["S", "L", "S", "S"]], ["COPY", "COPY", ["X", "", "~", "~"], ["~", "X", "~", "~"], ["R", "R", "S", "S"]], ["HOME", "HOME", ["~", "X", "~", "~"], ["~", "~", "~", "~"], ["S", "L", "S", "S"]], ["COPY", "HOME", ["p", "", "~", "~"], ["~", "~", "~", "~"], ["R", "L", "S", "S"]], ["HOME", "LOAD", ["~", "m", "~", "~"], ["~", "", "~", "~"], ["S", "R", "S", "S"]], ["LOAD", "LOAD", ["0", "~", "", "~"], ["~", "~", "0", "~"], ["R", "S", "R", "S"]], ["LOAD", "LOAD", ["1", "~", "", "~"], ["~", "~", "1", "~"], ["R", "S", "R", "S"]], ["LOAD", "RESET_N", ["N", "~", "", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["RESET_N", "RESET_N", ["~", "~", "0", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["RESET_N", "RESET_N", ["~", "~", "1", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["RESET_N", "READY", ["~", "~", "", "~"], ["~", "~", "~", "~"], ["S", "S", "R", "S"]], ["LOAD", "RESET_A", ["A", "~", "", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["RESET_A", "RESET_A", ["~", "~", "0", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["RESET_A", "RESET_A", ["~", "~", "1", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["RESET_A", "ACCEPT", ["~", "~", "", "~"], ["~", "~", "~", "~"], ["S", "S", "R", "S"]], ["READY", "MATCH", ["r", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READY", "REJECT", ["e", "~", "~", "~"], ["~", "~", "~", "~"], ["S", "S", "S", "S"]], ["NEXT", "MATCH", ["r", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["NEXT", "REJECT", ["e", "~", "~", "~"], ["~", "~", "~", "~"], ["S", "S", "S", "S"]], ["MATCH", "MATCH", ["0", "~", "0", "~"], ["~", "~", "~", "~"], ["R", "S", "R", "S"]], ["MATCH", "SKIP", ["0", "~", "1", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["MATCH", "SKIP", ["1", "~", "0", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["MATCH", "MATCH", ["1", "~", "1", "~"], ["~", "~", "~", "~"], ["R", "S", "R", "S"]], ["MATCH", "READ", ["c", "~", "", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["READ", "BACK", ["0", "0", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["0", "1", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["0", "X", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["0", "", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["1", "0", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "BACK", ["1", "1", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["1", "X", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["1", "", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["X", "0", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["X", "1", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "BACK", ["X", "X", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["X", "", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["B", "0", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["B", "1", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "SKIP", ["B", "X", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["READ", "BACK", ["B", "", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["0", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["1", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["c", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["X", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["B", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["L", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["R", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "SKIP", ["S", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "REWIND", ["A", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["SKIP", "REWIND", ["N", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["REWIND", "REWIND", ["~", "~", "0", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["BACK", "BACK", ["~", "~", "0", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["REWIND", "REWIND", ["~", "~", "1", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["BACK", "BACK", ["~", "~", "1", "~"], ["~", "~", "~", "~"], ["S", "S", "L", "S"]], ["REWIND", "NEXT", ["~", "~", "", "~"], ["~", "~", "~", "~"], ["S", "S", "R", "S"]], ["BACK", "WRITE", ["~", "~", "", "~"], ["~", "~", "~", "~"], ["S", "S", "R", "S"]], ["WRITE", "MOVE", ["0", "0", "~", "~"], ["~", "0", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["0", "1", "~", "~"], ["~", "0", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["0", "X", "~", "~"], ["~", "0", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["0", "", "~", "~"], ["~", "0", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["1", "0", "~", "~"], ["~", "1", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["1", "1", "~", "~"], ["~", "1", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["1", "X", "~", "~"], ["~", "1", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["1", "", "~", "~"], ["~", "1", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["X", "0", "~", "~"], ["~", "X", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["X", "1", "~", "~"], ["~", "X", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["X", "X", "~", "~"], ["~", "X", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["X", "", "~", "~"], ["~", "X", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["B", "0", "~", "~"], ["~", "", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["B", "1", "~", "~"], ["~", "", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["B", "X", "~", "~"], ["~", "", "~", "~"], ["R", "S", "S", "S"]], ["WRITE", "MOVE", ["B", "", "~", "~"], ["~", "", "~", "~"], ["R", "S", "S", "S"]], ["MOVE", "UPDATE", ["L", "~", "~", ""], ["~", "~", "~", "L"], ["R", "L", "S", "R"]], ["MOVE", "UPDATE", ["R", "~", "~", ""], ["~", "~", "~", "R"], ["R", "R", "S", "R"]], ["MOVE", "UPDATE", ["S", "~", "~", ""], ["~", "~", "~", "S"], ["R", "S", "S", "R"]], ["UPDATE", "UPDATE", ["0", "~", "0", "~"], ["~", "~", "0", "~"], ["R", "S", "R", "S"]], ["UPDATE", "UPDATE", ["0", "~", "1", "~"], ["~", "~", "0", "~"], ["R", "S", "R", "S"]], ["UPDATE", "UPDATE", ["1", "~", "0", "~"], ["~", "~", "1", "~"], ["R", "S", "R", "S"]], ["UPDATE", "UPDATE", ["1", "~", "1", "~"], ["~", "~", "1", "~"], ["R", "S", "R", "S"]], ["UPDATE", "RESET_A", ["A", "~", "", "~"], ["~", "~", "~", "~"], ["R", "S", "L", "S"]], ["UPDATE", "RETURN", ["N", "~", "", "~"], ["~", "~", "~", "~"], ["L", "S", "L", "S"]], ["RETURN", "RETURN", ["0", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["1", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["r", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["c", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["X", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["B", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["L", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["R", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["S", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["A", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "RETURN", ["N", "~", "~", "~"], ["~", "~", "~", "~"], ["L", "S", "S", "S"]], ["RETURN", "HEADER", ["p", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["HEADER", "HEADER", ["0", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["HEADER", "HEADER", ["1", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]], ["HEADER", "RESET_N", ["N", "~", "~", "~"], ["~", "~", "~", "~"], ["R", "S", "S", "S"]]], "slide225": {"states": ["q1", "q2", "q3"], "start": "q1", "finals": ["q3"], "rules": [["q1", "0", "0", "R", "q2"], ["q2", "0", "0", "R", "q2"], ["q2", "1", "1", "R", "q3"]]}, "recovery": {"states": ["start", "check", "halt"], "start": "start", "finals": ["halt"], "rules": [["start", "0", "1", "S", "check"], ["check", "1", "0", "S", "halt"], ["check", "0", "0", "S", "halt"]]}};
+
+</script>
+<script>
+"use strict";
+// Los scripts clásicos permiten abrir index.html desde file://.
+const MTU = (() => {
+  const table = new Map();
+  MODEL.table.forEach(([from, to, read, write, move], i) => {
+    if (!table.has(from)) table.set(from, []);
+    table.get(from).push({id:i+1, to, read, write, move});
+  });
+  const boundaries = ["READY", "ACCEPT", "REJECT"];
+  const delta = {L:-1, S:0, R:1};
+  const symbol = (tape, head) => tape.get(head) ?? "";
+  const sorted = tape => [...tape].sort(([a],[b]) => a-b);
+  const content = tape => sorted(tape).map(([,v]) => v).join("");
+
+  function encode(program, word) {
+    const {states, start, finals, rules} = program ?? {};
+    if (!Array.isArray(states) || !states.length || states.length > 32 ||
+        !states.every(q => typeof q === "string" && q.trim() && q.length <= 18) ||
+        new Set(states).size !== states.length)
+      throw Error("Usa de 1 a 32 estados distintos con nombres de 1 a 18 caracteres.");
+    if (!states.includes(start) || !Array.isArray(finals) || !finals.every(q => states.includes(q)) ||
+        new Set(finals).size !== finals.length) throw Error("Revisa el estado inicial y los finales.");
+    if (typeof word !== "string" || /[^01X]/.test(word) || word.length > 48)
+      throw Error("La entrada admite hasta 48 símbolos de 0, 1 o X. Para ε deja el campo vacío.");
+    if (!Array.isArray(rules)) throw Error("Falta la lista de reglas.");
+    const width = Math.max(1, Math.ceil(Math.log2(states.length)));
+    const code = q => states.indexOf(q).toString(2).padStart(width, "0");
+    const tag = q => code(q) + (finals.includes(q) ? "A" : "N");
+    let input = "i" + word + "p" + tag(start);
+    const seen = new Set(), records = [];
+    rules.forEach((rule, i) => {
+      const err = msg => { throw Error("Regla " + (i+1) + ". " + msg); };
+      if (!Array.isArray(rule) || rule.length !== 5) err("Se requieren cinco campos.");
+      const [q,a,b,d,t] = rule;
+      if (!states.includes(q) || !states.includes(t) || finals.includes(q))
+        err("Estado desconocido o salida de un final.");
+      if (![a,b].every(x => [..."01XB"].includes(x)) || ![..."LRS"].includes(d))
+        err("Usa símbolos 0, 1, X o B y movimientos L, R o S.");
+      const key = code(q) + a;
+      if (seen.has(key)) err("Ya hay una regla para ese estado y símbolo.");
+      seen.add(key);
+      const text = "r" + code(q) + "c" + a + b + d + tag(t);
+      records.push({offset:input.length, text});
+      input += text;
+    });
+    return {input:input+"e", records, code};
+  }
+
+  function run(input, maxSteps=64, maxMicro=100000) {
+    // Solo se clona una cinta si cambia su contenido. El origen de C2 es
+    // la posición del primer dato tras borrar m, un lugar a la derecha.
+    const first = new Map(Array.from(input, (s,i) => [i,s]));
+    let tapes = [first, new Map(), new Map(), new Map()];
+    let heads = [0,-1,0,0], phase = "INIT";
+    const frames = [], stops = [];
+    for (let micro=0; ; micro++) {
+      const read = tapes.map((t,i) => symbol(t, heads[i]));
+      const frame = {micro, phase, tapes, heads, read};
+      frames.push(frame);
+      if (boundaries.includes(phase)) {
+        frame.state = content(tapes[2]);
+        frame.trace = content(tapes[3]);
+        frame.step = frame.trace.length;
+        stops.push(frame);
+        if (phase !== "READY" || frame.step >= maxSteps) break;
+      }
+      if (micro >= maxMicro) break;
+      const matches = (table.get(phase) || []).filter(row =>
+        row.read.every((s,i) => s === "~" || s === read[i]));
+      if (matches.length !== 1) throw Error("Transición ausente o ambigua en " + phase);
+      const row = frame.next = matches[0];
+      tapes = tapes.map((t,i) => {
+        const s = row.write[i];
+        if (s === "~" || s === read[i]) return t;
+        const copy = new Map(t);
+        if (s) copy.set(heads[i], s);
+        else copy.delete(heads[i]);
+        return copy;
+      });
+      heads = heads.map((h,i) => h + delta[row.move[i]]);
+      phase = row.to;
+    }
+    return {frames, stops};
+  }
+
+  function tsvRow(f) {
+    const cells = sorted(f.tapes[1]).map(([i,v]) => i+":"+v).join(",");
+    return [f.step, f.phase, f.state, f.heads[1], cells, f.trace, f.micro].join("\t");
+  }
+  return {encode, run, tsvRow, symbol, content};
+})();
+
+</script>
+<script>
+"use strict";
+(() => {
+  const $ = id => document.getElementById(id);
+  const put = (id,text) => { $(id).textContent=text; };
+  function add(parent,tag,text,cls="") {
+    const node=document.createElement(tag);
+    node.textContent=text;
+    node.className=cls;
+    parent.append(node);
+    return node;
+  }
+  const examples = [
+    [MODEL.slide225,"0101"],[MODEL.slide225,"0000"],[MODEL.recovery,"0"],
+    [{states:["q0","q1","q2"],start:"q0",finals:["q2"],
+      rules:[["q0","X","X","L","q1"],["q1","B","1","S","q2"]]},"X"]
+  ];
+  const notes={
+    INIT:"Instala la marca temporal en C2 antes de copiar la palabra.",
+    COPY:"Copia la palabra de C1 a C2 hasta llegar al separador p.",
+    HOME:"Retrocede en C2 para borrar la marca m y situarse en el origen.",
+    LOAD:"Carga en C3 el código binario del estado inicial.",
+    RESET_N:"Rebobina C3 antes de comenzar la búsqueda de una regla.",
+    RESET_A:"Rebobina C3 para terminar en un estado de aceptación.",
+    READY:"La MTU está lista para buscar la regla del estado y símbolo actuales.",
+    MATCH:"Compara el origen de la regla en C1 con el estado guardado en C3.",
+    READ:"Comprueba si el símbolo requerido coincide con la lectura de C2.",
+    SKIP:"Descarta esta regla y avanza hasta el final del registro.",
+    REWIND:"Rebobina C3 tras descartar la regla.",
+    NEXT:"Busca otro registro o el terminador e.",
+    BACK:"La regla coincide. Rebobina C3 para ejecutar la escritura.",
+    WRITE:"Escribe en la celda actual de C2 según la regla seleccionada.",
+    MOVE:"Desplaza el cabezal de C2 y registra el movimiento en C4.",
+    UPDATE:"Actualiza el código de destino en C3, bit a bit.",
+    RETURN:"Retrocede en C1 hasta el separador p de la cabecera.",
+    HEADER:"Recorre el código inicial y la bandera para volver a la tabla.",
+    ACCEPT:"La máquina simulada ha llegado a un estado final.",
+    REJECT:"Se agotó la tabla sin hallar una regla. La búsqueda no suma un paso."
+  };
+  const names=["Programa","Datos","Estado","Traza"];
+  const strips=names.map((name,i)=>{
+    const tape=add($("tapes"),"div","","tape");
+    tape.style.setProperty("--t",["#ffbf76","#84e7cd","#a9c5ff","#e1b5ff"][i]);
+    const label=add(tape,"div","","name");
+    const b=add(label,"b","");
+    add(b,"span","C"+(i+1));
+    b.append(name);
+    const pos=add(label,"small","");
+    const strip=add(tape,"div","","strip");
+    strip.setAttribute("role","img");
+    return {strip,pos};
+  });
+
+  let program, word, encoded, frames, stops, cursor, timer, demo;
+  const display=s=>s || "□";
+  const source=f=>program.states[parseInt(f.state,2)];
+  const nextStop=()=>stops.find(s=>s.micro>cursor)?.micro ?? frames.length-1;
+  const previousStop=()=>stops.filter(s=>s.micro<cursor).at(-1)?.micro ?? 0;
+  function render() {
+    const f=frames[cursor], s=stops.filter(x=>x.micro<=cursor).at(-1);
+    const final=cursor===frames.length-1;
+    const limited=final && !["ACCEPT","REJECT"].includes(f.phase);
+    if(final) pause();
+    put("phase",f.phase);
+    put("micro",cursor);
+    put("step",s?.step ?? 0);
+    $("slider").value=cursor;
+    $("rule").disabled=$("nextMicro").disabled=$("end").disabled=$("play").disabled=final;
+    $("prevMicro").disabled=$("prevRule").disabled=$("begin").disabled=!cursor;
+    const half=Math.min(9,Math.max(2,Math.floor((strips[0].strip.clientWidth/31-1)/2)));
+    strips.forEach(({strip,pos},i)=>{
+      const h=f.heads[i], cells=[];
+      strip.replaceChildren();
+      pos.textContent="pos. "+h;
+      for(let j=h-half;j<=h+half;j++){
+        const v=MTU.symbol(f.tapes[i],j);
+        const cell=add(strip,"div",display(v),"cell"+(v?"":" blank")+(j===h?" active":""));
+        cell.title="C"+(i+1)+" ["+j+"] · "+(v||"blanco");
+        cells.push(display(v));
+      }
+      strip.setAttribute("aria-label",names[i]+", cabeza en "+h+", lee "+(f.read[i]||"blanco")+
+        ". Desde "+(h-half)+" hasta "+(h+half)+". "+cells.join(" "));
+    });
+    const titles={READY:"Frontera",ACCEPT:"Acepta",REJECT:"Rechaza"};
+    put("badge",limited?"Límite":titles[f.phase] || (s?"En proceso":"Carga"));
+    $("badge").classList.toggle("warn",limited || f.phase==="REJECT");
+    put("explain",limited?"Se alcanzó el límite de visualización. El resultado sigue abierto.":notes[f.phase]);
+    const n=f.next;
+    const writes=n?.write.map((v,i)=>display(v==="~"?f.read[i]:v));
+    put("detail",n?"δ"+n.id+"  ·  "+f.phase+" → "+n.to+"   |   C1–C4   lee "+f.read.map(display).join(" ")+
+      "   ·   escribe "+writes.join(" ")+"   ·   mueve "+n.move.join(" "):
+      "Entrada "+(word||"ε")+"   ·   Movimientos "+(MTU.content(f.tapes[3])||"ε")+"   ·   "+cursor+" micropasos");
+    put("source",s?(s!==f?"Último estado ":"Estado ")+source(s):"Preparación");
+    put("bits",s?.state??"—");
+    const q=s&&source(s), a=s&&(s.read[1]||"B");
+    put("context",!s?"La MTU prepara el estado inicial "+program.start+".":s!==f?
+      "Última frontera en el micropaso "+s.micro+". C2 leía "+a+".":
+      "C2 lee "+a+" en la posición "+s.heads[1]+". "+(program.finals.includes(q)?"Estado final.":""));
+    const scan=["MATCH","READ","BACK","SKIP","WRITE","MOVE","UPDATE"].includes(f.phase);
+    let index=-1;
+    if(scan) index=encoded.records.findIndex(r=>r.offset<=f.heads[0]&&f.heads[0]<r.offset+r.text.length);
+    if(f.phase==="READY") index=program.rules.findIndex(r=>r[0]===q&&r[1]===a);
+    Array.from($("rules").children).forEach((row,i)=>{
+      row.classList.toggle("highlight",i===index);
+      if(i===index && (row.offsetTop<$("rules").scrollTop ||
+        row.offsetTop+row.offsetHeight>$("rules").scrollTop+$("rules").clientHeight))
+        $("rules").scrollTop=row.offsetTop;
+    });
+    put("meaning",index>=0?(scan?"Registro bajo examen en C1. ":"Regla aplicable en esta frontera. ")+
+       encoded.records[index].text : f.phase==="READY"?"No hay una regla aplicable. La MTU recorrerá la tabla.":
+       "Cada regla indica estado y lectura → escritura, movimiento y destino.");
+    Array.from($("history").rows).forEach((row,i)=>row.classList.toggle("highlight",stops[i]===f));
+  }
+  function pause(){
+    clearInterval(timer);
+    timer=null;
+    put("play","▶ Reproducir");
+  }
+  function go(value){pause();cursor=value;render();}
+  function play(){
+    pause();
+    const mode=$("speed").value;
+    put("play","Ⅱ Pausar");
+    timer=setInterval(()=>{
+      cursor=mode==="rule"?nextStop():cursor+1;
+      render();
+    },mode==="rule"?1000:1000/Number(mode));
+  }
+  function load(p,w,id){
+    pause();
+    const value=MTU.encode(p,w);
+    const result=MTU.run(value.input);
+    program=p;word=w;encoded=value;demo=id;
+    ({frames,stops}=result);
+    $("demo").selectedIndex=id;
+    $("word").value=w;
+    $("warning").className="";
+    put("warning","Usa 0, 1 o X. Vacío representa ε.");
+    $("slider").max=frames.length-1;
+    put("input",encoded.input);
+    $("rules").replaceChildren();
+    p.rules.forEach(([q,a,b,d,t],i)=>{
+      const row=add($("rules"),"div","","rule");
+      add(row,"span",String(i+1).padStart(2,"0"));
+      add(row,"div",q+", "+a+" → "+b+", "+d+", "+t);
+      row.title=encoded.records[i].text;
+    });
+    if(!p.rules.length) put("rules","Sin reglas.");
+    $("history").replaceChildren();
+    stops.forEach(f=>{
+      const row=$("history").insertRow();
+      const button=add(row.insertCell(),"button",f.micro,"link");
+      button.setAttribute("aria-label","Ir al micropaso "+f.micro);
+      row.onclick=()=>go(f.micro);
+      [f.step,f.phase,source(f)+" · "+f.state,f.heads[1],MTU.tsvRow(f).split("\t")[4]||"□",f.trace||"ε"]
+        .forEach(x=>{row.insertCell().textContent=x;});
+    });
+    go(stops[0]?.micro??0);
+  }
+  $("form").onsubmit=e=>{
+    e.preventDefault();
+    try{load(program,$("word").value,demo);}
+    catch(err){put("warning",err.message);$("warning").className="warn";}
+  };
+  $("word").oninput=()=>{
+    pause();
+    put("warning",$("word").value===word?"Usa 0, 1 o X. Vacío representa ε.":"Pulsa Cargar para sustituir la entrada "+(word||"ε")+".");
+    $("warning").className="";
+  };
+  $("demo").onchange=()=>{const i=$("demo").selectedIndex;load(...examples[i],i);};
+  $("reset").onclick=()=>go(stops[0]?.micro??0);
+  $("begin").onclick=()=>go(0);
+  $("end").onclick=()=>go(frames.length-1);
+  $("rule").onclick=()=>go(nextStop());
+  $("prevRule").onclick=()=>go(previousStop());
+  $("nextMicro").onclick=()=>go(cursor+1);
+  $("prevMicro").onclick=()=>go(cursor-1);
+  $("slider").oninput=e=>go(Number(e.target.value));
+  $("play").onclick=()=>timer?pause():play();
+  $("speed").onchange=()=>{if(timer)play();};
+  $("help").onclick=()=>{pause();$("guide").showModal();};
+  $("edit").onclick=()=>{
+    pause();
+    const {states,start,finals,rules}=program;
+    const fields=Object.entries({states,start,finals}).map(([k,v])=>'  "'+k+'": '+JSON.stringify(v));
+    fields.push('  "rules": [\n    '+rules.map(r=>JSON.stringify(r)).join(",\n    ")+"\n  ]");
+    $("json").value="{\n"+fields.join(",\n")+"\n}";
+    put("error","");
+    $("editor").showModal();
+  };
+  $("apply").onclick=()=>{
+    try{
+      const p=JSON.parse($("json").value), w=$("word").value;
+      load(p,w,4);
+      examples[4]=[p,w];
+      $("custom").hidden=false;
+      $("editor").close();
+    }catch(err){put("error",err instanceof SyntaxError?"JSON inválido. Revisa comas, comillas y corchetes.":err.message);}
+  };
+  $("export").onclick=()=>{
+    const lines=["id\tstep\tphase\tstate\thead\tdata\ttrace\tmicro",
+      ...stops.map(f=>"demo"+demo+"_"+(word||"empty")+"\t"+MTU.tsvRow(f))];
+    const url=URL.createObjectURL(new Blob([lines.join("\n")+"\n"],{type:"text/tab-separated-values"}));
+    const a=document.createElement("a");
+    a.download="mtu-"+(word||"vacia")+".tsv";a.href=url;a.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  };
+  put("hash",MODEL.sha256.slice(0,12));
+  load(...examples[0],0);
+  window.addEventListener("resize",render);
+})();
+
+</script>
+</body>
+</html>

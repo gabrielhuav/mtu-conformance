@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTU · Laboratorio de cuatro cintas</title>
+<link rel="stylesheet" href="screen.css">
+<script defer src="model.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap line">
+  <svg aria-hidden="true" viewBox="0 0 44 44" width="40" height="40"><rect width="44" height="44" rx="10" fill="#102836"/><path stroke="#80e1ca" stroke-width="2.5" d="M8 12H36M8 19H36M8 26H36M8 33H36"/><path stroke="#ffb461" stroke-width="5" d="M15 9V15M29 16V22M22 23V29M13 30V36"/></svg>
+  <strong>Teoría de la Computación</strong><span class="tag">Laboratorio de máquinas</span>
+  <button class="sub end" id="help">Guía rápida</button>
+</div></header>
+<main class="wrap">
+  <div class="title line"><h1>Máquina de Turing universal</h1><span class="tag end">4 cintas · 20 estados · 100 transiciones</span></div>
+  <noscript>Activa JavaScript para ejecutar el simulador local.</noscript>
+  <div class="layout">
+  <section class="panel">
+    <div class="board">
+      <div class="line top">
+        <div><span class="label">Control de la MTU</span><b id="phase"></b></div>
+        <div class="end"><span class="label">Micropaso</span><b id="micro"></b></div>
+        <div><span class="label">Reglas aplicadas</span><b id="step"></b></div>
+      </div>
+      <div id="tapes"></div>
+      <div class="legend line"><span>▼ Cabezal</span><span>□ Blanco</span><span class="end">Índices relativos al origen de cada cinta</span></div>
+    </div>
+    <div class="playback">
+      <div class="controls">
+        <button class="primary" id="play">▶ Reproducir</button>
+        <div class="line pair"><button id="prevRule" aria-label="Frontera anterior">‹</button><button id="rule">Regla ›</button></div>
+        <div class="line pair"><button id="prevMicro" aria-label="Micropaso anterior">‹</button><button id="nextMicro">Micropaso ›</button></div>
+        <button id="reset">↺ Reiniciar</button>
+        <select id="speed" aria-label="Velocidad de reproducción"><option value="1">1 micropaso/s</option><option value="10">10 micropasos/s</option><option value="30" selected>30 micropasos/s</option><option value="rule">1 regla/s</option></select>
+      </div>
+      <div class="line range"><button class="link" id="begin">Inicio</button><input type="range" id="slider" min="0" value="0" aria-label="Micropaso"><button class="link" id="end">Fin</button></div>
+      <div class="line pitch" role="status"><b id="badge"></b><span id="explain"></span></div>
+      <div id="detail"></div>
+    </div>
+  </section>
+  <aside class="panel box">
+    <div class="line"><h2>Máquina simulada</h2><button class="link end" id="edit">Editar JSON</button></div>
+    <form id="form">
+      <label for="demo">Ejemplo</label>
+      <select id="demo">
+      <option>III-225 · 0101</option><option>III-225 · 0000</option><option>Recuperación · S</option><option>Escritura a la izquierda · L</option>
+      <option id="custom" hidden>Programa propio</option>
+      </select>
+      <label for="word">Palabra de entrada</label>
+      <div class="line"><input id="word" autocomplete="off" spellcheck="false" placeholder="ε"><button>Cargar</button></div>
+      <small id="warning" role="status">Usa 0, 1 o X. Vacío representa ε.</small>
+    </form>
+    <hr>
+    <div class="line"><h3 id="source"></h3><code class="end" id="bits"></code></div>
+    <p id="context"></p>
+    <div id="rules"></div>
+    <p id="meaning"></p>
+    <details><summary>Programa codificado en C1</summary><code id="input"></code></details>
+  </aside>
+  </div>
+  <section class="panel box lower">
+    <div class="line"><h2>Fronteras de la simulación</h2><button id="export" class="sub end">Descargar TSV ↓</button></div>
+    <p>Selecciona una fila para ver la configuración completa en ese instante.</p>
+    <div class="scroll"><table><thead><tr><th>Micropaso</th><th>Paso</th><th>Control</th><th>Estado</th><th>Cabeza C2</th><th>Celdas de C2</th><th>Traza C4</th></tr></thead><tbody id="history"></tbody></table></div>
+  </section>
+  <footer>Modelo local · mtu.jff <code id="hash"></code> · Última frontera o límite de visualización de 64 reglas y 100 000 micropasos.</footer>
+</main>
+<dialog id="guide">
+  <form method="dialog"><button class="close">Cerrar</button></form>
+  <h2>Cómo leer la simulación</h2>
+  <p>La vista se abre en la primera frontera. Pulsa <b>Inicio</b> para observar la preparación desde INIT y <b>Reiniciar</b> para volver a la primera frontera.</p>
+  <p><b>Micropaso</b> aplica una transición de la MTU. <b>Regla</b> avanza hasta la próxima frontera READY, ACCEPT o REJECT. Desde INIT, la primera frontera termina la carga. Cuando falta una regla aparece REJECT sin sumar un paso.</p>
+  <p>Los cuadros coloreados son las celdas leídas por los cuatro cabezales. Cada cinta se centra en su propio cabezal. La posición 0 de C2 es la primera celda de la palabra. La marca temporal m se coloca en −1.</p>
+  <p><b>C1</b> guarda la palabra y el programa. <b>C2</b> contiene los datos. <b>C3</b> codifica el estado en binario. <b>C4</b> registra cada movimiento, incluso S. Durante una actualización, C3 puede estar incompleta y C4 ya puede incluir el nuevo movimiento. El contador cambia al llegar a la frontera.</p>
+  <p>En C1, <b>i</b> inicia la entrada, <b>p</b> abre la cabecera, <b>r</b> inicia una regla, <b>c</b> precede a la lectura y <b>e</b> termina la tabla. A marca un final y N un estado ordinario. B representa el blanco en el programa, □ en las cintas.</p>
+  <p>Para comparar los ejemplos III-225, observa cuándo aparece el primer 1 después de un 0 inicial. En recuperación, compara C2 antes y después de cada S.</p>
+</dialog>
+<dialog id="editor">
+  <form method="dialog"><button class="close">Cancelar</button></form>
+  <h2>Editar máquina</h2>
+  <p>Cada regla indica origen, lectura, escritura, movimiento y destino. Usa 0, 1, X o B para los símbolos y L, R o S para mover el cabezal. Máximo de 32 estados.</p>
+  <textarea aria-label="Programa en JSON" spellcheck="false" id="json" rows="12"></textarea>
+  <p role="alert" id="error"></p><button class="primary" id="apply">Cargar programa</button>
+</dialog>
+</body>
+</html>
