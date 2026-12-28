@@ -1,0 +1,146 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,fancyhdr,xcolor,hyperref}
+\usepackage[left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\definecolor{ink}{HTML}{17375A}
+\definecolor{teal}{HTML}{08665F}
+\definecolor{soft}{HTML}{EAF3F2}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=ink,
+pdftitle={Interpreter conformance and the cost of early selection},pdfauthor={Gabriel Hurtado Avilés}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}\linespread{1.08}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\sffamily THEORY OF COMPUTATION \quad / \quad PAPER 2}
+\fancyhead[R]{\small\color{teal}\sffamily TECHNICAL APPENDIX \quad 27 DEC 2026}
+\fancyfoot[L]{\footnotesize\color{ink}\sffamily Gabriel Hurtado Avilés \quad $\cdot$ \quad ESCOM, IPN \quad $\cdot$ \quad Working draft}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\newcommand{\heading}[2]{\par{\small\color{teal}\sffamily\bfseries #1\par}
+{\LARGE\bfseries\sffamily\color{ink}#2\par}\medskip}
+\newcommand{\minor}[1]{\par\smallskip{\large\sffamily\bfseries\color{ink}#1\par}}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}
+\colorbox{soft}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup\smallskip}
+\newcommand{\repo}[2]{\href{https://github.com/gabrielhuav/mtu-conformance/tree/0b4bba2/#1}{#2}}
+\newcommand{\refs}[1]{\par\vfill{\small\sffamily\color{teal}#1\par}}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\begin{document}
+\heading{01 \quad FOUR INTERPRETERS}{Aligning executions in JFLAP 7.1}
+\highlight{\textbf{Result.} All four interpreters reproduced the decisions and 2,210 source configurations in 877 program--input pairs using left and right moves. Each count includes the initial configuration and one view per source transition.}
+
+We added the three-tape universal machine from \href{https://jflap.org/jflapbook/jflapbook2006.pdf\#page=154}{Rodger and Finley, \S9.3.2}, to the existing comparison. JFLAP 7.1 loaded the historical XML unchanged. The interpreter has 34 states and 83 transitions. Its first tape holds the transition table, its second the working tape, and its third the state. We initialized all three before counting interpreter transitions.
+
+\minor{Paired measurements}
+The shared 19 source programs executed 1,333 rules, with 442 acceptances and 435 nonaccepting halts. We joined the new observations to the three earlier measurements by program and input. The columns below count interpreter transitions.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Interpreter & Tapes & Total & Median & Maximum\\
+\midrule
+Study prototype &4&120,896&96&1,171\\
+Rodger and Finley &3&216,166&198&2,051\\
+Rico Espluga revision &4&482,156&492&3,015\\
+CS 154 &1&4,170,464&3,998&37,998\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The new reader identifies the start of a search when control returns to state 0 at the first bit of the table. It reconstructs the head coordinate by tracking extensions of the encoded interval. A failed search provides a terminal check without adding a source transition. In the motivating course example, the book machine accepted \texttt{0101} after 198 transitions and halted without accepting \texttt{0000} after 421.
+
+\minor{Additional domains}
+On 32 stationary-move pairs, Rodger and Finley reproduced all 64 logical views using native stationary moves. CS 154 used an auxiliary state. On 83 previously selected external cases, the book interpreter matched 1,124 views, including six prefixes bounded at 32 rules. These cases reuse prior inputs. Differences in input preparation, alphabet and tape organization limit the comparison. Transition counts do not measure wall-clock time.
+
+\refs{\repo{rodger}{Reader and examples} \quad / \quad \repo{rodger/results}{Paired measurements} \quad / \quad \repo{observables}{Earlier decoders}}
+\newpage
+
+\heading{02 \quad OBSERVATION FREQUENCY}{When a discrepancy disappears}
+A complete terminal record includes the decision, state, tape, head position, step count and movement history. We compared that record with the sequence of all logical configurations, including the initial one. A pair consists of one interpreter variant and one program--input combination. We count a terminal comparison only when both runs halt with valid observations.
+
+\minor{Seven externally authored programs}
+The study applied 82 variants of our interpreter to 127 inputs from the collections of \href{https://github.com/fbbdev/turing/tree/3a223046b257668d361780622c81f5a0a88cef9f/examples}{Massaioli} and \href{https://github.com/Robetron/Turing-Machines-JFLAP/tree/4e4174775e311a3229af32cf8b67fc9bbb24226f}{Robertson}, producing 10,414 pairs. At a bound of 32 rules, 987 pairs were incomplete. In 679 of those pairs the available prefixes already differed.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Transformation & Complete & Terminal & All views & Added\\
+\midrule
+Binary increment &2,346&791&801&10\\
+Unary duplication &156&44&44&0\\
+Unary addition &729&276&276&0\\
+Unary subtraction &456&198&198&0\\
+Reversal &1,030&581&581&0\\
+Insertion &2,340&964&964&0\\
+First-symbol deletion &2,370&1,056&1,064&8\\
+\midrule
+\textbf{Total} &\textbf{9,427}&\textbf{3,910}&\textbf{3,928}&\textbf{18}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The ten increment cases involved an overwritten zero. Carry propagation later wrote the correct symbol. In the eight deletion cases only the initial configuration differed. Sampling every second step with the initial and terminal views recovered all 18 cases. At 64 rules, 9,853 pairs completed and the same 18 cases remained. Both observers detected 73 distinct variants at either bound.
+
+\minor{A second encoding architecture}
+We altered temporary in-memory copies of the four-tape unary revision by Rico Espluga. Its clean execution agreed with the reference on all 83 inputs. Across 50 variants and 4,150 pairs, 2,031 had an invalid view, 578 became stuck without a prior invalid view and 288 reached a bound. Among the 1,253 evaluable pairs, the terminal record distinguished 377 and all views distinguished 379. Both observers detected the same 11 variants.
+
+\highlight{Both additional cases in the unary interpreter affected initialization on the same blank-tape input. The first rule restored agreement. These cases support checking initialization. They provide no additional evidence for checking every interior step.}
+\refs{\repo{independent}{Source programs and witnesses} \quad / \quad \repo{architecture}{Unary experiment and exclusions}}
+\newpage
+
+\heading{03 \quad FORMAL RESULT}{Cost of selecting an earlier rule}
+Fix a deterministic source machine with state codes of width $b\geq 1$. Each record in the four-tape prototype has length $\ell=2b+6$. For a skipped record $k$, let $p_k$ be the one-based index of the first mismatching state bit, or $b+1$ for a matching state and a different read symbol. The search charges $\ell+p_k$ transitions per skipped record.
+
+\minor{Single selection}
+Suppose an alternative read test preserves every existing match and selects record $i$ instead of $j$, with $1\leq i\leq j$. If both select the same action, consisting of the symbol to write, head direction and destination, the accepted or continuing status also agrees. Let $C$ and $C'$ be the respective baseline and alternative costs for this source step. Then
+\[
+ C=C'+\Delta,\qquad
+ \Delta=\sum_{k=i}^{j-1}(\ell+p_k)
+   +\begin{cases}
+       0 & \text{if the destination accepts},\\
+       (j-i)\ell & \text{if execution continues}.
+     \end{cases}
+\]
+The empty sum is zero. For $i<j$ the reduction is strictly positive.
+
+\textbf{Proof.} Scanning the common prefix costs the same. Selection at $i$ avoids the failed checks from $i$ through $j-1$. An accepting choice costs $4b+8$ at either position. For a continuing choice at position $r$, the cost is $6b+10+r\ell$. Subtracting cancels the constant terms and gives the expression above. \hfill$\blacksquare$
+
+\minor{From a single choice to a finite trace}
+Assume that the relaxed test selects the same action at every configuration reached by the baseline, including agreement on the absence of a rule. For every finite step budget $n$, both runs emit identical logical views. The baseline cost is the alternative cost plus the sum of the individual reductions.
+
+\textbf{Proof.} A zero budget returns the current view. A final state halts, and a failed search has equal cost on both sides because both exhaust the same table. Otherwise preservation of existing matches places the alternative selection no later than the original. The single-step identity applies. Equal actions yield identical successor states, head positions, tapes and motion histories. Apply the induction hypothesis to the remaining budget and add the reductions. Common initialization cancels. \hfill$\blacksquare$
+
+\highlight{\textbf{Scope.} Lean verifies this implication for the abstract search and its phase costs. The Java simulator, XML reader and data-import code remain outside the mechanized proof. The formula refers to the study prototype.}
+\refs{\href{https://github.com/gabrielhuav/mtu-conformance/blob/0b4bba2/proof/cost_general/Cost.lean}{Lean 4.12 proof} \quad / \quad \repo{proof/cost_general}{Assumptions and examples} \quad / \quad \repo{proof}{Phase costs}}
+\newpage
+
+\heading{04 \quad EXPERIMENTAL CONTRAST}{A cost match cannot certify a write}
+The general formula permits different mismatch positions within one scan. For a uniform sequence of $d=j-i$ skipped records, the saving reduces to $d(\ell+p)$ when accepting and $d(2\ell+p)$ when continuing. With $b=3$, $d=2$ and $p=4$, the two savings are 32 and 56 transitions, respectively.
+
+\minor{A heterogeneous example}
+Take $b=5$, so $\ell=16$. Choosing record 2 in place of record 9 skips seven comparisons with mismatch positions $[6,1,2,3,4,5,6]$. This saves $7(16)+27=139$ search transitions. Continuing saves another $7(16)=112$ on the way back. Repeating this selection nine times saves
+\[
+ 9(139+112)=2{,}259=3{,}166-907.
+\]
+The last two numbers are the observed totals in JFLAP. The corresponding immediate acceptance saves only the 139 search transitions.
+
+\minor{Positive tests and negative controls}
+We varied the state width from one to five bits, the record positions and the intervening mismatches. Each of 76 layouts was exercised once with immediate acceptance and four times with continuation. Each pair used identical input for the clean and altered interpreter. A second group deliberately changed the earlier action to write a different symbol.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Measurement & Same action & Different write\\
+\midrule
+Paired executions &380&380\\
+Logical views compared &2,052&2,052\\
+Predicted cost difference matched &380&380\\
+All logical views matched &380&0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Lean checked the 380 observed same-action totals using the formal saving function. Of these, 280 used heterogeneous mismatches. The 1,368 earlier selections saved 134,872 interpreter transitions in aggregate. In the controls, rightward movement prevented a later read of the altered cells. The different writes changed the tape without changing the search path or the transition count.
+
+\highlight{\textbf{Implication.} The cost model can expose a different physical path when logical observations agree. Conversely, the expected cost can accompany an incorrect tape. The two checks answer different questions.}
+\refs{\repo{cost_trials}{Protocol and reproduction} \quad / \quad \repo{cost_trials/results}{Measurements} \quad / \quad \repo{literature}{Related work}}
+\end{document}

@@ -1,5 +1,7 @@
 # Preservación semántica y coste
 
+[Generalización del lema en Lean](cost_general/README.md) · [Contraste de 760 pares](../cost_trials/README.md) · [Anexo formal y experimental](../docs/conformance-appendix.pdf)
+
 [Demostración en PDF](demostracion.pdf) · [Fuente LaTeX](demostracion.tex) · [Cotejo del XML](checker.md) · [Extensión del alfabeto](../alphabet/README.md)
 
 El teorema se aplica a programas bien formados de MT deterministas de una cinta bidireccional y alfabeto finito. La entrada puede ser vacía, el inicio puede ser final y puede haber varios finales. La simulación preserva el estado, la cinta, la posición, los movimientos, la aceptación, la parada sin aceptación y la divergencia. Los límites prácticos de tiempo o memoria producen resultados inconclusos.

@@ -6,6 +6,16 @@
 
 [Máquina JFLAP](model/mtu.jff) · [Diseño y argumento de corrección](docs/diseno.md) · [Estudio y resultados](docs/estudio.md) · [Antecedentes y autoría](docs/procedencia.md)
 
+## Cuarta etapa · Cuatro intérpretes y una prueba general de coste
+
+[Anexo técnico en inglés, PDF](docs/conformance-appendix.pdf) · [LaTeX](docs/conformance-appendix.tex) · [Rodger y Finley](rodger/README.md) · [Siete programas nuevos](independent/README.md) · [Segunda arquitectura](architecture/README.md) · [Teoremas en Lean](proof/cost_general/README.md) · [Contraste de coste](cost_trials/README.md)
+
+El intérprete original de tres cintas de Rodger y Finley completó 877 casos L/R y 32 de S sin discrepancias. En 83 casos externos sus 1 124 vistas coincidieron, incluidos seis prefijos acotados. Las [cadenas de ejemplo](rodger/results/examples.tsv) permiten reproducir la lámina III-225 en las tres cintas del libro.
+
+Las siete transformaciones externas aportaron 10 414 pares de variante y entrada. A 32 pasos, 18 de los 9 427 pares concluyentes mostraron discrepancias que desaparecieron. Diez se observaron en el incremento binario y ocho solo al inicializar el borrado. En una intervención separada de 4 150 pares sobre copias en memoria del modelo de Rico Espluga, 1 253 admitieron comparación terminal y dos diferencias adicionales aparecieron únicamente al inicializar. En ambos estudios los observadores terminal completo y paso a paso detectaron el mismo conjunto de variantes distintas. Los resultados miden detección por ejecución y dependen de la tarea.
+
+La fórmula de selección anticipada se verificó en Lean 4.12 para un número arbitrario de descartes heterogéneos y para prefijos de ejecución. En JFLAP se midieron 380 pares que conservan la acción y 380 controles de escritura distinta. La diferencia de coste se predijo en ambos grupos. Solo el primero preservó las configuraciones. La mecanización presupone los costes de fase y se limita al modelo abstracto del prototipo.
+
 ## Tercera etapa · ¿Qué se pierde al mirar solo el resultado final?
 
 [Programas externos y experimentos](replication/README.md) · [Cobertura de las mutaciones](replication/coverage/README.md) · [Caso real de palíndromos](source_case/README.md) · [Lema de coste](replication/cost_hypothesis.md) · [Revisión de 19 trabajos](literature/README.md) · [Nuevas secciones en inglés](docs/external-results.md)
@@ -78,4 +88,4 @@ La [referencia](tools/machine.py) ejecuta la función de transición directament
 
 En la ejecución de referencia hubo **759 casos y 2 491 observaciones sin discrepancias**. Se detuvieron 744 ejecuciones. Las otras 15 aportan prefijos de 20 pasos y quedan inconclusas. En las 511 palabras de la lámina, la máquina aceptó 247 y se detuvo sin aceptar en 264. Hay además 13 014 ejecuciones con fallos inyectados y resultados separados por familia. Ver [resumen](results/summary.json).
 
-La sección anterior describe el piloto inicial. Sus casos se reutilizan parcialmente en la segunda etapa. No se han sumado como muestras nuevas. La tercera etapa amplía los programas y las clases de defecto e incluye una revisión dirigida. Quedan pendientes una réplica por otro equipo y la evaluación de mutaciones comparables en otra arquitectura. No se ha enviado el artículo. Se excluyeron expedientes, entregas, transcripciones, enlaces privados de Classroom y binarios de terceros.
+La sección anterior describe el piloto inicial. Sus casos se reutilizan parcialmente en la segunda etapa. No se han sumado como muestras nuevas. La tercera etapa amplía los programas y las clases de defecto e incluye una revisión dirigida. La cuarta etapa incorpora un segundo estudio de mutaciones con otra codificación. Queda pendiente una réplica por otro equipo. No se ha enviado el artículo. Se excluyeron expedientes, entregas, transcripciones, enlaces privados de Classroom y binarios de terceros.

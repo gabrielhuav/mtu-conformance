@@ -24,7 +24,7 @@ La contribución más defendible es la evaluación reproducible de **qué desacu
 
 ## Decisión editorial
 
-La novedad de los ingredientes individuales es baja. El argumento conjunto es plausible como estudio empírico de verificadores de intérpretes, aún expuesto a dos objeciones de revisión. Primero, la ganancia marginal se concentra en un programa y la selección contiene muchas tablas emparentadas. Segundo, la mutación del intérprete y la predicción de costes se evaluaron en una sola implementación. Para una revista general de ingeniería de software priorizaría replicar operadores comparables sobre otra arquitectura con licencia adecuada, reservar más programas de procesamiento de datos y medir el coste de capturar y comparar cada observación. Esta revisión no basta para estimar probabilidad de aceptación.
+Los antecedentes cubren los ingredientes individuales. El argumento conjunto es plausible como estudio empírico de verificadores de intérpretes. Después de esta revisión se incorporaron el [cuarto intérprete](../rodger/README.md), [siete tareas nuevas](../independent/README.md), [otra arquitectura de mutación](../architecture/README.md) y el [lema mecanizado](../proof/cost_general/README.md). El incremento binario confirma la recuperación fuera de palíndromos. En el borrado y en la segunda arquitectura la información adicional procede exclusivamente de la vista inicial. Los operadores físicos difieren y la predicción exacta de coste se refiere únicamente al prototipo. Quedan por medir el coste de captura en línea y la reproducibilidad con otro equipo. Esta revisión no estima la probabilidad de aceptación.
 
 ## Búsqueda y trazabilidad
 
