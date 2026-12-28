@@ -1,0 +1,73 @@
+variant	case	source	point	step	phase	state	head	data	trace
+copy_0_1	del_0	reference	first	0	READY	000	0	0:0	
+copy_0_1	del_0	reference	terminal	3	ACCEPT	101	0		RLS
+copy_0_1	del_0	variant	first	0	READY	000	0	0:1	
+copy_0_1	del_0	variant	terminal	3	ACCEPT	101	0		RLS
+copy_0_1	del_01	reference	first	0	READY	000	0	0:0,1:1	
+copy_0_1	del_01	reference	terminal	5	ACCEPT	101	0	0:1	RRLLS
+copy_0_1	del_01	variant	first	0	READY	000	0	0:1,1:1	
+copy_0_1	del_01	variant	terminal	5	ACCEPT	101	0	0:1	RRLLS
+copy_0_1	del_011	reference	first	0	READY	000	0	0:0,1:1,2:1	
+copy_0_1	del_011	reference	terminal	7	ACCEPT	101	0	0:1,1:1	RRRLLLS
+copy_0_1	del_011	variant	first	0	READY	000	0	0:1,1:1,2:1	
+copy_0_1	del_011	variant	terminal	7	ACCEPT	101	0	0:1,1:1	RRRLLLS
+copy_0_1	del_0111	reference	first	0	READY	000	0	0:0,1:1,2:1,3:1	
+copy_0_1	del_0111	reference	terminal	9	ACCEPT	101	0	0:1,1:1,2:1	RRRRLLLLS
+copy_0_1	del_0111	variant	first	0	READY	000	0	0:1,1:1,2:1,3:1	
+copy_0_1	del_0111	variant	terminal	9	ACCEPT	101	0	0:1,1:1,2:1	RRRRLLLLS
+copy_1_0	del_1	reference	first	0	READY	000	0	0:1	
+copy_1_0	del_1	reference	terminal	3	ACCEPT	101	0		RLS
+copy_1_0	del_1	variant	first	0	READY	000	0	0:0	
+copy_1_0	del_1	variant	terminal	3	ACCEPT	101	0		RLS
+copy_1_0	del_10	reference	first	0	READY	000	0	0:1,1:0	
+copy_1_0	del_10	reference	terminal	5	ACCEPT	101	0	0:0	RRLLS
+copy_1_0	del_10	variant	first	0	READY	000	0	0:0,1:0	
+copy_1_0	del_10	variant	terminal	5	ACCEPT	101	0	0:0	RRLLS
+copy_1_0	del_100	reference	first	0	READY	000	0	0:1,1:0,2:0	
+copy_1_0	del_100	reference	terminal	7	ACCEPT	101	0	0:0,1:0	RRRLLLS
+copy_1_0	del_100	variant	first	0	READY	000	0	0:0,1:0,2:0	
+copy_1_0	del_100	variant	terminal	7	ACCEPT	101	0	0:0,1:0	RRRLLLS
+copy_1_0	del_1000	reference	first	0	READY	000	0	0:1,1:0,2:0,3:0	
+copy_1_0	del_1000	reference	terminal	9	ACCEPT	101	0	0:0,1:0,2:0	RRRRLLLLS
+copy_1_0	del_1000	variant	first	0	READY	000	0	0:0,1:0,2:0,3:0	
+copy_1_0	del_1000	variant	terminal	9	ACCEPT	101	0	0:0,1:0,2:0	RRRRLLLLS
+write_00_B	inc_0	reference	first	1	READY	00	1	0:0	R
+write_00_B	inc_0	reference	terminal	4	ACCEPT	11	0	0:1	RLLR
+write_00_B	inc_0	variant	first	1	READY	00	1		R
+write_00_B	inc_0	variant	terminal	4	ACCEPT	11	0	0:1	RLLR
+write_00_B	inc_01	reference	first	1	READY	00	1	0:0,1:1	R
+write_00_B	inc_01	reference	terminal	6	ACCEPT	11	0	0:1,1:0	RRLLLR
+write_00_B	inc_01	variant	first	1	READY	00	1	1:1	R
+write_00_B	inc_01	variant	terminal	6	ACCEPT	11	0	0:1,1:0	RRLLLR
+write_00_B	inc_10	reference	first	2	READY	00	2	0:1,1:0	RR
+write_00_B	inc_10	reference	terminal	6	ACCEPT	11	0	0:1,1:1	RRLLLR
+write_00_B	inc_10	variant	first	2	READY	00	2	0:1	RR
+write_00_B	inc_10	variant	terminal	6	ACCEPT	11	0	0:1,1:1	RRLLLR
+write_00_B	inc_011	reference	first	1	READY	00	1	0:0,1:1,2:1	R
+write_00_B	inc_011	reference	terminal	8	ACCEPT	11	0	0:1,1:0,2:0	RRRLLLLR
+write_00_B	inc_011	variant	first	1	READY	00	1	1:1,2:1	R
+write_00_B	inc_011	variant	terminal	8	ACCEPT	11	0	0:1,1:0,2:0	RRRLLLLR
+write_00_B	inc_101	reference	first	2	READY	00	2	0:1,1:0,2:1	RR
+write_00_B	inc_101	reference	terminal	8	ACCEPT	11	0	0:1,1:1,2:0	RRRLLLLR
+write_00_B	inc_101	variant	first	2	READY	00	2	0:1,2:1	RR
+write_00_B	inc_101	variant	terminal	8	ACCEPT	11	0	0:1,1:1,2:0	RRRLLLLR
+write_00_B	inc_110	reference	first	3	READY	00	3	0:1,1:1,2:0	RRR
+write_00_B	inc_110	reference	terminal	8	ACCEPT	11	0	0:1,1:1,2:1	RRRLLLLR
+write_00_B	inc_110	variant	first	3	READY	00	3	0:1,1:1	RRR
+write_00_B	inc_110	variant	terminal	8	ACCEPT	11	0	0:1,1:1,2:1	RRRLLLLR
+write_00_B	inc_0111	reference	first	1	READY	00	1	0:0,1:1,2:1,3:1	R
+write_00_B	inc_0111	reference	terminal	10	ACCEPT	11	0	0:1,1:0,2:0,3:0	RRRRLLLLLR
+write_00_B	inc_0111	variant	first	1	READY	00	1	1:1,2:1,3:1	R
+write_00_B	inc_0111	variant	terminal	10	ACCEPT	11	0	0:1,1:0,2:0,3:0	RRRRLLLLLR
+write_00_B	inc_1011	reference	first	2	READY	00	2	0:1,1:0,2:1,3:1	RR
+write_00_B	inc_1011	reference	terminal	10	ACCEPT	11	0	0:1,1:1,2:0,3:0	RRRRLLLLLR
+write_00_B	inc_1011	variant	first	2	READY	00	2	0:1,2:1,3:1	RR
+write_00_B	inc_1011	variant	terminal	10	ACCEPT	11	0	0:1,1:1,2:0,3:0	RRRRLLLLLR
+write_00_B	inc_1101	reference	first	3	READY	00	3	0:1,1:1,2:0,3:1	RRR
+write_00_B	inc_1101	reference	terminal	10	ACCEPT	11	0	0:1,1:1,2:1,3:0	RRRRLLLLLR
+write_00_B	inc_1101	variant	first	3	READY	00	3	0:1,1:1,3:1	RRR
+write_00_B	inc_1101	variant	terminal	10	ACCEPT	11	0	0:1,1:1,2:1,3:0	RRRRLLLLLR
+write_00_B	inc_1110	reference	first	4	READY	00	4	0:1,1:1,2:1,3:0	RRRR
+write_00_B	inc_1110	reference	terminal	10	ACCEPT	11	0	0:1,1:1,2:1,3:1	RRRRLLLLLR
+write_00_B	inc_1110	variant	first	4	READY	00	4	0:1,1:1,2:1	RRRR
+write_00_B	inc_1110	variant	terminal	10	ACCEPT	11	0	0:1,1:1,2:1,3:1	RRRRLLLLLR
