@@ -37,3 +37,7 @@ The default compares with the archive. Use a separate working copy if choosing t
 ## Targeted tape snapshots
 
 [Recorded boundary strings](transfer/snapshots.tsv) cover the 127 clean transducer runs and both targeted edits at every available source boundary. They were captured on a second execution of those controls and two edits, with the original pair and exit tables checked for equality. The prefix before the colon is the head index. The split-based grammar test in [test_panel.py](transfer/test_panel.py) recomputes the flag independently of the main regular expression. There are 1,699 clean observations. The other 48 edits have summary rows and physical comparison flags only. All 604 equal-verdict comparisons of this second stage differ in at least one of the two selected fields. In the 1,509 other paired exits the verdict already differs.
+
+## Follow-up for the minor revision
+
+For the 3.1 article run `python -B -m v3experiment.context.check` and `python -B -m v3experiment.transfer.policies` from the package root. The [additional read audit](context/README.md) checks F1 and R4 visits before marking and on return from extension. The [policy script](transfer/policies.py) reconciles the outcome policies in the transducer panel. Use `python -B ist-v3-1/build.py --regenerate` in a separate working copy for the 3.1 manuscript. This path supersedes the earlier paper build instructions for the new archive.
