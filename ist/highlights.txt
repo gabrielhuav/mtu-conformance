@@ -1,0 +1,5 @@
+- Four JFLAP interpreters agreed on 2,210 configurations across 877 common cases.
+- A final configuration exposed 774 more discrepancies than the decision alone.
+- Interior checks exposed eight and ten more pairs in two external panels.
+- A Lean proof quantifies the cost of selecting an earlier equivalent action.
+- All 380 changed-write controls matched the predicted cost despite tape errors.
