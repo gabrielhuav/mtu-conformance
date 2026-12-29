@@ -66,7 +66,9 @@ def contents():
     hashes = re.findall(r"^[a-f0-9]{64}  .+$", (ROOT/"independent/plan.md").read_text(encoding="utf8"), re.M)
     assert len(hashes) == 7
     add("independent/plan.md", ("\n".join(hashes)+"\n").encode())
-    add("README.md", (HERE/"README.md").read_bytes())
+    # The guide moves from paper4/archive to the root of the extracted archive.
+    guide = (HERE/"README.md").read_bytes()
+    add("README.md", guide.replace(b"](../tool/README.md)", b"](paper4/tool/README.md)"))
     add("verify.py", (HERE/"verify.py").read_bytes())
     data["SHA256SUMS"] = "".join(sha256(data[k]).hexdigest()+"  "+k+"\n" for k in sorted(data)).encode()
     return data

@@ -33,7 +33,7 @@ The archive retains the study scripts and the Python helpers imported by the che
 
 ## Generic audit and plotting
 
-To use a six-case subset or adapt the binary comparison to another system, read the [tool guide](paper4/tool/README.md). To generate the three vector plots with Python 3.12 and ReportLab 4.4.9, execute the following from this extracted directory. These commands do not perform any third-party simulation.
+To use a six-case subset or adapt the binary comparison to another system, read the [tool guide](../tool/README.md). To generate the three vector plots with Python 3.12 and ReportLab 4.4.9, execute the following from this extracted directory. These commands do not perform any third-party simulation.
 
 ```text
 python -I -S -B paper4/tool/audit.py paper4/tool/example.csv --out sample-audit
