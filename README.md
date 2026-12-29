@@ -3,7 +3,7 @@
 ![Máquina de Turing universal de cuatro cintas. Estado real del simulador tras leer 01 de la palabra 0101.](docs/mtu.svg)
 
 <p align="center">
-  <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU.html"><b>Descargar simulador</b></a>　 ·　 <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/mtu.jff"><b>Abrir en JFLAP</b></a>　 ·　 <a href="research-audit/curso.md"><b>Ver el experimento</b></a>　 ·　 <a href="#reproducir-los-resultados"><b>Reproducir resultados</b></a>
+  <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU.html"><b>Descargar simulador</b></a>　 ·　 <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/mtu.jff"><b>Abrir en JFLAP</b></a>　 ·　 <a href="research-audit/curso.md"><b>Ver el experimento</b></a>　 ·　 <a href="#reproducir-los-resultados"><b>Reproducir resultados</b></a>
 </p>
 
 # ¿Puede una máquina simular bien y dar la respuesta equivocada?
@@ -12,19 +12,21 @@ Prueba con `0101`. La tarea pide **uno o más ceros seguidos de un único uno fi
 
 Esta pregunta surgió en el curso de **Teoría de la Computación de la ESCOM, IPN**. Aquí puedes ejecutar el programa, cambiar la tabla y contrastar cada resultado con la especificación. La MTU propuesta tiene [20 estados y 100 transiciones](docs/diseno.md). El [generador](tools/build.py) construye el modelo para JFLAP 7.1 y el [simulador](simulator/README.md) permite seguirlo sin instalar Java.
 
-## Artículo largo · Versión 4.0
+## Artículo largo · Versión 4.1
 
-**[Auditing interpreter changes when program semantics and task requirements disagree](paper4/article/Paper-2-IST-v4.0.pdf)**
+**[Auditing interpreter changes when program semantics and task requirements disagree](paper4/article/Paper-2-IST-v4.1.pdf)**
 
 En las 511 entradas del curso, cambiar al intérprete propuesto elimina 248 discrepancias de simulación. Los errores frente al enunciado pasan de 8 a 240. Corregir **el programa que se simula** elimina esos 240 errores. Cuatro intérpretes permiten comprobar por separado ambos cambios.
 
 ¿Cuándo se puede demostrar que un cambio mejora la simulación y empeora la respuesta a la tarea? En este caso basta un límite de **452 transiciones por ejecución**, aunque solo hayan terminado 275 de las 511 parejas. Con el registro completo y ambas referencias fijas, **544 de los 1.022 veredictos** constituyen el mínimo que acredita ambos efectos. Los teoremas se aplican a comparaciones binarias con las hipótesis del artículo.
 
-[Resumen en español](paper4/LEEME.md) · [LaTeX editable](paper4/article/Paper-2-IST-v4.0-LaTeX.zip) · [Demostraciones en Lean](paper4/formal/README.md) · [Analizar tu propio CSV](paper4/tool/README.md) · [Descargas 4.0](https://github.com/gabrielhuav/mtu-conformance/releases/tag/v4.0)
+[Resumen en español](paper4/LEEME.md) · [LaTeX editable](paper4/article/Paper-2-IST-v4.1-LaTeX.zip) · [Demostraciones en Lean](paper4/formal/README.md) · [Analizar tu propio CSV](paper4/tool/README.md) · [Descargas 4.1](https://github.com/gabrielhuav/mtu-conformance/releases/tag/v4.1)
+
+La [revisión simulada](paper4/review/README.md) añade un control con 272 parejas completas y una [prueba de portabilidad de SemVer](paper4/port/README.md) en 15.944 cadenas. Ambos motores respetan su propio dialecto. La valoración de la fidelidad cambia al elegir qué semántica debe conservar la migración.
 
 ## Haz la prueba en un minuto
 
-1. Descarga **[MTU.html](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU.html)** y ábrelo en tu navegador. Funciona sin conexión. En **III-225 · 0101**, pulsa **Regla** dos veces.
+1. Descarga **[MTU.html](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU.html)** y ábrelo en tu navegador. Funciona sin conexión. En **III-225 · 0101**, pulsa **Regla** dos veces.
 2. En el micropaso **90** aparece la configuración de la portada. La segunda cinta conserva `0101` y el cabezal señala el tercer símbolo. En la cuarta cinta, `RR` registra los dos desplazamientos.
 3. Elige **Prueba de blanco · 0101** y pulsa **Fin**. El nuevo programa exige un blanco tras el uno. Encuentra un cero y rechaza en el micropaso **173**. Con **Prueba de blanco · 0001** sí acepta, en el **283**.
 
@@ -67,7 +69,7 @@ Cada fila compara la variante con su **propio control**. En la segunda no hay do
 
 ## Reproducir los resultados
 
-**Artículo 4.0.** Extrae [el paquete de resultados](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU-4.0-results.zip) en una carpeta nueva y ejecuta `python -I -S -B verify.py` desde allí con Python 3.12. El recuento funciona sin conexión. La [guía](paper4/README.md) explica cómo repetir las simulaciones, comprobar las pruebas en Lean y generar las figuras. [Verificar las descargas](paper4/SHA256SUMS).
+**Artículo 4.1.** Extrae [el paquete de resultados](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU-4.1-results.zip) en una carpeta nueva y ejecuta `python -I -S -B verify.py` desde allí con Python 3.12. El recuento funciona sin conexión. La [guía](paper4/README.md) explica cómo repetir las simulaciones, comprobar las pruebas en Lean y generar las figuras. [Verificar las descargas](paper4/SHA256SUMS).
 
 ### Paquetes históricos de la versión 3.2
 

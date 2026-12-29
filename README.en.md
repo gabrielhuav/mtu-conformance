@@ -3,7 +3,7 @@
 ![Universal Turing machine. The four tapes when the classroom program accepts 0101 after two source actions.](docs/mtu-en.svg)
 
 <p align="center">
-  <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU.html"><b>Download simulator</b></a>　 ·　 <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/mtu.jff"><b>JFLAP model</b></a>　 ·　 <a href="research-audit/three-oracles.md"><b>Read the case study</b></a>　 ·　 <a href="#reproduce-the-results"><b>Reproduce the results</b></a>
+  <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU.html"><b>Download simulator</b></a>　 ·　 <a href="https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/mtu.jff"><b>JFLAP model</b></a>　 ·　 <a href="research-audit/three-oracles.md"><b>Read the case study</b></a>　 ·　 <a href="#reproduce-the-results"><b>Reproduce the results</b></a>
 </p>
 
 # Can faithful simulation give the wrong answer?
@@ -12,19 +12,21 @@ The target language consists of one or more zeros followed by a single final one
 
 This question grew out of the Theory of Computation course at ESCOM, IPN. The repository provides a [four-tape interpreter](model/mtu.jff), its [generator](tools/build.py), an offline simulator and controlled comparisons with other universal machines. The prototype has 20 states and 100 transitions.
 
-## Research paper · Version 4.0
+## Research paper · Version 4.1
 
-**[Auditing interpreter changes when program semantics and task requirements disagree](paper4/article/Paper-2-IST-v4.0.pdf)**
+**[Auditing interpreter changes when program semantics and task requirements disagree](paper4/article/Paper-2-IST-v4.1.pdf)**
 
 On 511 inputs from the teaching example, switching to the proposed interpreter removes 248 simulation disagreements. Task errors rise from 8 to 240. Repairing **the source program** removes all 240 errors. Four interpreters provide separate checks of the two changes.
 
 How early can we prove that an update improves simulation and worsens task performance? On this suite, a cap of **452 transitions per run** suffices, with only 275 of 511 pairs complete. Given a full log and both fixed references, **544 of the 1,022 interpreter verdicts** form a smallest sufficient certificate. The theorems apply to binary comparisons under the assumptions in the paper.
 
-[Study guide](paper4/README.md) · [Editable LaTeX](paper4/article/Paper-2-IST-v4.0-LaTeX.zip) · [Lean proofs](paper4/formal/README.md) · [Audit your own CSV](paper4/tool/README.md) · [Release 4.0](https://github.com/gabrielhuav/mtu-conformance/releases/tag/v4.0)
+[Study guide](paper4/README.md) · [Editable LaTeX](paper4/article/Paper-2-IST-v4.1-LaTeX.zip) · [Lean proofs](paper4/formal/README.md) · [Audit your own CSV](paper4/tool/README.md) · [Release 4.1](https://github.com/gabrielhuav/mtu-conformance/releases/tag/v4.1)
+
+The [simulated review](paper4/review/README.md) adds a 272-pair comparison and a [portability test of the SemVer expression](paper4/port/README.md) on 15,944 strings. Both engines obey their respective dialects. The assessment of fidelity changes with the semantics that the caller needs to preserve.
 
 ## Try the classroom example
 
-1. Download [MTU.html](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU.html) and open it in a browser. The interface is in Spanish. Select **III-225 · 0101** and press **Regla** twice.
+1. Download [MTU.html](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU.html) and open it in a browser. The interface is in Spanish. Select **III-225 · 0101** and press **Regla** twice.
 2. At physical step **90** the simulator displays the four tapes shown above. The data head points at the third symbol. The history tape contains `RR`.
 3. Select **Prueba de blanco · 0101** and press **Fin**. The revised program checks for blank after the one. It encounters zero and rejects at **173**. For **Prueba de blanco · 0001** it accepts at **283**.
 
@@ -55,7 +57,7 @@ Each comparison uses its own unmodified control. The second row has no paired de
 
 ## Reproduce the results
 
-**Article 4.0.** Extract the [results package](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.0/MTU-4.0-results.zip) in a fresh folder and run `python -I -S -B verify.py` there using Python 3.12. The recount works offline. The [guide](paper4/README.md) explains how to replay the simulations, check the Lean proofs and regenerate figures. [Verify downloads](paper4/SHA256SUMS).
+**Article 4.1.** Extract the [results package](https://github.com/gabrielhuav/mtu-conformance/releases/download/v4.1/MTU-4.1-results.zip) in a fresh folder and run `python -I -S -B verify.py` there using Python 3.12. The recount works offline. The [guide](paper4/README.md) explains how to replay the simulations, check the Lean proofs and regenerate figures. [Verify downloads](paper4/SHA256SUMS).
 
 ### Historical packages from version 3.2
 
