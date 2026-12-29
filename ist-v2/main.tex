@@ -1,0 +1,139 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+
+% Short communication. Based on Elsevier's numbered elsarticle template.
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{xcolor}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\definecolor{linkblue}{HTML}{144D76}
+\hypersetup{colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue,
+  pdfauthor={Gabriel Hurtado Avilés},pdftitle={What can an interpreter test miss when final tapes and step counts agree?}}
+\journal{Information and Software Technology}
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\blank}{\square}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\begin{frontmatter}
+\title{What can an interpreter test miss when final tapes and step counts agree?}
+\author[uam,escom]{Gabriel Hurtado Avilés\corref{cor}}
+\ead{gabrielhuav@gmail.com}
+\ead{gaha@azc.uam.mx}
+\ead{ghurtadoa@ipn.mx}
+\cortext[cor]{Corresponding author. ORCID \href{https://orcid.org/0009-0002-5686-1822}{0009-0002-5686-1822}.}
+\affiliation[uam]{organization={Departamento de Sistemas, Universidad Autónoma Metropolitana, Unidad Azcapotzalco},
+ addressline={Av. San Pablo 420, Col. Nueva el Rosario, Azcapotzalco},
+ city={Mexico City},postcode={02128},country={Mexico}}
+\affiliation[escom]{organization={Escuela Superior de Cómputo, Instituto Politécnico Nacional},
+ addressline={Av. Juan de Dios Bátiz s/n, esq. Av. Miguel Othón de Mendizábal, Gustavo A. Madero},
+ city={Mexico City},postcode={07738},country={Mexico}}
+\begin{abstract}
+\lead{Context}Correct output can conceal a corrupted working tape.
+\par\lead{Objectives}How much of a trace comparison does a final configuration plus an action count recover? What does excluding malformed runs hide?
+\par\lead{Methods}We ran 132 single-transition edits across two interpreters in JFLAP on 204 previously unused programs. We compared decoded runs with a direct simulator and separately replayed physical exits.
+\par\lead{Results}Among activated, completed and decodable runs, the configuration and count recovered 3,345 of 3,345 prototype and 408 of 417 unary trace discrepancies. Of 5,237 malformed unary runs, 478 reached the expected verdict. In 91, one injected edit erased a separator yet left all four final buffers, head positions, control and both counts unchanged.
+\par\lead{Conclusion}The conditional recovery rate hides a failure of representation. A persistent flag for tape grammar violations distinguishes these runs.
+\end{abstract}
+\begin{keyword}
+Software testing \sep Test oracles \sep Mutation testing \sep Error propagation \sep Interpreters
+\end{keyword}
+\end{frontmatter}
+
+\section{What an exit check retains}
+
+Can an interpreter test discard intermediate checks if it compares every final tape and counts steps? Consider what happens to runs that cannot be decoded.
+
+Xie and Memon found that checking the full graphical interface at the end often detected the most faults per comparison. Some failures were visible only while a window remained open \cite{xie}. Li and Offutt found no significant advantage for checking after each transition in their model-based tests. Their final checks could inspect objects from earlier transitions still in scope \cite{li}. Selecting internal variables also matters \cite{gay}. Jahangirova et al.\ aligned faulty and corrected Java executions to study failed error propagation \cite{jahangirova}. Here we separate the information in a movement history from its length and examine what happens when a malformed representation becomes readable again.
+
+\section{Experiment}
+
+\paragraph{Systems}We tested two four-tape universal machines in JFLAP 7.1 \cite{jflap}. Our prototype uses fixed-width state identifiers and logs each simulated movement on tape four. We also tested Rico Espluga's unary revision \cite{rico} of Copstein and Melo's machine \cite{copstein}. The reference executes a deterministic table directly. A final state accepts. A missing rule elsewhere rejects without taking an action.
+
+\paragraph{Programs}We checked 1,017 unused complete three-state, two-symbol tables against Ligocki's blank-tape results \cite{ligocki}. For each we tried inputs of $1,2,4,8,16,32$ consecutive ones. We retained its longest accepting run within 8--64 actions, preferring longer inputs on ties. This selected 204 programs with one input each and 8--53 actions. Both unmodified interpreters matched all 5,412 reference views each, including initialization.
+
+\paragraph{Interventions}We crossed each program with 82 prototype edits (writing, movement with log, copying, loading, matching or updating state) and 50 unary edits (44 bit flips or erasures and six movement changes). Each variant changes one transition on every visit. Activation requires a clean visit to the edited transition. We recorded malformed views, stalls and cutoffs separately. Limits were 64 source actions and 100,000 physical transitions.
+
+\paragraph{Nested checks}D compares verdicts. F adds final source state, logical head and nonblank cells relative to that head. FC adds the number of source actions. T adds ordered movements. E adds the loaded configuration. A compares all aligned source views, including interior ones. Each check flags any disagreement. We observe initialization and each completed action. Even F can require tracking the tape origin throughout execution. The unary movement sequence comes from successive head positions. On the prototype, an independent count of movements agreed with log length at all 450,239 checks. These comparisons use instrumented runs throughout.
+
+\paragraph{Decision rule}Before the new runs we fixed the selection and primary analysis. Within each interpreter we divide FC detections by A detections on activated, completed, decodable runs. We required at least 95\% recovery in both, each with a lower percentile limit above 90\%. We resampled 204 programs with replacement 10,000 times, keeping their edits together and using common draws across systems (seed 20261229). All draws had positive denominators.
+
+\paragraph{AI assistance}OpenAI Codex with GPT-6.3 Astra assisted with harness code, test generation, execution and tabulation. Deterministic rules assigned outcomes.
+
+
+\section{What the counter recovers}
+
+Of 26,928 runs, 4,680 prototype and 7,536 unary runs activated the edit. The prototype reached the action limit 1,335 times. In the unary panel 5,237 runs had invalid observations, 1,267 stalled and 615 reached the action limit. Invalidity takes precedence. Only 417 activated unary runs qualified (5.5\%, Table~\ref{tab:1}).
+
+\begin{table}[htbp]
+\caption{Activated, completed, decodable runs. Columns D through A count detected discrepancies. Short runs have 8--21 reference actions and long runs 22--53. Each program contributes one input.}\label{tab:1}
+\centering\small
+\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Interpreter & Runs & D & F & FC & T & E & A\\
+\midrule
+Prototype, short & 1430 & 1077 & 1427 & 1430 & 1430 & 1430 & 1430\\
+Prototype, long & 1915 & 1210 & 1908 & 1915 & 1915 & 1915 & 1915\\
+Unary, short & 215 & 0 & 174 & 206 & 208 & 215 & 215\\
+Unary, long & 202 & 0 & 195 & 202 & 202 & 202 & 202\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+F detected 3,335 of 3,345 prototype discrepancies and 369 of 417 unary discrepancies. Eligible runs covered 25 of 26 activated prototype edits and six of 42 unary edits across 204 and 190 programs respectively. F and A detected all eligible edits. FC met the criterion at 100\% and 97.8\% (95\% percentile intervals 100--100\% and 96.4--99.1\%). The first interval collapses because every program had full recovery. Neither interval covers new edits or program families.
+
+All nine misses involved \code{erase\_007} (FC recovered 43 of 52). Movement order caught two. Checking initialization alongside FC caught all nine post hoc. Interior views added none. Counting invalid runs as signals without crediting FC lowers unary recovery to $408/5654=7.2\%$. Actual detection on invalid runs remains unknown.
+
+\paragraph{Earlier panels}We retrospectively added FC and E to two prototype comparisons at 32 actions. On a catalog \cite{ligocki,morphett} and seven transducers \cite{massaioli,robertson}, F and A identified the same 47 and 73 variants among completed pairs. All 14 gains of T over F came from counts. Checking interiors beyond E added eight of 5,966 pairs on three palindrome variants and ten of 9,427 on one increment variant. In a unary replay of the catalog, E already caught all 379 activated, eligible pairs. These panels motivated the new experiment.
+
+
+\paragraph{Why history can still matter}Three exploratory prototype controls start on blank input. The same guard edit allows a rule for zero to match a blank. In each case the two runs accept with identical F. First, two stationary actions become one, which FC detects. Second, right--left becomes left--right, which only T and stronger checks detect. Third, both runs stay twice, writing different bits and then erasing them. Only A distinguishes these. Six separate log-only corruptions triggered consistency checks. These constructions test logical distinctions and do not estimate their frequency.
+
+\section{When malformed runs disappear}
+
+In the unary representation, cells are blocks of one to four zeros separated by a single one. Strip exterior physical blanks from tape two at each source boundary. Starting with $b=0$, set
+\[
+ b \gets b \lor [\,\text{the remaining string violates the block grammar}\,].
+\]
+We applied this one-bit flag retrospectively. It preserves an existing decoder check and requires boundary inspection. Tape grammar was the first violation in 3,970 of 5,237 malformed runs. The flag does not check state, head placement or tape growth.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig1.pdf}
+\caption{Tape two after one action in \texttt{bb2\_0001}, a six-action example from the earlier catalog. We reconstructed the clean row from the verified one-cell difference using Codex-assisted plotting code.}\label{fig:1}
+\end{figure}
+
+In an exploratory replay we compared activated unary runs reaching the expected verdict with their unmodified counterparts. The signature comprises the control identifier and name, four literal buffer strings including padding, four head indices and both counters. Among 478 malformed runs with the expected verdict, 91 matched the entire signature across 91 programs. The earlier catalog yielded 69 of 343 across 29 programs. All came from one edit to a rightward extension, \code{erase\_095}. At the first malformed boundary, strictly between load and exit, the preceding decoded prefix, state tape and physical time agreed. A separator immediately before the head was blank (Fig.~\ref{fig:1}).
+
+On the new panel all 180 activations of this edit lost that separator. At exit 89 still violated the tape grammar. The other 91 matched the signature. The flag therefore adds detections on individual tests without exposing another variant across the suite.
+
+For a fixed test and reference, any deterministic check of this signature receives identical arguments in both runs and therefore returns the same value. The grammar flag differs because the clean boundaries are valid and a single violation sets it permanently. This statement concerns the listed fields only. It does not assume that the final buffers reveal the absolute logical origin.
+
+\section{Implications and limits}
+
+Selection favors halting runs in one program family. Edits share sites and differ across architectures. The injected failure establishes no defect in the published interpreter. For this test harness, check initialization and retain a tape grammar flag alongside the final configuration and count. Keep aligned views when diagnosis requires the first divergence. The constructed examples rule out general equivalence.
+
+\section*{Data and code availability}
+The private replication package awaits author clearance for release. It includes code, observations and offline checks. Obtain third-party interpreters and JFLAP separately.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Gabriel Hurtado Avilés:} Conceptualization, Methodology, Supervision.
+
+\section*{Funding and competing interests}
+The study received no specific funding. The author declares no competing interests.
+
+\section*{Acknowledgements}
+The author thanks students of the Theory of Computation course at Escuela Superior de Cómputo, including Juan Diego Rico Espluga for his published revision \cite{rico}.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+OpenAI Codex assisted with implementation, analysis, literature searches, writing, plotting code and internal review. Anthropic Claude supplied a simulated critique of an earlier draft. This internal revision awaits the author's verification and approval.
+
+\small
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

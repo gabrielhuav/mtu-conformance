@@ -1,0 +1,5 @@
+Final configuration and count detected 408 of 417 eligible unary discrepancies.
+All nine misses were already visible at initialization.
+Excluding malformed runs hid a transient error on 91 programs.
+One missing separator left four final tapes and both step counts unchanged.
+A tape grammar flag recorded the violation even when exit records matched.

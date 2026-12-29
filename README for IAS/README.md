@@ -2,7 +2,13 @@
 
 Última consolidación del 28 de diciembre de 2026. Proyecto privado de investigación. El idioma de colaboración es español y el del manuscrito es inglés. El autor propuesto y de correspondencia es Gabriel Hurtado Avilés.
 
-## Continuación inmediata
+## Actualización del 29 de diciembre de 2026 · Prioridad sobre las notas anteriores
+
+Trabajar con el [artículo v2](../ist-v2/Paper-2-IST-v2.pdf), la [respuesta](../ist-v2/RESPUESTA.md) y el [registro de los tres dictámenes con adendas](../ist-v2/README.md). La nueva modalidad de IST es Short Communication. Se reenvió a Fable 5.2 en **Paper 2 arbitraje simulado**. Conservar esa conversación y revisar su carpeta de salida cuando esté listo el segundo dictamen. El primer rechazo simulado afecta a v1. No reenviar por duplicado.
+
+En los 204 programas, FC recupera 3.345/3.345 y 408/417, condicionado a activación, terminación y decodificación. Las nueve omisiones de FC ya se distinguen en la carga. En 91 casos nuevos y 69 antiguos, un separador borrado en copias de prueba deja una vista interior inválida y una firma física final idéntica. Todos pertenecen a una edición artificial de la máquina unaria de Rico Espluga. La evidencia no atribuye ese defecto al alumno. Conservar los créditos y la separación entre arquitectura propia, antecedente y alteraciones inyectadas. La validación humana, aprobación y depósito son pendientes de un futuro envío a la revista.
+
+## Antecedente de la primera ronda
 
 El encargo siguiente es una revisión crítica por Claude. Empezar por [el prompt de traspaso](PROMPT_CLAUDE.md). Formar primero un juicio del artículo sin mirar las revisiones previas. A continuación contrastarlo con [los tres controles internos](../ist/revision/README.md). Conservar los archivos originales y escribir las sugerencias por separado.
 

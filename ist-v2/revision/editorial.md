@@ -1,0 +1,45 @@
+# Dictamen editorial simulado para Information and Software Technology
+
+**Manuscrito** · *What can an interpreter test miss when the final tapes and step counts agree?*  
+**Categoría** · Short Communication sobre resultados negativos.  
+**Versión examinada** · `ist-v2/Paper-2-IST-v2.pdf`, siete páginas.  
+**SHA-256 verificado** · `A37F88D831165B5C3B15F066DE963072757AE27ED5F0DEF6D484010D2D91FE65`  
+**Revisión interna de IA** · GPT-6.3 Astra Ultra. Esta evaluación simula un criterio editorial. No representa a IST, a un árbitro humano ni a Fable.
+
+**Recomendación científica simulada para IST — revisión menor.** La comunicación merece arbitraje por especialistas en pruebas de software. El resultado que justifica la publicación es que excluir las ejecuciones ilegibles puede ocultar precisamente los fallos que motivan un oráculo intermedio. Los datos permiten contar esos casos y aislar un mecanismo. Las correcciones que propongo se resuelven con evidencia ya archivada.
+
+**Decisión sobre pasar a otro arbitraje de Fable — APPROVE.** Esta versión permite discutir la novedad, la selección de casos y la utilidad práctica sin esperar otro experimento. Queda abierta la decisión científica de ese arbitraje. Esta autorización interna tampoco implica que se pueda enviar el artículo a la revista.
+
+## Qué cambia frente al dictamen de la versión 1
+
+Contrasté el manuscrito con `Paper 2 - Revision Claude/claude-review/01-dictamen-final.md`. Comparto la objeción a presentar unas pocas detecciones adicionales como mejora general. La versión breve ofrece una respuesta más útil para quien diseña las pruebas.
+
+- **M1 y M2, contador y concentración.** En el panel nuevo, añadir el contador a F recupera diez discrepancias del prototipo y 39 unarias. F y A alcanzan las mismas variantes elegibles. Las nueve omisiones unarias de FC se concentran en `erase_007` y ya se observan en la carga. El texto identifica también las cuatro combinaciones responsables de la ganancia interior anterior. Un programa con una sola entrada por variante hace coincidir las unidades par y celda en el panel nuevo.
+- **M3 y M4, historia y ejecuciones inválidas.** El artículo reconoce que reconstruir los movimientos unarios requiere observaciones intermedias. El segundo análisis responde a la conjetura pendiente sobre los 343 casos anteriores. En 69 de ellos y en 91 del panel nuevo, el registro físico completo definido en §4 coincide pese a una infracción interior. Todos proceden de `erase_095`. Es evidencia repetida de un mecanismo inyectado. Los 91 programas no representan 91 defectos.
+- **M5 y M6, antecedentes y foco.** §1 incorpora los trabajos próximos y desaparece la digresión sobre costes. [Xie y Memon](https://www.cs.umd.edu/~atif/pubs/XieMemonTOSEM2006-abstract.html) ya describen fallos visibles durante intervalos breves. [Li y Offutt](https://mason.gmu.edu/~kbaral4/Papers/Li2017.pdf) estudian la frecuencia de comprobación y [Jahangirova et al.](https://arxiv.org/abs/2011.10787) comparan estados de ejecuciones Java. La aportación específica combina la separación entre longitud y orden de movimientos con una auditoría de casos excluidos por el propio decodificador. La coincidencia de dos firmas implica por definición que una función determinista de ellas da lo mismo. El hallazgo empírico es que tales firmas ocurren y cómo se pierde la evidencia. La selección de variables de Gay et al. y la frecuencia de lectura son decisiones distintas. Las otras dos referencias de `lit/` sobre entropía y coste son prescindibles con este alcance.
+- **M7, asistencia de IA.** Métodos identifica tareas de investigación asistidas y especifica cómo se adjudicaron los resultados. La declaración final reconoce la crítica de Claude y deja pendiente la verificación del autor. Antes del envío real, el autor debe verificar el contenido, aprobar la versión, confirmar sus contribuciones CRediT y completar la disponibilidad de datos mediante depósito y enlace o una explicación concreta de la imposibilidad de compartirlos. No asignaría funciones humanas por inferencia.
+
+## Cambios prioritarios
+
+1. **Mostrar cuánto se selecciona, §3 y tabla 1.** En unaria solo califican 417 de 7 536 ejecuciones activadas (5,5 %). Cubren 190 de 204 programas y apenas 6 de 42 variantes activadas. En el prototipo califican 3 345 de 4 680, con 204 programas y 25 de 26 variantes activadas. Es la diferencia que más condiciona la lectura del 97,8 %. Sustituiría la frase de variantes por *“Eligible runs covered 25 of 26 activated prototype edits and six of 42 unary edits. F and A detected all eligible edits.”* El remuestreo por programa no recupera las variantes ausentes.
+2. **Precisar la comparación del resumen.** La frase sobre los 91 casos podría leerse como si solo en ellos hubiera faltado un separador. Conviene definirlos por la coincidencia completa. Propongo *“Of 5,237 malformed unary runs, 478 reached the expected verdict. In 91, one injected edit broke a separator during execution yet left the entire recorded exit signature unchanged.”* Conservar la enumeración de campos en §4. Aclarar allí que el cotejo físico y la regla de la bandera fueron exploratorios. La bandera cuesta un bit de memoria persistente y exige inspeccionar la representación en cada límite. Se comprobó sobre los testigos registrados, sin medir su coste en línea ni su sensibilidad ante toda forma de invalidez.
+3. **Distinguir el ejemplo anterior, figura 1.** Sus seis acciones quedan fuera de las 8–53 del panel nuevo. Identificarlo en el pie como *“A six-action example from the earlier catalog”*. La fila limpia se reconstruye en `figures.py` a partir de la diferencia verificada de una celda. Conviene decirlo para que el lector distinga reconstrucción y captura directa.
+4. **Corregir ocho dobles puntos finales.** En las páginas 2–4 se imprimen, por ejemplo, *Systems..* y *Nested checks..*. Quitar el punto final dentro de cada argumento de `\paragraph`, pues la clase ya lo añade. El último destacado ganaría precisión con *“A boundary flag recorded the violation even when exit records matched.”*
+
+## Comprobaciones y límites del dictamen
+
+La [guía oficial de IST](https://www.sciencedirect.com/journal/information-and-software-technology/publish/guide-for-authors) admite resultados negativos y establece 2 500 palabras para esta categoría, incluidas referencias y apéndices, con 200 por tabla o figura. Al dividir por espacios todo el texto extraído con PyMuPDF obtuve 2 043 elementos. Sumar 400 da 2 443 aun contando también el texto extraído de la tabla y la figura. Es una estimación conservadora, no el cómputo del sistema editorial. El resumen tiene las cinco dimensiones y unos 158 elementos frente a un máximo de 300. Hay cinco palabras clave y cinco destacados de 79, 55, 62, 75 y 72 caracteres, dentro del máximo de 85. Inspeccioné las siete páginas renderizadas, sin recortes visibles ni referencias pendientes. Los tres archivos comunes al ZIP y al directorio, fuente, bibliografía y figura, coinciden byte por byte.
+
+Leí `main.tex`, `highlights.txt`, `references.bib`, los dos archivos de `lit/` y el protocolo de `v2experiment/`. Contrasté los tres antecedentes enlazados en los resúmenes o pasajes disponibles. No hice una revisión sistemática ni puedo acreditar prioridad. Reconté por separado las cuatro filas de la tabla, variantes activadas, programas, omisiones de FC y coincidencias físicas usando los TSV. Ejecuté en modo de lectura `python -B -m v2experiment.analysis` y `python -B -m v2experiment.flag`. Reprodujeron los intervalos publicados, sin remuestreos indefinidos, y los grupos de 91 y 69 testigos. No regeneré las trayectorias de JFLAP ni certifiqué externamente la fecha del protocolo. El criterio del 95 % se cumple dentro de la población seleccionada. Su extrapolación a defectos naturales, otras familias o una implementación más barata carece de respaldo en este estudio.
+
+## Adenda de cierre · GPT-6.3 Astra Ultra
+
+**SHA-256 del PDF verificado** · `C01EC0148993DD7B45D5B4D27E5406EC9F752685E43DA7EDC00D3177A13AF4BB`
+
+La versión cerrada resuelve los cuatro puntos. Explicita el 5,5 % elegible y las seis variantes unarias de 42 activadas, separa los 478 veredictos esperados de las 91 coincidencias físicas, identifica el ejemplo anterior y su reconstrucción, y corrige la puntuación y el destacado. El análisis exploratorio distingue ahora detección por prueba y por variante. Los TSV confirman 43 de 52 recuperaciones de FC para `erase_007`, 3 970 primeras infracciones de gramática y el reparto 89/91 en las 180 activaciones de `erase_095`.
+
+Inspeccioné las siete páginas renderizadas y el ZIP actualizado. Los archivos comunes coinciden. La estimación conservadora baja a 2 403 palabras, con 135 en el resumen y un máximo de 79 caracteres por destacado.
+
+**Dictamen científico simulado para IST — favorable al arbitraje externo como Short Communication.** No quedan correcciones editoriales imprescindibles en esta ronda. La inferencia sigue limitada a esta familia y a defectos inyectados.
+
+**Paso a Fable — APPROVE.** Sin bloqueos para esa revisión. Se mantienen las tareas del autor previas al envío real.

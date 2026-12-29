@@ -2,13 +2,19 @@
 
 **Paper 2 · Prototipo privado de investigación · Autor propuesto del manuscrito, Gabriel Hurtado Avilés**
 
-## Versión 1 vigente · Information and Software Technology
+## Versión 2 vigente · Information and Software Technology
+
+[Comunicación breve de siete páginas](ist-v2/Paper-2-IST-v2.pdf) · [Paquete y dictámenes](ist-v2/README.md) · [Respuesta al rechazo simulado](ist-v2/RESPUESTA.md) · [Experimento sobre 204 programas](v2experiment/README.md)
+
+El 29 de diciembre de 2026 se entregó la versión corregida a Fable 5.2 en la conversación de arbitraje del Paper 2. Los tres evaluadores internos aprobaron esa segunda lectura. Falta la validación humana y resolver el depósito antes de un envío real.
+
+## Versión 1 histórica · Information and Software Technology
 
 [Artículo en plantilla Elsevier, 24 páginas](ist/Paper-2-IST-v1.pdf) · [LaTeX para Overleaf](ist/Paper-2-IST-LaTeX.zip) · [Simulador](simulator/MTU.html) · [Replicación](ist/Paper-2-IST-replication.zip) · [Revisiones](ist/revision/README.md)
 
 La [selección editorial](ist/SELECCION.md) documenta el JIF Q1 de Ingeniería de Software y la modalidad de suscripción sin cargo de publicación. Las tres revisiones internas de IA respaldan el paso a una lectura crítica de Claude. La validación humana y el depósito para la revista siguen pendientes.
 
-Para el traspaso usar el [paquete exclusivo del Paper 2](ist/Paper-2-IST-Claude.zip), el [prompt](README%20for%20IAS/PROMPT_CLAUDE.md) y el [README for IAS](README%20for%20IAS/README.md). El paquete es privado y contiene los datos de correspondencia del autor. No se ha transferido a Claude ni a la editorial.
+Para el traspaso usar el [paquete exclusivo del Paper 2](ist/Paper-2-IST-Claude.zip), el [prompt](README%20for%20IAS/PROMPT_CLAUDE.md) y el [README for IAS](README%20for%20IAS/README.md). El paquete es privado y contiene los datos de correspondencia del autor. La primera revisión de Fable concluyó con rechazo simulado e invitación a reenviar. Esta versión se conserva como antecedente.
 
 ## Borrador anterior de 15 páginas · 28 de diciembre de 2026
 
