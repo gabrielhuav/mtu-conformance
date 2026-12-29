@@ -1,0 +1,4 @@
+Only six of 42 active edits survive a unary interpreter's decoding requirement.
+Four movement changes account for 301 of 417 eligible discrepancies.
+Two delimiter edits first violate their formats at the same step on 298 inputs.
+One yields 208 unchanged exits and the other stalls in all 298 runs.

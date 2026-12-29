@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="358" viewBox="0 0 1200 358" role="img" aria-labelledby="title desc">
+<title id="title">Universal Turing machine</title><desc id="desc">Nine cells around each head on accepting 0101. Colored cells are under the heads.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b111a"/><stop offset="1" stop-color="#122536"/></linearGradient></defs>
+<rect width="1200" height="358" rx="20" fill="url(#bg)"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#fafcff">
+<text x="49" y="59" font-size="18" fill="#50ecac" font-weight="700" letter-spacing="2.6">THEORY OF COMPUTATION</text>
+<text x="45" y="132" font-size="51" fill="#ffffff" font-weight="700">Universal Turing</text>
+<text x="45" y="190" font-size="51" fill="#ffffff" font-weight="700">machine</text>
+<text x="49" y="244" font-size="26" fill="#cbdaef" >Four tapes · JFLAP 7.1</text>
+<path d="M49 273H495" stroke="#3e596a"/>
+<text x="49" y="313" font-size="18" fill="#e4ecf9" font-weight="700" letter-spacing="2">GABRIEL HURTADO AVILÉS</text>
+<text x="594" y="56" font-size="20" fill="#e5eefa" font-family="Consolas, monospace" font-weight="700">III-225   /   0101</text>
+<text x="1147" y="56" font-size="18" fill="#50ecac" font-weight="700" text-anchor="end">ACCEPT   ·   STEP 90</text>
+<text x="594" y="114" font-size="21" fill="#84bcff" font-weight="700">Program</text>
+<rect x="742" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="762" y="114" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">R</text>
+<rect x="787" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="807" y="114" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">1</text>
+<rect x="832" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="852" y="114" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">0</text>
+<rect x="877" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="897" y="114" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">A</text>
+<rect x="922" y="85" width="40" height="41" rx="6" stroke="#84bcff" fill="#84bcff"/>
+<text x="942" y="114" font-size="23" fill="#09101c" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">e</text>
+<rect x="967" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="982" y="100" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1012" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1027" y="100" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1057" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1072" y="100" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1102" y="85" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1117" y="100" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<text x="594" y="169" font-size="21" fill="#50ecac" font-weight="700">Data</text>
+<rect x="742" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="757" y="155" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="787" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="802" y="155" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="832" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="852" y="169" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">0</text>
+<rect x="877" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="897" y="169" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">1</text>
+<rect x="922" y="140" width="40" height="41" rx="6" stroke="#50ecac" fill="#50ecac"/>
+<text x="942" y="169" font-size="23" fill="#09101c" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">0</text>
+<rect x="967" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="987" y="169" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">1</text>
+<rect x="1012" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1027" y="155" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1057" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1072" y="155" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1102" y="140" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1117" y="155" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<text x="594" y="224" font-size="21" fill="#dcbbff" font-weight="700">State</text>
+<rect x="742" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="757" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="787" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="802" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="832" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="847" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="877" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="892" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="922" y="195" width="40" height="41" rx="6" stroke="#dcbbff" fill="#dcbbff"/>
+<text x="942" y="224" font-size="23" fill="#09101c" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">1</text>
+<rect x="967" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="987" y="224" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">0</text>
+<rect x="1012" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1027" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1057" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1072" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1102" y="195" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1117" y="210" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<text x="594" y="279" font-size="21" fill="#ffcc77" font-weight="700">History</text>
+<rect x="742" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="757" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="787" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="802" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="832" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="852" y="279" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">R</text>
+<rect x="877" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<text x="897" y="279" font-size="23" fill="#f5faff" font-family="Consolas, monospace" text-anchor="middle" font-weight="700">R</text>
+<rect x="922" y="250" width="40" height="41" rx="6" stroke="#ffcc77" fill="#ffcc77"/>
+<rect x="937" y="265" width="10" height="10" fill="none" stroke="#09101c" stroke-width="1.5"/>
+<rect x="967" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="982" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1012" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1027" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1057" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1072" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<rect x="1102" y="250" width="40" height="41" rx="6" stroke="#3e5265" fill="#192c3c"/>
+<rect x="1117" y="265" width="10" height="10" fill="none" stroke="#92a7bb" stroke-width="1.5"/>
+<text x="594" y="329" font-size="18" fill="#c0d1e4" >Color marks the cell under each head.</text>
+</g></svg>

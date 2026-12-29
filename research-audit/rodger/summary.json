@@ -1,0 +1,134 @@
+{
+  "bb3": {
+    "clean": 204,
+    "admitted": 204,
+    "clean_violations": 0,
+    "views": 5412,
+    "clean_ends": {
+      "A": 204
+    },
+    "17": {
+      "active": 180,
+      "endpoints": {
+        "STUCK": 180
+      },
+      "stops": {
+        "2 / _": 180
+      },
+      "grammar_bad": 180,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "23": {
+      "active": 202,
+      "endpoints": {
+        "STUCK": 202
+      },
+      "stops": {
+        "13 / _": 202
+      },
+      "grammar_bad": 0,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "29": {
+      "active": 204,
+      "endpoints": {
+        "STUCK": 204
+      },
+      "stops": {
+        "2 / _": 96,
+        "26 / _": 108
+      },
+      "grammar_bad": 96,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "44": {
+      "active": 145,
+      "endpoints": {
+        "STUCK": 145
+      },
+      "stops": {
+        "13 / _": 145
+      },
+      "grammar_bad": 0,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    }
+  },
+  "transducers": {
+    "clean": 127,
+    "admitted": 127,
+    "clean_violations": 0,
+    "views": 1699,
+    "clean_ends": {
+      "A": 126,
+      "LIMIT": 1
+    },
+    "17": {
+      "active": 118,
+      "endpoints": {
+        "STUCK": 118
+      },
+      "stops": {
+        "2 / _": 118
+      },
+      "grammar_bad": 118,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "23": {
+      "active": 106,
+      "endpoints": {
+        "STUCK": 106
+      },
+      "stops": {
+        "13 / _": 106
+      },
+      "grammar_bad": 0,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "29": {
+      "active": 127,
+      "endpoints": {
+        "STUCK": 127
+      },
+      "stops": {
+        "26 / _": 127
+      },
+      "grammar_bad": 0,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    },
+    "44": {
+      "active": 98,
+      "endpoints": {
+        "STUCK": 98
+      },
+      "stops": {
+        "13 / _": 98
+      },
+      "grammar_bad": 0,
+      "paired": 0,
+      "paired_grammar_pass": 0,
+      "identical": 0,
+      "hidden": []
+    }
+  }
+}

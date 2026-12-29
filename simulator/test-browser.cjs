@@ -29,6 +29,8 @@ const path = require("node:path");
     const tsv=require("node:fs").readFileSync(await download.path(),"utf8").trimEnd().split("\n");
     assert.equal(tsv.length,7);
     assert.equal(tsv.at(-1),"demo1_0000\t4\tREJECT\t01\t4\t0:0,1:0,2:0,3:0\tRRRR\t250");
+    await pick(4);await click("end");await check("phase","REJECT");await check("micro","173");await check("step","2");
+    await pick(5);await click("end");await check("phase","ACCEPT");await check("micro","283");await check("step","5");
     await pick(2);await click("end");await check("phase","ACCEPT");await check("step","2");
     await pick(3);await click("rule");await check("source","Estado q1");
     assert.equal(await page.locator(".name small").nth(1).textContent(),"pos. -1");

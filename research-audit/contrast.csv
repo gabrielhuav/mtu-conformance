@@ -1,0 +1,4 @@
+comparison,task_source,source_interpreter,task_interpreter,disagreement_with_both,masked_source,inherited_source,all_agree
+historical_slide,240,248,8,8,240,0,263
+prototype_slide,240,0,240,0,0,240,271
+prototype_exact,0,0,0,0,0,0,511

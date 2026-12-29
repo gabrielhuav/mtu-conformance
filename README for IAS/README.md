@@ -1,8 +1,17 @@
 # README for IAS · Paper 2 de Teoría de la Computación
 
-Última consolidación del 28 de diciembre de 2026. Proyecto privado de investigación. El idioma de colaboración es español y el del manuscrito es inglés. El autor propuesto y de correspondencia es Gabriel Hurtado Avilés.
+Corte de 29 de diciembre de 2026. Se trabaja en español y el artículo en inglés. Gabriel Hurtado Avilés es el autor propuesto. La apertura del proyecto solicitada por el autor abarca la distribución en GitHub. No implica envío editorial, acceso a Classroom para terceros, difusión de trabajos de alumnos ni una nueva licencia.
 
-## Corte vigente · 3.1 tras revisión menor
+## Versión de trabajo 3.2
+
+[PDF y criterios editoriales](../ist-v3-2/README.md) · [Auditoría](../research-audit/README.md) · [Verificación completa](../research-audit/replay.md) · [Ejemplo de curso](../research-audit/curso.md) · [Historial](../HISTORIAL.md)
+
+* El objetivo es distinguir la fidelidad de la simulación y la corrección frente a la tarea. En III-225 el lenguaje indicado, la máquina con q₃ final y el intérprete histórico dan tres veredictos. Ver la partición exacta en [three-oracles.md](../research-audit/three-oracles.md). No atribuir la corrección de Diego al autor. Documentar el origen docente, la revisión de Rico Espluga y el rediseño de este proyecto por separado.
+* El 97,8 % de recuperación es condicional. Solo quedan 6 de 42 ediciones unarias activas. Sin cambios de movimiento baja a 92,2 %. La prueba de Rodger y Finley es posterior y dirigida, con 298 bloqueos en la fila comparable y ninguna pareja de decisiones. No inferir tasas de defectos naturales.
+* El recuento offline y la regeneración desde 12 entradas externas se comprobaron por separado. El servidor de GitHub aloja los paquetes. No hay DOI asignado ni licencia de reutilización decidida. El autor debe comprobar y aprobar los materiales de envío. Los resultados de simulaciones de arbitraje de 3.1 no se trasladan a 3.2.
+* Las indicaciones de privacidad y disponibilidad de los apartados históricos corresponden a esas versiones. Mantener los datos de clase sin publicar. No cambiar la visibilidad de otros proyectos ni enviar la versión a terceros sin instrucción.
+
+## Antecedente · 3.1 tras revisión menor
 
 **Cierre científico simulado favorable.** [Fable recomendó aceptar la 3.1](../ist-v3-1/revision/fable/01-cierre.md) tras comprobar S1–S4. Conservar la huella y trabajar desde la [revisión del autor](../ist-v3-1/REVISION_AUTOR.md) antes de cualquier modificación de la versión de envío. No hay dictamen de la revista ni permiso para enviar el artículo o publicar datos.
 

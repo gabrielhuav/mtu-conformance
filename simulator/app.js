@@ -9,10 +9,14 @@
     parent.append(node);
     return node;
   }
+  const exact = {states:["a","b","test","yes"], start:"a", finals:["yes"],
+    rules:[["a","0","0","R","b"],["b","0","0","R","b"],
+           ["b","1","1","R","test"],["test","B","B","L","yes"]]};
   const examples = [
     [MODEL.slide225,"0101"],[MODEL.slide225,"0000"],[MODEL.recovery,"0"],
     [{states:["q0","q1","q2"],start:"q0",finals:["q2"],
-      rules:[["q0","X","X","L","q1"],["q1","B","1","S","q2"]]},"X"]
+      rules:[["q0","X","X","L","q1"],["q1","B","1","S","q2"]]}, "X"],
+    [exact,"0101"],[exact,"0001"]
   ];
   const notes={
     INIT:"Instala la marca temporal en C2 antes de copiar la palabra.",
@@ -190,8 +194,9 @@
   $("apply").onclick=()=>{
     try{
       const p=JSON.parse($("json").value), w=$("word").value;
-      load(p,w,4);
-      examples[4]=[p,w];
+      const slot=$("custom").index;
+      load(p,w,slot);
+      examples[slot]=[p,w];
       $("custom").hidden=false;
       $("editor").close();
     }catch(err){put("error",err instanceof SyntaxError?"JSON inválido. Revisa comas, comillas y corchetes.":err.message);}

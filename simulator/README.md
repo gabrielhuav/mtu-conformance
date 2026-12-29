@@ -4,6 +4,10 @@
 
 Abre [index.html](index.html) con doble clic. Conserva en la misma carpeta `index.html`, `screen.css`, `model.js`, `engine.js` y `app.js`. Basta un navegador moderno con JavaScript. El programa funciona sin conexión, sin servidor y sin instalar JFLAP. El editor conserva los cambios en memoria hasta recargar la página.
 
+## Dos programas para la misma palabra
+
+Selecciona **III-225 · 0101** y avanza dos veces con **Regla**. El programa acepta en 90 micropasos. Aún queda `01` por leer. Selecciona **Prueba de blanco · 0101** y avanza hasta el final. El programa comprueba el símbolo que sigue al primer uno. Encuentra un cero y rechaza en 173 micropasos. Prueba **Prueba de blanco · 0001** como control positivo. Acepta tras cinco reglas y 283 micropasos. El intérprete de cuatro cintas se mantiene fijo en los tres ejemplos.
+
 ## Actividad de clase
 
 1. Comienza en **III-225 · 0101**. La primera frontera READY aparece en el micropaso 17. Pulsa **Inicio** para ver la carga desde INIT y **Reiniciar** para regresar al 17. El botón **Micropaso** ejecuta una transición del control. **Regla** avanza a la siguiente frontera observable. El botón de la izquierda retrocede en la escala correspondiente.

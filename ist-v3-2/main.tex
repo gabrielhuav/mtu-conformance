@@ -1,0 +1,144 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+
+% Short communication. Based on Elsevier's numbered elsarticle template.
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{xcolor}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\definecolor{linkblue}{HTML}{144D76}
+\hypersetup{colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue,
+  pdfauthor={Gabriel Hurtado Avilés},pdftitle={Which mutations disappear when test oracles require decodable runs?}}
+\journal{Information and Software Technology}
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\blank}{\square}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\begin{frontmatter}
+\title{Which mutations disappear when test oracles require decodable runs?}
+\author[uam,escom]{Gabriel Hurtado Avilés\corref{cor}}
+\ead{gabrielhuav@gmail.com}
+\ead{gaha@azc.uam.mx}
+\ead{ghurtadoa@ipn.mx}
+\cortext[cor]{Corresponding author. ORCID \href{https://orcid.org/0009-0002-5686-1822}{0009-0002-5686-1822}.}
+\affiliation[uam]{organization={Departamento de Sistemas, Universidad Autónoma Metropolitana, Unidad Azcapotzalco},
+ addressline={Av. San Pablo 420, Col. Nueva el Rosario, Azcapotzalco},
+ city={Mexico City},postcode={02128},country={Mexico}}
+\affiliation[escom]{organization={Escuela Superior de Cómputo, Instituto Politécnico Nacional},
+ addressline={Av. Juan de Dios Bátiz s/n, esq. Av. Miguel Othón de Mendizábal, Gustavo A. Madero},
+ city={Mexico City},postcode={07738},country={Mexico}}
+\begin{abstract}
+\lead{Context}A mutation can damage the representation that a test oracle needs to read.
+\par\lead{Objectives}Which edits disappear when a comparison requires decodable runs?
+\par\lead{Methods}We tested two interpreters on 204 programs, repeated the unary experiment on seven transducers and probed four delimiter writes in a third interpreter.
+\par\lead{Results}A final configuration and action count recovered 408 of 417 eligible unary trace discrepancies. Only six of 42 activated unary edits qualified. Excluding movement changes reduced recovery from 97.8\% to 92.2\%. Two analogous delimiter edits first violated their respective formats at the same action on 298 inputs. One yielded 208 unchanged physical exits, 89 changed exits and one cutoff. The other stalled on every activation.
+\par\lead{Conclusion}The comparison omitted both transient damage and stalls. Reporting exclusions by edit and outcome exposed this difference between the implementations.
+\end{abstract}
+\begin{keyword}
+Mutation testing \sep Test oracles \sep Regression testing \sep Representation invariants \sep Interpreters
+\end{keyword}
+\end{frontmatter}
+
+\section{What does a high recovery rate cover?}
+
+Suppose a test suite compares an interpreter's final configuration and action count with a reference. How often would inspecting the whole execution reveal more? Our comparison required readable configurations throughout. An edit could therefore remove itself from the comparison by damaging an intermediate configuration.
+
+Exclusions matter in mutation testing. Delgado-P\'erez et al.\ excluded timeouts in performance testing \cite{delgado}. In Commons JEXL, crashes alone exposed 548 mutants \cite{du}. Xie and Memon found GUI faults observable only while a window remained open \cite{xie}. Li and Offutt found little average benefit from frequent checks but substantial detection by model invariants \cite{li}. We follow an excluded change from a malformed observation to its physical outcome.
+
+\section{Design}
+
+\paragraph{Systems}We used JFLAP 7.1 \cite{jflap}. Our four-tape prototype logs movements and uses fixed-width state codes. Rico Espluga's revision \cite{rico} of Copstein and Melo's four-tape machine \cite{copstein} uses unary blocks. A direct simulator accepts upon entering a final state and otherwise rejects on a missing rule.
+
+\paragraph{Primary panel}We tried 1, 2, 4, 8, 16 and 32 ones on 1,017 previously unused three-state binary tables from Ligocki \cite{ligocki}. We kept each table's longest accepting run within 8--64 actions, preferring longer inputs on ties. This yielded 204 programs with one input each and 8--53 actions. Both unmodified interpreters matched all 5,412 reference observations.
+
+We crossed these cases with 82 prototype changes to writes, movement, loading, copying, matching or state updates and 50 unary changes comprising 44 bit flips or erasures and six movement changes. Each edit changes one transition on every visit. An attempt is active if the clean run visits that transition. Limits were 64 source actions and 100,000 physical transitions. Codex assisted with implementation and execution. Deterministic checks assigned outcomes.
+
+\paragraph{Oracle comparison}We decode at initialization and after each action. F compares verdict, final source state, logical head and nonblank cells with the reference. FC adds action count. A compares the aligned sequence and verdict. Even F can require tracking the tape origin during execution. Each test counts once per edit and input. Eligibility requires activation, termination and successful decoding throughout.
+
+Before the primary runs we specified at least 95\% recovery of eligible A detections by FC, with the lower 95\% percentile limit above 90\% in each interpreter. We resampled 204 programs with replacement 10,000 times, keeping their edits together (common draws, seed 20261229). Regression, sensitivity and transfer analyses followed the primary results.
+
+\section{How exclusions affect interpretation}
+
+\paragraph{Primary result}Among 4,680 prototype activations, 1,335 reached the action limit. The other 3,345 covered 25 of 26 activated edits. F detected 3,335 discrepancies. FC and A detected all, giving a degenerate 100--100\% interval.
+
+Only 417 of 7,536 unary activations qualified (Table~\ref{tab:1}), covering 190 programs and six of 42 active edits. F detected 369 discrepancies, FC 408 and A 417. FC met the target at 97.8\% (96.4--99.1\%). F and A exposed the same six edits. Resampling programs holds the edits fixed and cannot represent the other 36.
+
+\begin{table}[htbp]
+\centering\small
+\caption{All activated unary runs. A malformed observation takes precedence, even if execution continues. Other runs have no recorded violation but lack a verdict.}\label{tab:1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Physical outcome & Eligible & Malformed & Other & Total\\
+\midrule
+Stalled & 0 & 1558 & 1267 & 2825\\
+Action limit & 0 & 321 & 615 & 936\\
+Different verdict & 0 & 2880 & 0 & 2880\\
+Same verdict, other fields differ & 417 & 387 & 0 & 804\\
+All fields equal & 0 & 91 & 0 & 91\\
+\midrule
+Total & 417 & 5237 & 1882 & 7536\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Sensitivity to the edits}Four movement changes supplied 301 of the 417 eligible unary discrepancies. Omitting movement changes left 107 of 116 recovered (92.2\%) in unary and 3,044 of 3,044 in the prototype. The primary criterion concerned the original mix. All nine FC misses involved \code{erase\_007} on single-symbol inputs. Longer inputs always made that change ineligible.
+
+\paragraph{Changing programs}We ran the same 50 unary changes on 127 inputs to seven transducers \cite{massaioli,robertson}. We investigated two edits first, then the remaining 48. Of 5,022 activations, 504 qualified across 11 of 44 active edits. FC recovered 502 of 504, falling to 28 of 30 without movement changes. Both misses involved \code{erase\_007} on deletion. Across both panels, removing that edit eliminates every FC miss. These are two workloads on the same implementation.
+
+\section{Following an excluded edit}
+
+\paragraph{Physical comparison}For paired unary decisions we compared each edited run with its unmodified control using verdict, controller, four literal tape buffers including padding, head indices and both action and physical transition counts. After a decoding failure the action counter records instrumented boundary crossings. A stall means no enabled transition outside a stopping state. A cutoff remains inconclusive.
+
+In the primary panel, 3,684 of 3,775 paired exits differed across 30 edits. Including stalls as alerts exposed all 42. All 91 identical exits followed malformed observations under one edit, \code{erase\_095}, which differed from its control on 89 other inputs. Thus a persistent error flag adds 91 detections but no distinct edit.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig1.pdf}
+\caption{Recorded tape two for \texttt{bb3\_0120} on input 1. Steps count physical transitions. The last row shows the next source boundary. Both runs accept after eight actions and 2,093 steps. Drawn with Codex-assisted code.}\label{fig:1}
+\end{figure}
+
+\paragraph{How the damage disappears}The edit suppresses a separator on right extension (correction E2 \cite{rico}). At each boundary we check that tape two contains blocks of one to four zeros separated by single ones, ignoring exterior blanks. Such an invariant supplies a partial oracle \cite{korat}.
+
+In Fig.~\ref{fig:1}, the return path reads a blank via XML row 110 instead of a separator via 112. On the next action rows 45 and 47 respectively convert either symbol to $x$. The interpreter copies $x$ to tape four and reconstructs tape two, writing a separator via row 72. Rows start at zero. Equal exits illustrate failed error propagation \cite{jahangirova}.
+
+The next action repaired 286 of 375 primary gaps, opening another in 131 cases. The last action left 89 gaps. In the transducers, one of 118 activations reached the limit in both runs. All other 117 matched their controls at exit across six tasks. Recording grammar violations exposed this edit on those tasks. The primary suite had already exposed it. The second panel had 2,276 paired exits overall after excluding 34 activations without a clean verdict.
+
+\section{Does the same damage lead to the same outcome?}
+
+After observing these results we fixed a targeted probe of Rodger and Finley's three-tape interpreter \cite{rodger}. Valid tape-two blocks contain one to four ones followed by zero. We separately suppressed each of the four writes of zero over blank. All 331 clean controls matched the same 7,111 reference observations, including one bounded prefix. Edited runs received only a boundary grammar check.
+
+Row 17 completes a new block on right extension. It activated on exactly the same 298 cases as \code{erase\_095}. In a subsequent case-by-case check, the first format violation occurred at the same source action in every pair. Yet all 298 three-tape runs stalled in state 2 reading blank. Its outgoing rules require zero or one on tape two. For the input in Fig.~\ref{fig:1}, the violation appeared at physical step 104 and the stall at 212.
+
+All four changes together produced 1,180 activations in 1,324 attempts, all stalled. In 786, no recorded boundary revealed a violation. With no paired decisions, the fraction of equal exits is undefined.
+
+\section{Implications and limits}
+
+For each edit, report activations, decoding failures, stalls, cutoffs and paired decisions. Keep the first invalid observation even if execution continues. This separates evidence lost by filtering from evidence lost before exit.
+
+For any such comparison, the pooled recovery fraction weights edits by their eligible trace discrepancies. An edit with none has zero weight. The weights and the masking mechanism are specific to these short runs and synthetic edits. The targeted comparison changes both controller and encoding. It cannot isolate either cause or estimate the prevalence of real defects.
+
+\section*{Data and code availability}
+The \href{https://github.com/gabrielhuav/mtu-conformance/releases/tag/v3.2}{version 3.2 research package on GitHub} includes recorded observations, an offline recount, figure code and regeneration scripts with input hashes. Obtain JFLAP and third-party models separately.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Gabriel Hurtado Avilés:} Conceptualization, Methodology, Supervision.
+
+\section*{Funding and competing interests}
+The study received no specific funding. The author declares no competing interests.
+
+\section*{Acknowledgements}
+The author thanks students of the Theory of Computation course at Escuela Superior de Cómputo, including Juan Diego Rico Espluga for his published revision \cite{rico}.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+OpenAI Codex assisted with implementation, analysis, literature searches, writing, plotting code and internal review. Anthropic Claude supplied simulated critiques of earlier drafts. This internal revision awaits the author's verification and approval.
+
+\footnotesize\setlength{\bibsep}{3pt}
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}
