@@ -1,0 +1,13 @@
+reads.tsv 6780 returns.tsv 533
+principal F1->F2 limpia {('45', '_', 'margen izq'): 532, ('47', '1', 'interior'): 4676}
+principal F1->F2 editada {('45', '_', 'margen izq'): 532, ('47', '1', 'interior'): 4390, ('45', '_', 'interior'): 286}
+principal R4->M6 {('112', '1', '110', '_', 'interior', 3): 375} casos 180
+transductores F1->F2 limpia {('45', '_', 'margen izq'): 356, ('47', '1', 'interior'): 1216}
+transductores F1->F2 editada {('45', '_', 'margen izq'): 356, ('45', '_', 'interior'): 158, ('47', '1', 'interior'): 1058}
+transductores R4->M6 {('112', '1', '110', '_', 'interior', 3): 158} casos 118
+visitas limpias a fila 45 888 todas blanco en margen izq adyacente (h==lo-1) True casos 331 de 331
+lecturas interiores editadas por 45 444 limpia usa 47 y lee 1 en todas True
+fila 110 en limpia 0 | fila 112 en editada 0
+episodios 375 retorno coincide con revisit110 375 | marca coincide con mark45 286 de 286
+marca en la misma coordenada fija que el retorno anterior 444 de 444
+capturas invalidas de erase_095 en transductores 158 | retornos 158 en casos 118

@@ -4,6 +4,8 @@
 
 ## Corte vigente · 3.1 tras revisión menor
 
+**Cierre científico simulado favorable.** [Fable recomendó aceptar la 3.1](../ist-v3-1/revision/fable/01-cierre.md) tras comprobar S1–S4. Conservar la huella y trabajar desde la [revisión del autor](../ist-v3-1/REVISION_AUTOR.md) antes de cualquier modificación de la versión de envío. No hay dictamen de la revista ni permiso para enviar el artículo o publicar datos.
+
 Usar [el manuscrito y la documentación 3.1](../ist-v3-1/README.md). La tercera ronda de Fable dio revisión menor y se contestó en [S1–S4](../ist-v3-1/RESPUESTA.md). Se entregó la corrección en la misma conversación para confirmación de cierre con los tres controles internos sobre la huella CC153357…FBB. No duplicar solicitudes. Los materiales y las pruebas de la versión 3 permanecen intactos.
 
 En 331 controles limpios, la fila 45 solo lee el margen izquierdo y la 110 nunca se ejecuta. En las copias alteradas hay 533 lecturas interiores por 110 y 444 por 45. Se ha verificado tolerancia local de un hueco provocado por una edición experimental. No atribuir una intención de diseño ni un defecto de esa clase al estudiante. Conservar la referencia a su corrección E2. Antes de cualquier envío real consultar las [verificaciones personales pendientes](../ist-v3-1/REVISION_AUTOR.md).

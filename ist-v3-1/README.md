@@ -6,6 +6,8 @@
 
 ## Estado científico
 
+**Cierre de Fable 5.2 · Aceptar en la simulación científica.** El [dictamen de cierre](revision/fable/01-cierre.md) da por resueltas S1–S4 sin nuevos errores numéricos. El [recuento de Fable](revision/fable/salida-contexto.txt) reproduce las lecturas del registro. Fable auditó las tablas. La ejecución de JFLAP se hizo en el proyecto local. Se preserva la huella exacta de esta versión. La decisión editorial real solo corresponde a la revista.
+
 La [versión 3](../ist-v3/README.md) recibió una recomendación de revisión menor en la tercera ronda de Fable 5.2. La [respuesta a S1–S4](RESPUESTA.md) explica los cambios de esta versión. Son 26.928 pruebas del panel original y 6.350 del panel de transductores. Las repeticiones instrumentadas comprueban el mecanismo sin aumentar esos números.
 
 En el primer panel, 91 ejecuciones terminaron con la firma esperada después de una violación del formato. En otras 89 salidas de la misma edición el hueco persistió. En el segundo panel, esa edición dejó una firma idéntica en sus 117 terminaciones emparejadas y alcanzó el límite junto con su control en otra entrada. Las tres políticas de salida, atasco y corte dejaron la edición sin señal en este segundo panel. El invariante intermedio permitió distinguirla. Se trata de un cambio artificial y el resultado depende de las entradas.

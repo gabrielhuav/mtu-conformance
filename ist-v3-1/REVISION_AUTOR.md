@@ -4,6 +4,8 @@ Documento de trabajo privado. Se refiere al [PDF corregido de la revisión menor
 
 ## Lectura científica prioritaria
 
+El [cierre de Fable](revision/fable/01-cierre.md) deja dos precisiones opcionales para una edición posterior. Si decides incorporarlas, se pueden hacer por sustitución sin aumentar la extensión. La primera explicita que ninguna ejecución limpia activó la fila 110. La segunda identifica en Métodos del resumen las 132 ediciones de una sola transición. Conservar el PDF validado y verificar la huella y la extensión de cualquier versión posterior.
+
 - [ ] **Página 1.** Confirmar que la pregunta representa la aportación que se quiere defender. Al exigir que la representación sea legible se eliminan ejecuciones precisamente porque la mutación dañó el formato.
 - [ ] **Páginas 2 y 3.** Revisar la selección de los [204 programas](../v2experiment/programs.tsv), el [protocolo](../v2experiment/plan.md) y la descripción del diseño propio de cuatro cintas frente a la revisión unaria de Rico Espluga. Comprobar que las contribuciones del curso aparecen correctamente atribuidas.
 - [ ] **Tabla 1.** Verificar que 417 + 5.237 + 1.882 da 7.536. Solo 417 permiten el cotejo de la secuencia completa. Hay 3.775 terminaciones comparables físicamente, 2.825 atascos y 936 cortes de presupuesto. La [tabla de auditoría](../v3experiment/outcomes/outcomes.tsv) muestra ambos ejes de clasificación.
