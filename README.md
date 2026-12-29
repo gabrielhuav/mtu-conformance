@@ -2,7 +2,15 @@
 
 **Paper 2 · Prototipo privado de investigación · Autor propuesto del manuscrito, Gabriel Hurtado Avilés**
 
-## Primer borrador integrado · 28 de diciembre de 2026
+## Versión 1 vigente · Information and Software Technology
+
+[Artículo en plantilla Elsevier, 24 páginas](ist/Paper-2-IST-v1.pdf) · [LaTeX para Overleaf](ist/Paper-2-IST-LaTeX.zip) · [Simulador](simulator/MTU.html) · [Replicación](ist/Paper-2-IST-replication.zip) · [Revisiones](ist/revision/README.md)
+
+La [selección editorial](ist/SELECCION.md) documenta el JIF Q1 de Ingeniería de Software y la modalidad de suscripción sin cargo de publicación. Las tres revisiones internas de IA respaldan el paso a una lectura crítica de Claude. La validación humana y el depósito para la revista siguen pendientes.
+
+Para el traspaso usar el [paquete exclusivo del Paper 2](ist/Paper-2-IST-Claude.zip), el [prompt](README%20for%20IAS/PROMPT_CLAUDE.md) y el [README for IAS](README%20for%20IAS/README.md). El paquete es privado y contiene los datos de correspondencia del autor. No se ha transferido a Claude ni a la editorial.
+
+## Borrador anterior de 15 páginas · 28 de diciembre de 2026
 
 [Artículo en inglés, 15 páginas](manuscript/paper-2.pdf) · [Fuentes editables](manuscript/paper-2-source.zip) · [Simulador portátil](simulator/MTU.html) · [Arbitraje simulado y respuestas](review/README.md) · [ZIP para revisión](review/paper-2-review.zip)
 

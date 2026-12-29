@@ -1,0 +1,42 @@
+# README for IAS · Paper 2 de Teoría de la Computación
+
+Última consolidación del 28 de diciembre de 2026. Proyecto privado de investigación. El idioma de colaboración es español y el del manuscrito es inglés. El autor propuesto y de correspondencia es Gabriel Hurtado Avilés.
+
+## Continuación inmediata
+
+El encargo siguiente es una revisión crítica por Claude. Empezar por [el prompt de traspaso](PROMPT_CLAUDE.md). Formar primero un juicio del artículo sin mirar las revisiones previas. A continuación contrastarlo con [los tres controles internos](../ist/revision/README.md). Conservar los archivos originales y escribir las sugerencias por separado.
+
+El manuscrito vigente es [Paper-2-IST-v1.pdf](../ist/Paper-2-IST-v1.pdf), **24 páginas, 26 referencias, cuatro figuras y cinco tablas**. Su huella SHA-256 es `C7FB64865C56193FC9DD7C329202B5506D589C9D36151C21213D3966FF4E99D6`. La versión académica se conserva en el [commit 8cd50fb](https://github.com/gabrielhuav/mtu-conformance/commit/8cd50fb22a3b121a48b474372a08a49e38ffd150). En Git, el borrador de 15 páginas de `manuscript/` y el primer corte de 23 páginas quedan como antecedentes. El expediente de migración excluye esos PDF para evitar confusiones.
+
+## Archivos que importan
+
+| Objetivo | Archivo |
+| --- | --- |
+| Leer el artículo y proponer cambios | [LaTeX](../ist/main.tex), [bibliografía](../ist/references.bib), [ZIP plano para Overleaf](../ist/Paper-2-IST-LaTeX.zip), [highlights](../ist/highlights.txt) |
+| Verificar revista, vía y requisitos | [Decisión y control editorial](../ist/SELECCION.md) |
+| Reproducir el ejemplo | [Simulador local en HTML](../simulator/MTU.html), [máquina JFLAP](../model/mtu.jff), [entrada de III-225](../examples/slide225.json) |
+| Entender la procedencia | [Curso y práctica](../manuscript/course-notes.md), [créditos](../docs/procedencia.md) |
+| Auditar los resultados | [Guía de replicación](../ist/REPLICATION.md), [verificador](../review/check.py), [recuentos](../manuscript/audit.json), [figuras](../ist/figures.py) |
+| Revisar el argumento formal | [Demostración](../proof/demostracion.pdf), [simulación](../proof/Simulation.lean), [bloques](../proof/Blocks.lean), [lema de coste](../proof/cost_general/Cost.lean) |
+
+## Decisiones del autor
+
+La revista elegida es *Information and Software Technology*. Según el JCR de 2025 publicado en junio de 2026, su cuartil JIF es Q1 en Ingeniería de Software y Q2 en Sistemas de Información. El autor exige publicación sin coste. Conservar la vía *Subscription* de Elsevier y el color en línea. El artículo utiliza la plantilla numerada `elsarticle`, con firma visible conforme a la revisión simple anonimizada. Los datos confirmados en conversación constan en el encabezado. Primero aparece el Departamento de Sistemas de la UAM Azcapotzalco y después ESCOM-IPN. Conservar los tres correos y el ORCID. El autor declaró ausencia de financiación específica y de conflictos de interés.
+
+El punto de partida fue la lámina III-225 de la Unidad III del curso de TC. El profesor seleccionó y explicó las máquinas y documentó las discrepancias. Copstein y Melo son autores de la implementación histórica. Su informe ya describe la interrupción en `0101`. El curso reconstruye un estado final explícito con aceptación inmediata. Mantener esa precisión. El movimiento estacionario S plantea una cuestión distinta. Juan Diego Rico Espluga publicó una corrección en su práctica 9 y se le acredita como antecedente y comparador. El profesor informa de entregas anteriores de otros alumnos. El orden histórico de las aportaciones individuales no se verificó. El crédito colectivo y la cita del software deben conservarse.
+
+La propuesta usa un control de 20 estados y 100 transiciones. T1 contiene el programa, T2 los datos, T3 el identificador binario y T4 los movimientos. Se comparan la propuesta, Rodger y Finley, Rico Espluga y CS 154. El diseño es propio y se conocían los trabajos previos. La preparación del artículo, el código, las pruebas y las figuras recibieron asistencia de IA, declarada en el manuscrito.
+
+## Qué hay que proteger al interpretar los resultados
+
+- Las 877 entradas comunes producen 2.210 configuraciones por intérprete. Los recuentos de transiciones dependen de las representaciones. Evitar generalizar una ventaja de velocidad.
+- D mide aceptación, F incluye la configuración final, T incluye además contador e historial, E agrega la inicial y A incluye todas las vistas. E se reconstruyó retrospectivamente. El salto de D a F en el catálogo aporta 774 pares. De E a A se suman 8, 10 y 0 pares en las baterías principales. La igualdad de variantes detectadas entre T y A se refiere a los pares completados y decodificables. Los prefijos excluidos cambian la pregunta.
+- Las discrepancias interiores de la propuesta se concentran en palíndromos e incremento. En la arquitectura unaria solo 1.253 de 4.150 pares fueron evaluables. La condición y los denominadores deben acompañar a cada conclusión.
+- Lean 4.12.0 prueba resultados abstractos con hipótesis de fase. No certifica el motor Java. El cambio de orden de la tabla produce ahorros de 56 o 28 transiciones por selección. Los 380 controles con escritura incorrecta también cumplen la predicción numérica. Comprobar costes no sustituye a leer la cinta.
+- Los tres controles internos dieron APPROVE para la lectura de Claude tras revisar el mismo PDF. Queda como ajuste opcional repetir la condición de pares completados en el resumen. Los veredictos proceden de IA y no garantizan publicación.
+
+## Privacidad y pasos pendientes
+
+Este paquete incluye los contactos del autor y materiales de trabajo privados. No publicar, depositar, enviar a revista ni compartir con otros sin indicación expresa. Para migrar, usar exclusivamente el paquete de Paper 2. La carpeta general de respaldos de TC contiene historiales y material privado ajeno al manuscrito. No transferirla.
+
+Quedan la lectura crítica de Claude, revisión humana completa de evidencia y texto, validación de autoría y CRediT, declaración de IA ajustada al trabajo realizado, formulario de intereses y depósito autorizado de datos con enlace citable o justificación documentada conforme a la opción C. Los controles sobre filas archivadas no sustituyen una réplica independiente. No se ha enviado nada a Claude ni a la revista.
