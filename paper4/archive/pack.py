@@ -13,13 +13,14 @@ DEST = HERE / "MTU-4.0-results.zip"
 
 # Only text sources, data and prose from these study folders.
 STUDY = {
-    "paired": "study.py runs.tsv views.tsv summary.tsv differences.tsv calibration.tsv Repair.lean check_lean.py README.md",
+    "tool": "audit.py test.py example.csv README.md",
+    "paired": "study.py bounds.py bounds.csv runs.tsv views.tsv summary.tsv differences.tsv calibration.tsv Repair.lean check_lean.py README.md",
     "cross": "cross.py audit.py recurrence.py cases.tsv lengths.tsv inputs.tsv summary.json design.md README.md recurrence.md",
     "historical": "certificate.py README.md",
     "formal": "Contracts.lean Minimum.lean check.py",
 }
 OTHER = """
-paper4/design.md paper4/budget.py paper4/budget.csv paper4/witness.py paper4/witness.csv
+paper4/article/figures.py paper4/inputs.tsv paper4/design.md paper4/budget.py paper4/budget.csv paper4/witness.py paper4/witness.csv
 research-audit/course/cases.tsv research-audit/course/both.tsv
 research-audit/course/check.py research-audit/course/zeros.py
 source_case/palindrome.py

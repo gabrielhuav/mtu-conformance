@@ -93,7 +93,7 @@ def main():
     manifest()
     historical()
     recurrence()
-    for module in ("budget.py", "witness.py", "paired/study.py", "cross/audit.py", "cross/cross.py"):
+    for module in ("budget.py", "witness.py", "tool/test.py", "paired/study.py", "paired/bounds.py", "cross/audit.py", "cross/cross.py"):
         execute(module)
     print("\nPASS. Offline record checks completed. JFLAP, external XML and Lean were not executed.")
 

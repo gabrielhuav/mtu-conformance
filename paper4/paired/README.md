@@ -65,3 +65,7 @@ The physical experiment fetches three hash-pinned XML files into a temporary fol
 | [Rico Espluga](https://github.com/jr-devel/ISC-TEORIA_COMPUTACION/blob/8531d57b88c3037a2dfdaf05b37d7d3351079f46/Practicas/practica9/automatas/practica9/mtu/mtu-corregida.jff) | `84603c60ae027fae9dfc357ec69cf77c8290c9d288591d76efc20efe146943b8` |
 | [CS 154](https://github.com/lyhng/universal-tm/blob/1ddbfb780541eb80e6a4495e223e36cb0e985773/src/main.jff) | `e001862eea66ee153405fc6760b9375b22a7dff5dc34f56c3e3d29b956f47773` |
 | [Rodger and Finley](https://github.com/lawrencelin/JFLAP_v8.0/blob/08a3189d33d78a55faa98c2106b746b31078489e/files/ex9-universal.jff) | `2540092e7319a0c13f389f31ca5c38b0e7261f4116624a5b4364cb086fe8f2e5` |
+
+## Sensitivity of the missing-verdict decision
+
+The post hoc script `python -B paper4/paired/bounds.py` uses the unmodified teaching program and compares each replacement with the historical run. At a shared limit it keeps each available verdict. The comparison column in [bounds.csv](bounds.csv) discards a known verdict when its counterpart is missing and assigns both outcomes the full binary range. Both methods use all 511 indices in the estimand. All limits are in implementation-specific physical transitions, not host runtime. The first limit with a forced positive simulation gain and negative task gain differs across encodings. For Rico Espluga the methods tie. This experiment does not treat the four comparisons as independent replications.

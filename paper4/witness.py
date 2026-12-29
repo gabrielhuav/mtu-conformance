@@ -69,7 +69,7 @@ def brute():
             old={i:dict(direct=labels[3*i],exact='A',historical=labels[3*i+1],historical_micro=1) for i in words}
             new={i:dict(slide_prototype=labels[3*i+2],slide_micro=1) for i in words}
             cells=[dict(word=w,side=side,verdict=labels[3*w+j]) for w in words for j,side in [(1,'old'),(2,'new')]]
-            best=next((k for k in range(2*n+1) if any(score(old,words,subset)>=1 for subset in combinations(cells,k))),0)
+            best=min((k for k in range(2*n+1) for subset in combinations(cells,k) if score(old,words,subset)>=1),default=0)
             chosen=extract(old,new,1,words)
             assert best==(len(chosen) if chosen else 0)
 

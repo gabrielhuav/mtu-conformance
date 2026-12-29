@@ -1,0 +1,5 @@
+interpreter,first,both,sim_lo,sim_hi,task_lo,task_hi,discard_singletons,all_complete
+trace,452,275,16,253,-238,-1,551,1305
+rico,551,388,10,252,-246,-4,551,1553
+book,492,297,23,253,-244,-14,551,1305
+cs154,3884,269,6,248,-244,-2,4916,12755

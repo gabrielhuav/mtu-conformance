@@ -29,7 +29,18 @@ Read `paper4/design.md` and the individual study notes for case selection, stopp
 
 A recount can identify contradictions in the recorded observations. It cannot certify the measurement code or repeat executions for which raw XML and Java tools are absent. In particular, the offline verifier evaluates the historical formula without running a symbolic XML proof. It checks the recorded flags of the external-program comparison without recreating every underlying tape. The full replay requires JDK 21, a separate copy of JFLAP 7.1, and hash-pinned third-party inputs documented in the [checkout](https://github.com/gabrielhuav/mtu-conformance/tree/v4.0/paper4). Use that checkout for commands which request an external program, an XML file, or a JAR.
 
-The archive retains the study scripts and the Python helpers imported by the checks. The two older comparison files are reduced to their 574 classroom rows each. The transducer importer's `independent/plan.md` contains only the seven digests needed at import. Some original comments, legacy entry points and relative links in the accompanying source refer to files in the full checkout. Neither the submitted paper nor third-party binaries, XML files or classroom submissions are part of this package.
+The archive retains the study scripts and the Python helpers imported by the checks. The two older comparison files are reduced to their 574 classroom rows each. The transducer importer's `independent/plan.md` contains only the seven digests needed at import. Some original comments, legacy entry points and relative links in the accompanying source refer to files in the full checkout. The manuscript, third-party binaries, XML files and student submissions are outside this package.
+
+## Generic audit and plotting
+
+To use a six-case subset or adapt the binary comparison to another system, read the [tool guide](paper4/tool/README.md). To generate the three vector plots with Python 3.12 and ReportLab 4.4.9, execute the following from this extracted directory. These commands do not perform any third-party simulation.
+
+```text
+python -I -S -B paper4/tool/audit.py paper4/tool/example.csv --out sample-audit
+python -B paper4/article/figures.py
+```
+
+The first command writes a report and a minimum witness in the new sample-audit folder. The second writes fig1.pdf, fig2.pdf and fig3.pdf in paper4/article. The main verifier checks the tool and the separate comparison of the four decision thresholds in paper4/paired/bounds.csv.
 
 ## Optional formal checks
 

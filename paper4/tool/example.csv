@@ -1,0 +1,7 @@
+case,task,source,old,new
+0,R,R,A,R
+010,R,A,R,A
+011,R,A,R,A
+0001,A,A,NA,A
+0101,R,A,R,A
+0110,R,A,R,A

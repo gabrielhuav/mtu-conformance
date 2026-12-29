@@ -1,0 +1,585 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+
+% Research paper. Based on Elsevier's numbered elsarticle template.
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage{graphicx}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\qedmark}{\hfill$\square$}
+\newcommand{\ind}[1]{\mathbf{1}\{#1\}}
+\newcommand{\A}{\mathsf{A}}
+\newcommand{\R}{\mathsf{R}}
+\newcommand{\Ready}{\mathsf{Ready}}
+\newcommand{\Alphabet}{\{0,1\}}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{xcolor}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\definecolor{linkblue}{HTML}{144D76}
+\hypersetup{colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue,
+  pdfauthor={Gabriel Hurtado Avilés},pdftitle={Auditing interpreter changes when program semantics and task requirements disagree}}
+\journal{Information and Software Technology}
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\blank}{\square}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\begin{frontmatter}
+\title{Auditing interpreter changes when program semantics and task requirements disagree}
+\author[uam,escom]{Gabriel Hurtado Avilés\corref{cor}}
+\ead{gabrielhuav@gmail.com}
+\ead{gaha@azc.uam.mx}
+\ead{ghurtadoa@ipn.mx}
+\cortext[cor]{Corresponding author. ORCID \href{https://orcid.org/0009-0002-5686-1822}{0009-0002-5686-1822}.}
+\affiliation[uam]{organization={Departamento de Sistemas, Universidad Autónoma Metropolitana, Unidad Azcapotzalco},
+ addressline={Av. San Pablo 420, Col. Nueva el Rosario, Azcapotzalco},
+ city={Mexico City},postcode={02128},country={Mexico}}
+\affiliation[escom]{organization={Escuela Superior de Cómputo, Instituto Politécnico Nacional},
+ addressline={Av. Juan de Dios Bátiz s/n, esq. Av. Miguel Othón de Mendizábal, Gustavo A. Madero},
+ city={Mexico City},postcode={07738},country={Mexico}}
+\begin{abstract}
+\lead{Context}An interpreter can pass a task test by executing an incorrect program unfaithfully.
+\par\lead{Objectives}Determine when better simulation increases task errors and how many verdicts suffice to establish both effects.
+\par\lead{Methods}We derive sharp bounds for incomplete binary comparisons, prove a minimum certificate theorem in Lean, and compare four interpreters, including a new four-tape machine.
+\par\lead{Results}On 511 inputs a replacement removed 248 simulation disagreements but increased task errors from eight to 240. A source repair eliminated all 240. At 256 transitions, completed pairs favoured the replacement on both criteria. Partial records forced opposite signs by transition 452. A minimum certificate retained 544 of 1,022 verdicts. Two interpreters also faithfully reproduced 270 errors of a published palindrome program.
+\par\lead{Conclusion}Checking both contracts distinguishes source errors from simulation disagreements. The bounds apply to fixed binary suites. The observed reversal depends on the source and input domain.
+\end{abstract}
+\begin{keyword}
+Test oracles \sep Interpreter testing \sep Regression testing \sep Partial identification \sep Formal verification \sep Turing machines
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}\label{sec:intro}
+
+A recognizer is supposed to accept one or more zeros followed by exactly one terminal one. On input \code{0101}, the expected answer is rejection. The historical interpreter rejects. Its replacement accepts. A regression report with only these two results would send the maintainer to look for a defect in the replacement.
+
+The source program explains why that diagnosis would be wrong. Its third rule enters a designated accepting state on the first one after a nonempty run of zeros. Under the stopping convention used in the course, this leaves the final \code{01} unread. A faithful interpreter must accept. The historical run and the expected answer agree despite a disagreement with the source. The example originated in a Theory of Computation course at Escuela Superior de Cómputo, Instituto Politécnico Nacional, using Example~2 of Copstein and Melo \cite{copstein}. A public course report by Rico Espluga already diagnoses the right-end acceptance problem and revises the interpreter \cite{rico}.
+
+This example raises a maintenance question. When replacing an interpreter, how should a tester account for an improvement in execution fidelity that exposes errors in the programs being run? The question also arises when both old and new implementations appear to pass the available tests. If either execution is expensive, an apparently reassuring comparison can depend on which inputs finish before a deadline.
+
+We examine two contracts. The \emph{simulation contract} asks whether the execution agrees with a fixed operational meaning of the program. The \emph{task contract} asks whether the execution satisfies a requirement expressed independently of that implementation. We assume the tester can obtain both reference values for each input. This is plausible for small executable models with explicit task predicates. It is a substantial restriction in systems whose requirements are only partially known.
+
+Our first contribution is a method for auditing a change against both contracts. A partition of the inputs yields a jointly attainable set of error reductions when some verdicts are missing. The method answers whether both measures can improve, whether they must improve, and when their directions must differ. For the last question it extracts a smallest set of recorded verdicts sufficient to prove the two directions. The result concerns evidence for a completed audit. It does not specify which unexecuted test will be most informative.
+
+Our second contribution is a worked analysis of an interpreter replacement and a separate source change. We characterize the language and transition counts of the historical model on the fixed example. We present a four-tape interpreter with explicit acceptance information, a simulation argument and an exact cost for adding the missing source check. Four encodings let us test whether the observed source discrepancy survives an implementation change.
+
+Our third contribution is an external check of the distinction between the two contracts. We derive an error recurrence for a published palindrome table, compare the original and repaired source under two interpreters, and check seven output-producing programs. We distinguish this evidence of inherited source errors from the cancellation that motivated the investigation.
+
+The paper addresses three questions.
+\begin{enumerate}
+\item[\textbf{RQ1}] When can an interpreter change improve fidelity while degrading task correctness, and what evidence certifies the direction with missing verdicts?
+\item[\textbf{RQ2}] In the motivating example, which disagreements arise from the source convention, which persist under a change of interpreter, and what does a source repair cost?
+\item[\textbf{RQ3}] Which observations recur on programs from other sources, and which depend on the particular historical encoding?
+\end{enumerate}
+
+\section{Relation to prior work}\label{sec:related}
+
+\paragraph{Oracles and masking}
+The oracle problem includes obtaining an expected result and deciding which observations to judge \cite{barr}. Coincidental correctness studies executions in which a fault fails to yield an observed failure \cite{assi}. Work on fault interference examines how multiple faults affect one another \cite{debroy}. Our starting point is a particular kind of cancellation across an interface. A task verdict can be right while a simulation verdict is wrong. We record the task, source and interpreter verdict separately. This identifies disagreement under the declared semantics. It cannot by itself determine whether a developer intended those semantics or whether two independently introduced defects interacted.
+
+Xie and Memon compared checks at different points of GUI executions \cite{xie}. Li and Offutt studied the effect of both frequency and observation choice in model-based testing \cite{li}. Our primary distinction is between \emph{references} at the same endpoint. The disagreement on \code{0101} is visible in verdicts alone once both references are present. We use intermediate configurations to validate the implementation and diagnose examples. We make no claim that more frequent checks generally reveal more faults.
+
+\paragraph{Testing language implementations}
+Differential testing of interpreters and compilers uses one implementation to exercise or judge another. Polito et al.\ generate compiler tests from an interpreter \cite{polito}. Lochbaum and Polito examine the resulting coverage and its limitations \cite{lochbaum}. JEST compares JavaScript engines and an executable language specification and can reveal specification faults as well as implementation faults \cite{jest}. Hatch et al.\ report a Dafny example in which compiled results agreed on an incorrect answer and an assertion check exposed the error \cite{hatch}. In our setting agreement among implementations and a language-level reference can coexist with failure of the application task. We add a task predicate to the comparison, fix the source during a replacement, then change the source while holding the interpreter fixed.
+
+Declarative programs pose a related problem because properties of the modeled task can be easier to state than a complete reference solution. Work on testing MiniZinc scheduling models combines metamorphic relations with mutation testing \cite{minizinc}. Here the domains permit an exact expected verdict or output. This makes it possible to count which discrepancies survive a change of implementation without using artificial interpreter defects as the principal evidence.
+
+\paragraph{Updates, incomplete outcomes and evidence}
+A reduction in aggregate errors can conceal regressions on individual inputs. Negative flips in model updates provide one example \cite{yan}. We count both directions of change and ask how those changes depend on whether two references agree. With missing outcomes our analysis follows the logic of partial identification \cite{manski}. We bound finite counts under all binary completions, without estimating a sampling distribution or a mechanism of missingness.
+
+The evidence question is related to certificate complexity \cite{buhrman}. A certificate fixes enough input bits to determine a Boolean property for every completion of the remaining bits. Our bits are particular interpreter verdicts. The property is a simultaneous sign constraint on two changes in error counts. Regression test minimization often seeks a subset of tests retaining a coverage criterion \cite{yoo}. A certificate here may retain only one implementation's verdict for a given input and can discard tests that would be valuable for locating an individual defect.
+
+\paragraph{Universal machines}
+Universal simulation, multitape design and proofs of machine correctness have a substantial history. Rodger and Finley describe a three-tape universal machine for JFLAP \cite{rodger}. Morazán et al.\ consider support for designing multitape machines \cite{morazan}. Asperti and Ricciotti formalize multitape machines \cite{asperti}, and Forster et al.\ develop verified programming techniques for Turing machines in Coq \cite{forster}. Our use of simulation relations follows the established distinction between source steps and lower-level executions \cite{leroy}. We contribute a concrete model for replaying this maintenance problem, with decoders and transition accounting tied to its representation. Our proofs cover specific semantic and arithmetic layers. They do not verify the JFLAP runtime end to end.
+
+\section{Auditing two contracts}\label{sec:method}
+
+\subsection{Objects and estimand}
+
+Let $X$ be an indexed list of $N$ test cases for one fixed program. The indices allow repeated inputs, although our binary suites contain each word once. For each index $i$ the tester supplies $T_i$, the expected task verdict, and $M_i$, the verdict of a direct execution under stated source semantics. Both are known and binary. Write $U_i$ for the old interpreter's verdict and $V_i$ for the replacement's. We use $\A$ and $\R$ for acceptance and rejection. We record an unavailable interpreter verdict as unknown. A crash can be a failure in a separate operational contract. It is not automatically a rejection in the model here.
+
+For complete sequences let $d(P,Q)=\sum_i\ind{P_i\ne Q_i}$. Define the simulation gain $S$ and task gain $H$ by
+\begin{equation}
+ S=d(M,U)-d(M,V),\qquad H=d(T,U)-d(T,V).
+ \label{eq:gains}
+\end{equation}
+Positive gain means fewer errors. This comparison holds $M$ fixed. During a subsequent source correction $M$ itself changes and we recompute the two error counts for each version.
+
+For intuition, consider a single interpreter $U$. Where $M$ and $T$ agree, $U$ either matches both or differs from both. Where they disagree, $U$ must match exactly one. If $b$ counts disagreements with both references and $c$ counts cases where $U$ matches only the task, replacing $U$ by an exact implementation of $M$ removes $b+c$ simulation errors. The corresponding change in the number of task errors is $c-b$. For $c>b$, a tester looking only at task errors would prefer $U$.
+
+\subsection{What incomplete verdicts permit}
+
+For an interpreter $Y$ let $e_i(Y)=\ind{Y_i\ne M_i}$. Each known verdict gives an interval $[l_i(Y),r_i(Y)]=[e_i(Y),e_i(Y)]$. A missing verdict gives $[0,1]$. Throughout, intervals of counts contain integers. The contribution of row $i$ to $S$ lies in
+\begin{equation}
+ [a_i,b_i]=[l_i(U)-r_i(V),\,r_i(U)-l_i(V)].
+ \label{eq:interval}
+\end{equation}
+For example, if the new verdict matches $M_i$ and the old one is missing, the contribution is either zero or one. Discarding the known verdict would also permit a loss of one.
+
+Split the rows into $I=\{i:T_i=M_i\}$ and $J=\{i:T_i\ne M_i\}$. Sum the lower and upper endpoints of Eq.~\eqref{eq:interval} separately on $I$ to obtain $[G_-,G_+]$, and on $J$ to obtain $[C_-,C_+]$. Here $G$ and $C$ refer to the contributions from agreement and conflict between the two references. No independence model for the generation of tests is involved. The completion model permits each missing cell to take either binary value, with no additional program constraints.
+
+\begin{theorem}[Attainable gains]\label{th:rectangle}
+The set of simultaneously attainable gains is
+\[
+ \left\{(g+c,g-c):
+  g\in [G_-,G_+]\cap\mathbb{Z},\
+  c\in [C_-,C_+]\cap\mathbb{Z}\right\}.
+\]
+In particular $S$ and $H$ have the same parity. Every completion has $S\geq k$ and $H\geq k$ exactly when
+\begin{equation}
+    G_-+C_-\geq k\quad\text{and}\quad G_--C_+\geq k.
+    \label{eq:all}
+\end{equation}
+At least one completion satisfies both inequalities exactly when
+\begin{equation}
+    G_+\ \geq\ k+\max(0,C_-,-C_+).
+    \label{eq:some}
+\end{equation}
+\end{theorem}
+
+\noindent\textit{Proof.}
+The difference of the two binary error intervals in a row attains every integer between its endpoints. The sum of two integer intervals has the same property, by taking one summand as far as necessary toward its upper endpoint and then increasing the other. Induction over the rows gives all intermediate integer sums in each group. The groups use disjoint cells, so any pair $(g,c)$ in their product is attainable. On $I$ the task error equals the simulation error. On $J$ it is its binary complement, and subtraction reverses the sign. This proves the set equality and the parity assertion. Minimizing the two coordinates gives Eq.~\eqref{eq:all}. To make both gains at least $k$ we need $g\geq k+|c|$. Choose the largest available $g$ and an available $c$ nearest zero. This yields Eq.~\eqref{eq:some}.\qedmark
+
+Setting $k=0$ tests whether both measures can avoid deterioration. Setting $k=1$ demands strict improvement. Individual intervals do not in general answer a joint question. For example, suppose an agreement row contributes $-1$ and a conflict row is entirely unobserved. Each gain can separately reach zero. Their sum is fixed at $-2$, so they cannot both reach zero. In our measured cutoff series the decisive result will follow from the individual signs. The distinction matters for a general implementation of the test.
+
+\subsection{How much of a log proves a trade-off?}
+
+Suppose we want to certify $S\geq k$ and $H\leq-k$ for every completion, where $k$ is a nonnegative integer. Theorem~\ref{th:rectangle} gives the test
+\begin{equation}
+ G_-+C_-\geq k,\qquad C_--G_+\geq k.
+ \label{eq:opposite}
+\end{equation}
+A tester might need to send a small, independently checkable part of a log to another team. We call such a subset a \emph{certificate} if hiding all other interpreter verdicts still forces these inequalities. The population, identities of the two implementations, task and source references remain visible. A cell is the verdict of one implementation on one input. All cells have unit cost.
+
+With neither verdict present in any row, the smallest possible values of $S$ and $-H$ are both $-N$. Revealing a verdict can increase each lower bound by either zero or one. The effect is additive even when its counterpart is revealed. The first bound gains a unit for an old mismatch with $M$ or a new match with $M$. The second gains a unit for an old match with $T$ or a new mismatch with $T$. Table~\ref{tab:credit} enumerates the possibilities.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Contribution of one revealed verdict to the lower bounds on simulation gain and task loss. A dash denotes zero contribution to either bound.}\label{tab:credit}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Visible evidence & $T=M$ & $T\ne M$\\
+\midrule
+Old verdict differs from $M$ & $S$ & Both\\
+Old verdict matches $M$ & $-H$ & ---\\
+New verdict differs from $M$ & $-H$ & ---\\
+New verdict matches $M$ & $S$ & Both\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Minimum verdict certificate]\label{th:min}
+Let $s$ be the number of available cells that increase both lower bounds, $a$ the number increasing only the first and $b$ the number increasing only the second. Put $D=N+k$. A certificate exists exactly if $s+a\geq D$ and $s+b\geq D$. When one exists the minimum number of cells is
+\[
+             2D-\min(D,s).
+\]
+\end{theorem}
+
+\noindent\textit{Proof.}
+Both lower bounds must rise by at least $D$. Each needs at least $D$ cells. Adding the requirements counts a shared cell twice, so at least $2D-s$ cells are needed as well. The larger lower bound is the number in the statement. Select $\min(D,s)$ shared cells. From each exclusive group select $D-\min(D,s)$ cells, available by the feasibility conditions. These disjoint choices attain the lower bound.\qedmark
+
+The procedure takes one pass to group the observed cells, followed by a selection within each group. Counts alone use a constant number of $O(\log N)$-bit counters. Returning row identifiers requires storage or a second pass. A certificate proves a sign claim for the recorded suite, without proving a particular hidden verdict. Its optimality does not extend to paired-test costs, unequal costs or prior knowledge about which outcomes a given implementation can produce.
+
+\subsection{Executable formalization}
+
+The Lean~4.12 development \cite{lean,artifacts} models a row as two reference bits and two optional verdict bits. The relation between a partially observed row and a completed row preserves known bits. In \code{Contracts.lean}, \code{rectangle} proves both directions of the attainable-set statement, including existence of completions. Theorems \code{all\_iff}, \code{some\_iff} and \code{tradeoff\_iff} establish the decision criteria. In \code{Minimum.lean}, \code{minimumDisclosure} constructs a masking of the available cells with the stated size and proves a lower bound over all sufficient maskings. Neither theorem assumes that the replacement is correct.
+
+We compare the executable bounds with a separate Python implementation at every budget in Section~\ref{sec:budget}. The checks also enumerate all interval endpoints in $[-5,5]$ for $k=0,1$ and all subsets of observed cells on complete domains of up to three rows, fixing the task bit by symmetry. These tests exercise the code that presents and extracts the results. The proofs concern the formal row model. Parsing a trace into the right row is a separate obligation.
+
+The reusable command-line tool in the artifact reads one row per case with a unique identifier and four fields for task, source, old and new verdicts. It accepts \code{A} and \code{R} for the references and also \code{NA} for the two interpreter fields. Its report includes complete-pair scores and both the weak and strict joint decisions. When the strict trade-off is forced, it writes a second table with the same rows and references, retaining only a minimum set of interpreter verdicts. The tool is independent of JFLAP and can read outcomes from other test harnesses.
+
+\section{The classroom example and its historical interpreter}\label{sec:history}
+
+\subsection{Three predictions for one word}
+
+Copstein and Melo describe a binary language whose words have one or more zeros and a single one at the end \cite{copstein}. We take the task to be membership in $L_T=0^+1$ over $\Alphabet$. The undergraduate exercise that motivated this study compares the historical encoding with a one-tape reconstruction of the three instructions in that example. Table~\ref{tab:program} gives the entire reconstruction. Each instruction preserves the symbol read. Both programs begin in $q_1$ with the head on the first symbol, or on blank for the empty word.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Source programs. A designated final state accepts immediately. Missing instructions elsewhere reject. The last column is the replacement table.}\label{tab:program}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+State & Read & Move & Original target & Revised target\\
+\midrule
+$q_1$ & 0 & Right & $q_2$ & $q_2$\\
+$q_2$ & 0 & Right & $q_2$ & $q_2$\\
+$q_2$ & 1 & Right & $q_3$ (final) & $q_3$ (test)\\
+$q_3$ & $\blank$ & Left & No rule & $q_4$ (final)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The original source $M$ accepts $L_M=0^+1\Alphabet^*$. It cannot distinguish a word ending at the first one from a word with a suffix. The revised source $M'$ tests for blank after that one, so $L_{M'}=L_T$. This argument assumes a finite input with no embedded blanks. The leftward move in the added rule has no effect on the verdict but matters for the terminal head position.
+
+The distinction between the published example and its reconstruction is essential. The historical encoding transmits a transition table and an input without a separate set of final states. The course designates $q_3$ as final for $M$. The historical report discusses interrupted computations, including \code{0101}. It does not supply the general final-on-entry convention used in our comparison. Consequently $d(M,U)$ measures disagreement with that explicit convention. It does not establish a violation of every possible reading of the original report.
+
+\subsection{Characterizing the historical execution}
+
+Write $E(w)$ for the historical data encoding. A zero becomes one zero bit, a one becomes two zero bits, and a single one bit separates adjacent fields. Thus $E(010)=010010$ and, for nonempty $w$, its length is $L(w)=2|w|-1+\#_1(w)$. We set $L(\epsilon)=0$. The three records in Table~\ref{tab:program} in their original order and the separator occupy a fixed 45-bit prefix on tape one. The other tapes start blank.
+
+We model the XML as four bilateral tapes. An empty XML symbol denotes blank. A wildcard read matches any symbol and a wildcard write preserves the scanned symbol. Empty named blocks serve as states. These assumptions are checked against a compatibility translation in Section~\ref{sec:design}. State numbers below are XML identifiers. Names alone would be ambiguous because two states are called \code{F5}.
+
+\begin{proposition}[Historical language and cost]\label{prop:historical}
+For this table, every finite binary input terminates. The historical acceptance language is
+\[
+ L_U=0^+(\epsilon\mid 1).
+\]
+Put $B(k)=10k^2+95k+150$. With $k\geq 1$, the number $P(w)$ of physical transitions is
+\begin{equation}
+\begin{aligned}
+ P(\epsilon)&=151,\\
+ P(1z)&=154+3L(1z),\\
+ P(0)&=128,\\
+ P(0^k)&=10k^2+71k+33 &&(k\geq2),\\
+ P(0^k1)&=B(k),\\
+ P(0^k1z)&=B(k)+109+(4k+7)(1+L(z)) &&(z\ne\epsilon).
+\end{aligned}
+\label{eq:history}
+\end{equation}
+\end{proposition}
+
+\noindent\textit{Proof.}
+At the start of an iteration, control 7 scans the first program bit. Tape two contains $E(w)$ up to translation, with its head at the start of the current field or on blank for empty input. Tape three points at the first zero of the active state field. Blanks separate it from older material that may remain to its left. Tape four is blank. The state field has one, two or three zeros for $q_1,q_2,q_3$ respectively.
+
+The loader traverses the fixed prefix, copies the data and rewinds both tapes. This establishes the invariant at cost $94+3L(w)$. The empty word and a leading one cannot execute the first source rule. Their searches reach the nonfinal control 12 with no outgoing transition after a further 57 and 60 physical transitions respectively.
+
+For a matching rule, the interpreter marks both sides of the field, copies the work region using tape four, rebuilds the region, clears the temporary tape and installs the next state field. At control 18 the work head advances over the zeros of the current symbol. On a separator it advances to the next field, rewinds the program, and restores the invariant. On a blank it takes the sole incoming transition to accepting control 20. This guard tests only the blank on tape two. It never asks whether the new state is $q_2$ or $q_3$.
+
+The first zero installs $q_2$, and each further zero keeps it. An ensuing one installs $q_3$. If there is another field, the search from $q_3$ exhausts the records and stops in control 12 after 62 transitions. Thus each successful nonterminal iteration consumes a symbol. The finite searches and copies terminate, and the last symbol triggers acceptance precisely in the cases stated.
+
+For the counts, let $i$ be the number of previous zeros. In a later iteration put $p=i-1$. When another symbol follows, put $r=L(z)-1$ for the unprocessed nonempty suffix $z$ after the current symbol. Table~\ref{tab:paths} gives the six paths from control 7, ending either in 20 or at the restored invariant.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Physical transitions in a successful historical rewrite, including the test for the next field. A failed search in the next iteration is separate.}\label{tab:paths}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Symbol being processed & Last & Another follows\\
+\midrule
+Initial zero & $31$ & $54+4r$\\
+Later zero & $58+12p$ & $95+12p+4r$\\
+One after zeros & $91+12p$ & $146+12p+4r$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The accompanying checker \cite{artifacts} represents a tape by two stacks facing outward from the head. For each repeated scan over the unknown binary tail it checks a pair of self-loops with the same displacements, one for each bit. Each step copies the bit, preserves it or erases it as required. Induction on the tail length transfers the entire string between the stacks in reverse scan order or discards it. Four scans contribute $4r$. Analogous loops over previously encoded zeros consume repeated blocks, contributing $12p$. The fixed transitions are checked individually against the pinned XML. The checker verifies initialization, three unsuccessful searches and the six successful paths. The proof uses those path calculations and the invariant above.
+
+For $0^k$ with $k\geq2$, initialization costs $6k+91$, the first rewrite $8k+38$, each interior rewrite $8k+4i+67$ for $1\leq i\leq k-2$, and the last $12k+34$. Summing gives Eq.~\eqref{eq:history}. For $0^k1$, the corresponding terms are $6k+100$, $8k+50$, $8k+4i+79$ for $1\leq i<k$, and $12k+79$. They sum to $B(k)$. Appending nonempty $z$ adds $d=1+L(z)$ bits, costing $3d$ in loading and $4kd$ in zero rewrites. The one now costs $47+4d$ more, followed by the 62-transition failed search. The singleton zero uses $97+31$ transitions.\qedmark
+
+\subsection{The ranking depends on the input domain}
+
+Consider $X_m$, all binary words of length at most $m\geq 1$, each weighted once. There are $2^m-1$ words starting with zero. Of these, $m$ consist solely of zeros, so $M$ accepts $2^m-1-m$ words. The task accepts $m-1$. All task words are accepted by both $M$ and $U$. The excess acceptances of $U$ are the $m$ pure-zero words, disjoint from the $2^m-2m$ excess acceptances of $M$. Therefore replacing $U$ by any exact interpreter $V$ of $M$ gives
+\begin{equation}
+ S=2^m-m,\qquad H=3m-2^m.
+ \label{eq:rank}
+\end{equation}
+For $m=1,2,3$ both gains are positive. At $m=4$ task gain becomes negative and stays negative, since $2^m$ then grows by more than three at each increment. This change of sign occurs without changing either implementation. In particular, extending a test suite can reverse a maintenance recommendation based on the task score alone.
+
+\section{A four-tape interpreter for the comparison}\label{sec:machine}
+
+\subsection{Observable execution}
+
+The prototype is a new encoding and transition system informed by the historical example and subsequent course work. A direct patch to the final transition of the old model could not recover a final-state designation that was never transmitted. We encode that information explicitly. The machine also records each simulated head movement so that a tester can relate the current position to the initial origin even after tape extension. This record is useful for auditing. The task comparison itself needs no movement history.
+
+Let a deterministic source program have a finite state set $Q$, initial state $q_0$, final set $F$ and a partial instruction function
+$\delta(q,x)=(y,d,t)$, where $d\in\{L,S,R\}$. No instruction leaves a final state. The native working alphabet contains zero, one, a marker $X$ and blank $\blank$. The tape $W:\mathbb Z\to\Gamma$ has finite nonblank support. A state $q$, head position $h$, tape and movement history $\tau$ describe one configuration. One instruction changes $W(h)$ to $y$, adds $-1,0$ or $1$ to $h$, enters $t$ and appends $d$ to $\tau$. Entering a final state accepts, including at initialization. In a nonfinal state a missing instruction halts without acceptance.
+
+Use a fixed-width injective binary code $u$ of width $a=\max(1,\lceil\log_2|Q|\rceil)$ and write $f(q)$ as \code{A} for a final state or \code{N} otherwise. On the program tape a literal \code{B} represents a work blank. A record has the form
+\[
+ \rho=\code{r}\,u(q)\,\code{c}\,\widehat x\,\widehat y\,d\,u(t)\,f(t),
+ \qquad \ell=2a+6.
+\]
+With no spaces, tape one initially contains
+$\code{i}\,w\,\code{p}\,u(q_0)\,f(q_0)\,\rho_1\cdots\rho_r\,\code{e}$.
+The other three tapes start blank. The encoder checks uniqueness of source keys and consistency of the table. The machine presupposes a well-formed encoding. For example, inconsistent flags inserted by hand are outside the contract.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig1.pdf}
+\caption{The prototype on \code{0101}. The state column decodes tape three. In the revised table \code{a}, \code{b} and \code{test} name $q_1$, $q_2$ and $q_3$. The dark frame marks the cell under the work head. Both tables reach the same data position after two actions. Only the revised table searches for a blank there. Rendered from recorded observations with Codex-assisted plotting code.}\label{fig:course}
+\end{figure}
+
+\subsection{Simulation and transition accounting}
+
+\begin{proposition}[Projection at source boundaries]\label{prop:sim}
+Under the tape semantics of Section~\ref{sec:history}, the prototype on a well-formed native encoding preserves the state, tape, head, movement history and verdict of the deterministic source. An infinite execution corresponds to an infinite source computation.
+\end{proposition}
+
+\noindent\textit{Proof.}
+At a ready boundary, tape one is unchanged and points to the first record or the end token. Numbering the initial work cell zero, physical position $1+j$ of tape two holds $W(j)$, with the head at $1+h$. Tape three holds $u(q)$ with its head at the first bit. Tape four holds $\tau$ with its head at the next free cell. An accepting boundary satisfies the same data conditions and has $q\in F$. A rejecting boundary preserves the preceding data at an exhausted search. The program cursor at acceptance is immaterial.
+
+The loader puts a temporary marker before the work input, copies $w$, returns to the marker, erases it, and moves to the first data cell. It copies the initial state code and uses the initial flag before the first search. This establishes the relation even for the empty word or a final initial state.
+
+At each candidate record the machine compares successive state bits against tape three. A mismatch skips to the unique record-ending flag and restores the state head. With all state bits equal it compares the read symbol on tape two. A failed comparison skips the record without writing data. Hence the search reaches the unique matching key or exhausts the finite table. Exhaustion rejects without adding an action.
+
+On a match the controller restores the state head, writes the work symbol, applies the movement, appends it on tape four and replaces the state bits. The destination flag selects acceptance or a finite return to the header and first record. Each phase consumes a finite prefix, field or distance to a delimiter. Each discarded record reduces the remaining search length. There can be no infinite internal search. Induction on the number of source actions proves the projection. Each action consumes finitely many positive physical steps, yielding both directions for infinite runs.\qedmark
+
+The published model has 20 controls and 100 transitions. A separately written partial step function specifies each control on the typed tape alphabets. Expanding the XML guards checks $20\cdot15\cdot5\cdot3\cdot4=18{,}000$ control and read combinations. Exactly 6,838 are enabled. We checked determinism, destination, symbols and head movements, including the absence of a transition on the remaining combinations. These are local finite checks. The phase invariant supplies the correspondence across steps. The abstract Lean simulation and block lemmas in the artifact operate on functional tapes, independently of the XML parser. For larger finite alphabets the artifact also provides a block compiler. All comparisons below use native symbols.
+
+\paragraph{Exact prototype cost}
+Initialization on a word of length $m$ costs $2m+2a+5$ physical transitions. For each discarded record $j$, let $p_j$ be the one-based index of the first differing state bit, or $a+1$ if only the symbol test fails. The forward traversal consumes the record and the state-head reset costs $p_j$. Write $D_i=\sum_{j<i}(\ell+p_j)$. The increment to the next boundary is
+\begin{equation}
+ \Delta =
+ \begin{cases}
+ D_{r+1}+1 & \text{no match},\\
+ D_i+4a+8 & \text{match at $i$, final destination},\\
+ D_i+6a+10+i\ell & \text{match at $i$, continuing}.
+ \end{cases}
+ \label{eq:price}
+\end{equation}
+The selected record costs $3a+7$ through its flag, plus $a+1$ to reset the state head. Continuing also traverses $a+i\ell+1$ positions on return and $a+1$ for the header. These are machine transitions, with no allowance for host runtime or trace collection.
+
+\begin{proposition}[Price of the blank check]\label{prop:price}
+With the order in Table~\ref{tab:program} and states numbered consecutively from zero, replacing $M$ by $M'$ adds exactly 11, 83 or 85 prototype transitions according as both reject, acceptance changes to rejection, or both accept. These cases exhaust binary words of arbitrary length.
+\end{proposition}
+
+\noindent\textit{Proof.}
+Both programs use two-bit states and ten-symbol records. The initialization cost cancels. Failure before the first qualifying one now discards one additional record differing at the first state bit, costing 11. Otherwise the third instruction continues instead of accepting, costing $52-16=36$ extra transitions. In the next search each of the first three records differs at the first state bit. With a suffix, discarding the added instruction for symbol mismatch and rejecting costs $3\cdot11+13+1=47$. At end of input, selecting that instruction costs $3\cdot11+16=49$. These give $36+47=83$ and $36+49=85$.\qedmark
+
+The Lean theorem \code{repairCost} checks the additive difference for arbitrary binary lists in an executable model with the phase prices of Eq.~\eqref{eq:price}. Its fuel $|w|+2$ suffices because each program moves right through the initial run of zeros and executes at most one further instruction after the one. The phase prices themselves require the preceding physical argument. For \code{0101}, Fig.~\ref{fig:course} shows how 83 extra transitions arise even though both source computations take two actions.
+
+\section{Study design}\label{sec:design}
+
+\subsection{Case selection and chronology}
+
+We selected Example~2 because the discrepancy was known, the stated language could be written as an independent predicate, and the source table was small enough to trace to the physical guards. The professor had used the examples of Copstein and Melo and CS~154 as references in the course. The course motivated the comparison, including the treatment of unread suffixes. We credit the public correction by Rico Espluga separately. The data analyzed here are machine executions. We execute the cited public revision as a software artifact. No student grades, private submissions or measures of learning enter the study.
+
+An earlier project audit had established the 511 historical decisions, the prototype comparisons on the same words and the first 62 discrepancies in the palindrome program through length eight. The original palindrome table had also been exercised on the 31 words through length four. The current comparison reuses earlier records for consistency checks. The original teaching table was already represented in each of the four interpreter suites. For the revised table the three external interpreters previously covered 63 words each. The extension therefore adds $3(511-63)=1{,}344$ previously unpaired combinations, together with full-domain projection and cost checks. We do not count repeated executions as additional samples.
+
+Two versioned plans \cite{artifacts} specify the incomplete-record analysis and the external extension. We fixed the dyadic budgets and the sweep over observed completion times before calculating the cutoff results. We selected lengths nine and ten before running that palindrome extension. These plans were written after the motivating examples were known. The minimum-certificate application, comparison with coarser bounds, alternative interpreter budgets, exact cost differences and palindrome recurrence are subsequent analyses.
+
+\subsection{Teaching programs and execution controls}
+
+We used JFLAP~7.1 \cite{jflap}, JDK~21 and Python~3.12. All binary words in $X_8$ appear exactly once per program and implementation. The empty word uses an empty data suffix on the historical input. Omitting it would remove a single unanimous rejection. A host-language predicate tests $0^+1$. A sparse-tape reference and directly executed one-tape JFLAP programs determine the source outcomes and action counts for both tables.
+
+For the historical control we keep all 89 transition rows and convert 35 empty named blocks to ordinary states for loading. The sole accepting control and all identifiers are preserved. A separate Python reader executes the unconverted XML under the local guard conventions. It checks the historical JFLAP verdict, terminal control and physical transition count. The historical cap is 10,000 physical steps. We use only the three-rule source here. We do not impose a new final-state field on the historical machine to simulate the blank-check version.
+
+For the paired comparison, all four interpreters can represent both programs. We encode the same logical instructions in their respective formats. We observe initialization and each completed source action. A missing-rule exit adds no source action. We also check the exit configuration, which can repeat the last observation. The following distinctions affect interpretation.
+
+\begin{itemize}
+\item The prototype uses explicit final flags. Ready and accepting configurations give the source state on tape three, direct data on tape two and a movement history on tape four.
+\item Rico Espluga's revision \cite{rico} reserves the second unary state code for acceptance. Tape two stores zero blocks separated by ones. The reader samples initialization and completed moves and checks the terminal control separately.
+\item The CS~154 machine \cite{cs154} uses a single tape, a designated final code and nested blocks. We sample entry into the top-level state search. Both terminal blocks are final in JFLAP, so the output symbol and the block must agree on the verdict.
+\item The Rodger--Finley example \cite{rodger} starts with three prepared tapes. Its data blocks consist of ones with a zero terminator. We observe the return to the start of the program and the accepting control, or identify an exhausted search at the end of the table.
+\end{itemize}
+
+The comparison projects logical state, head coordinate and all nonblank cells. The readers track the origin when an encoding grows to the left. The source coordinates, rather than raw buffer indices, define equality. The four-way audit allows at most 500,000 physical transitions. The book reader also stops at 32 actions in this panel. Neither limit was reached. All readers require deterministic execution on the supplied inputs.
+
+For a positive control, we deliberately change the first write on \code{01} from zero to one while retaining the original observation reference. Both versions accept after two actions. The test asks whether the readers detect the changed data despite equal verdict and count. This intervention is separate from the eight primary program--interpreter combinations.
+
+\subsection{Incomplete-record experiment}
+
+To study what can be inferred before all verdicts arrive, we replay the observed completion times of the historical interpreter and the prototype on $M$. A budget $b$ reveals each verdict whose physical count is at most $b$. The references remain available. We evaluate powers of two from one through the first power covering every case, plus each distinct observed completion time. Between consecutive completion times the information is constant. We selected this design to measure sensitivity to censoring while retaining complete results against which the bounds could be checked.
+
+We compare three procedures. \emph{Complete cases} compute Eq.~\eqref{eq:gains} only on finished pairs, changing the domain. \emph{Pairwise bounds} keep the original domain, hide both verdicts of any incomplete pair, and allow each such pair to contribute from $-1$ to $1$ to each gain. \emph{Cellwise bounds} retain each known side by Eq.~\eqref{eq:interval}. The latter two procedures have the same estimand. We repeat their sign test for the other three replacement implementations. A common physical count does not imply equal wall-clock time or equal work per transition.
+
+\subsection{External tasks}
+
+We selected the published \code{palindrome2} program \cite{morphett} because its header states a task with an exact predicate, equality of a word with its reversal. The file is distinct from the default palindrome demonstration on the author's website. One reader interprets the original five-field syntax using exact rules before wildcards. Another expands the wildcard rules into an explicit finite transition system. Both start in control 0 on the first character or on blank. We interpret the named accept and reject halts as verdicts. In the translation, the rejecting halt has no applicable instruction. The two paths compare reads, movements, state, head, tape and action count before the interpreter comparison.
+
+We also check seven programs from two collections \cite{massaioli,robertson}. For increment, insertion and deletion we use all binary words of lengths one through four, and for reversal through length three. Duplication uses one to four unary marks. Addition uses both operands from one through three. Subtraction uses one through four for the minuend and one through that value for the subtrahend. For the two Massaioli examples the designated halt denotes success. For the other five we preserve the XML final states. The task checks the entire output at its specified cell positions. These predicates operationalize our reading of the programs. They are separate from the transition tables.
+
+We run both palindrome versions and the 127 output cases on the prototype and the book implementation, which support stationary moves directly. The limits are 256 source actions and 500,000 physical transitions. Here we retain a separate final observation for a missing instruction. We compare the phase, state, head and nonblank tape with direct execution at each observation. Transducer outputs do not enter the binary gain equations.
+
+\section{Results on the teaching suite}\label{sec:results}
+
+\subsection{Attribution of the disagreements}
+
+Table~\ref{tab:partition} shows the full partition. The historical interpreter agreed with the task on 503 of 511 words, yet disagreed with $M$ on 248. The shortest pure-zero witness is \code{0}. The source stops in $q_2$ after one instruction. The historical machine accepts after 128 transitions. On \code{0000} it accepts after 477. For \code{0101}, the source accepts after two actions and the historical machine stops without acceptance after 419 physical transitions. All 511 historical executions agreed with the separate XML reader. The reader also reproduced Eq.~\eqref{eq:history} on all 2,047 words through length ten.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Decisions on the original source. $V$ is any of the four replacements. Each word appears once. The fourth row includes the empty word.}\label{tab:partition}
+\begin{tabular}{@{}lccccr@{}}
+\toprule
+Input class & Task & Source & Historical & $V$ & Words\\
+\midrule
+$0^+1$ & $\A$ & $\A$ & $\A$ & $\A$ & 7\\
+$0^+1\Alphabet^+$ & $\R$ & $\A$ & $\R$ & $\A$ & 240\\
+$0^+$ & $\R$ & $\R$ & $\A$ & $\R$ & 8\\
+Empty or begins with 1 & $\R$ & $\R$ & $\R$ & $\R$ & 256\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The replacement corrects eight task errors and introduces 240, giving $H=-232$. It removes all 248 disagreements with the source, giving $S=248$. These are paired counts, not differences between unrelated test suites. Only the third row improves against both references. In the second row the original interpreter agrees with the task whenever it disagrees with $M$. None of the four replacements shares that behaviour.
+
+\subsection{What changes when the source is corrected?}
+
+The two direct execution routes agreed on 1,022 program--word combinations. The four interpreters agreed with the corresponding source in all 4,088 runs. They matched every projected state, head and tape in 10,108 observations. The three-rule source took 749 actions and yielded 1,260 observations per interpreter. The blank-check source took 756 actions and yielded 1,267. No run was censored in this comparison. Each reader detected the deliberately changed write at the first post-action boundary in its calibration run.
+
+Changing the source removed 240 task discrepancies in each interpreter. The original accepted 247 inputs and the revised version accepted seven. Direct and interpreted executions continued to agree. The additional seven actions occur on precisely those inputs where the new blank test succeeds. On the 240 newly rejected words the search fails without adding an action, even though it takes work to determine that the rule is missing.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Physical transitions on the common 511-word suite. Differences are computed within each interpreter. The final column counts distinct increments among the 240 changed decisions.}\label{tab:cost}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Interpreter & Original & Blank check & Increase & Distinct\\
+\midrule
+Prototype & 53,436 & 76,855 & 23,419 & 1\\
+Rico Espluga & 219,373 & 279,713 & 60,340 & 2\\
+CS 154 & 1,738,421 & 2,198,488 & 460,067 & 104\\
+Rodger--Finley & 91,284 & 123,508 & 32,224 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The total prototype increase in Table~\ref{tab:cost} is $264(11)+240(83)+7(85)=23{,}419$. Predictions from Eq.~\eqref{eq:price} also matched the individual prototype boundaries and exits. The 240 changed decisions add a constant 108 transitions in the book model, but range from 1,119 to 2,830 in CS~154. The encodings differ in initialization, input size and stopping conventions. The informative comparisons are within rows. These measurements do not rank implementations by runtime.
+
+\subsection{When do incomplete records establish both signs?}\label{sec:budget}
+
+The full gains lie inside the computed region at all 147 thresholds. Lean and Python agree on every bound and on the simultaneous no-deterioration and trade-off decisions. Table~\ref{tab:budgets} illustrates the difference between answering a question about the completed pairs and answering it about the specified suite.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Historical interpreter to prototype. Counts of completed pairs and gains within that subset, followed by sharp marginal bounds using all 511 rows. $b$ is a physical transition cap.}\label{tab:budgets}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$b$ & Pairs & $S_{\rm pairs}$ & $H_{\rm pairs}$ & $S$ on suite & $H$ on suite\\
+\midrule
+128 & 1 & 1 & 1 & $[-126,511]$ & $[-252,385]$\\
+256 & 259 & 2 & 2 & $[-25,254]$ & $[-245,34]$\\
+386 & 262 & 4 & 2 & $[1,253]$ & $[-240,12]$\\
+452 & 275 & 17 & $-11$ & $[16,253]$ & $[-238,-1]$\\
+512 & 325 & 67 & $-59$ & $[67,253]$ & $[-236,-50]$\\
+1,024 & 500 & 239 & $-225$ & $[239,250]$ & $[-233,-222]$\\
+1,305 & 511 & 248 & $-232$ & $[248,248]$ & $[-232,-232]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At 256 transitions both gains on completed pairs equal two. The 259 pairs include none of the 240 inputs on which the task and program disagree. The earliest historical completion in that class takes 386 transitions, on \code{010}. In effect the cutoff selects inputs on which an improvement against the source must also improve the task score. The full-suite bounds at 256 support neither sign conclusion.
+
+At 386 the simulation gain first becomes necessarily positive while the task direction remains unresolved. At 419 the complete pairs first show a task loss, but the upper bound on $H$ is still eight. At 452 the sum over agreement rows is in $[2,13]$ and the sum over conflict rows in $[14,240]$. Even the smallest contribution from the second group exceeds the largest from the first. This is the first cap at which every binary completion entails better simulation and worse task performance. At the preceding change point, 441, the task gain could still be three.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig2.pdf}
+\caption{Worst-case support for opposite directions on the 511-word suite. The plotted margin is the smaller of the lower bounds on $S$ and $-H$. Positive values certify both signs. The curves use every completion time in the displayed range. Plot generated from recorded outcomes with Codex-assisted code.}\label{fig:cap}
+\end{figure}
+
+The 452-transition cap leaves 235 prototype-only verdicts and one row with neither verdict. Hiding the 235 observed cells also would delay certification to 551 transitions (Fig.~\ref{fig:cap}). The exact gain from retaining a partial observation depends on the pair. For the book replacement the first forced trade-off occurs at 492 instead of 551, and for CS~154 at 3,884 instead of 4,916. For Rico Espluga both methods require 551. The last complete pair arrives at 1,305, 12,755 and 1,553 respectively. These three analyses reuse the historical times and the same source. They vary the pattern of available observations while keeping the final verdicts fixed.
+
+\paragraph{Minimum evidence}
+At 452, 785 of 1,022 cells are visible. Of these, 254 support both desired lower bounds. For strict signs we need $D=512$. Theorem~\ref{th:min} selects 254 shared cells and 258 cells from each exclusive group, giving 770. With the full log, both verdicts on every conflict input support both signs. Hence $s=480$ and the smallest certificate has $480+32+32=544$ cells. The artifact lists both certificates by input and side. For each one, masking any retained cell individually makes the sign claim unprovable from the remaining evidence. The theorem rules out smaller certificates even if a different set of cells is selected.
+
+This reduction concerns recorded evidence. Locating a smallest certificate may itself require the entire log. A different cost model would apply if storing the references were expensive, if a test could be retained only as a complete pair, or if a semantic proof constrained missing values. For example, the proof in Section~\ref{sec:history} would resolve historical verdicts without running the model. We withhold that knowledge when measuring what can be certified from observations alone.
+
+\section{External evidence}\label{sec:external}
+
+\subsection{A faithful interpreter inherits a palindrome error}
+
+The published palindrome program removes symbols alternately from opposite ends. For an example, \code{0010} is not a palindrome. The published table accepts it in nine actions. The prototype and the book interpreter accept after 3,060 and 5,828 transitions respectively. Both agree with the direct execution at each observation. A one-target change in the source leads to rejection in ten actions on both interpreters.
+
+The relevant rule is the wildcard entry on line 37 of the pinned file \cite{morphett}. An exact blank rule takes precedence. On a nonblank symbol the entry moves left from control \code{4i} and changes immediately to \code{5i}, which compares against one. The proposed edit keeps the control at \code{4i} during this scan, so that the comparison occurs only after reaching the left boundary and moving back to the first remaining symbol.
+
+\begin{proposition}[Palindrome discrepancy]\label{prop:pal}
+Let $P_n$ and $N_n$ be the false positives and false negatives of the published table on all $2^n$ binary words of length $n$. Both counts are zero for $0\leq n\leq5$ except $P_4=2$. For $n\geq6$, put $r_n=2^{\lceil n/2\rceil-2}$. Then
+\begin{align}
+ P_n&=2^{n-3}-r_n+2P_{n-4}, \label{eq:fp}\\
+ N_n&=r_n+2N_{n-4}. \label{eq:fn}
+\end{align}
+The one-target repair terminates with the correct verdict on every binary word.
+\end{proposition}
+
+\noindent\textit{Proof.}
+Number positions from zero. Empty words and singletons accept. For lengths two and three the endpoints determine the verdict and a remaining centre, if any, accepts. For $n\geq4$ the first comparison of the two endpoints is correct. Unequal endpoints cause immediate rejection. For equal endpoints, the machine erases both and next processes the symbol at $n-2$.
+
+If that symbol is zero, the left scan reaches the correct boundary. A one at position 1 causes rejection. A zero removes the second pair correctly and restarts on the isolated substring of length $n-4$. Either outer symbol is possible, giving two copies of the smaller problem.
+
+If the symbol at $n-2$ is one, the published rule compares position $n-4$ prematurely. At length four it encounters the erased endpoint and accepts, accounting for the two extra acceptances \code{0010} and \code{1011}. At length five the index is 1, the desired position. For $n\geq6$, a zero at $n-4$ causes rejection. A one is erased and the next scan starts at $n-3$, now isolated by two blanks. The program accepts regardless of earlier unexamined symbols. This also proves termination of the published table by descent in the only recursive branch.
+
+There are $2^{n-3}$ accepted words in this second branch. Equal endpoints, a one at $n-2$ and a one at $n-4$ impose three independent binary constraints. Of the $2^{\lceil n/2\rceil}$ palindromes, fixing the penultimate bit and the bit at $n-4$ to one fixes two distinct symmetry classes for $n\geq6$. Thus $r_n$ accepted words in the branch are palindromes. The same number of palindromes have penultimate bit one and a zero at $n-4$ and are rejected. This gives Eqs.~\eqref{eq:fp} and~\eqref{eq:fn}.
+
+After the edit, at the start of either directional pass the residual word $u$ is contiguous and the original word has the form $v u\,\mathrm{rev}(v)$. The head is at the appropriate end of $u$. Both directional scans now stop on the exterior blank before comparing. Empty and singleton residuals accept. Unequal endpoints reject. Equal endpoints remove precisely one pair and restore the invariant with a shorter residual. Induction proves the last assertion.\qedmark
+
+Write $E_n=P_n+N_n$. Dividing by $2^n$ gives
+\[
+ \frac{E_n}{2^n}=\frac18+\frac18\,\frac{E_{n-4}}{2^{n-4}}.
+\]
+Each of the four residue classes contracts to $1/7$. Yet among true palindromes the false-negative fraction $f_n=N_n/2^{\lceil n/2\rceil}$ satisfies $f_n=1/4+f_{n-4}/2$ and tends to $1/2$. These limits use different denominators on the same source. They are exact consequences of the transition table under the specified priority rules, not estimates from the observed suite.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig3.pdf}
+\caption{Errors at each exact length in the published palindrome program. Circles use all words. Squares use only palindromes as denominator. The direct source check extends to length 14. Paired JFLAP runs extend to 10. Produced from the enumeration with Codex-assisted plotting code.}\label{fig:pal}
+\end{figure}
+
+The direct reader verified the counts and the repair on 32,767 words per version through length 14 (Fig.~\ref{fig:pal}). For the interpreter experiment we kept the two input ranges separate. Through length eight the published version yielded 52 false positives and ten false negatives in 511 words. At lengths nine and ten it yielded 188 and 20 respectively in 1,536 additional words. The repair removed all 270 observed errors. At length ten alone the original rejected 12 of 32 true palindromes even though only 144 of 1,024 total inputs were misclassified.
+
+Each interpreter matched 35,642 observations on the published table and 40,962 on the repaired table. This is evidence that a correct simulation can preserve an erroneous source decision on a second task. There is no observed interpreter disagreement here that compensates for the program. The historical reversal of rankings has only one empirical source in this study.
+
+\subsection{Programs with outputs}
+
+The 127 transducer inputs yielded 1,700 observations per interpreter. The two implementations matched all expected output positions and symbols in our specifications. The longest computation, duplication of four marks, completed after 65 actions. A 64-action cutoff used in an earlier study had left it unresolved. This illustrates why we retain the cutoff status separately even when a subsequent run can recover the outcome.
+
+Across the palindrome and output panels each interpreter matched 78,304 observations, comprising 4,221 initial observations, 70,449 source actions and 3,634 additional missing-rule exits. None of the 8,442 physical runs reached the extended limits. These observations are clustered within programs. They help check the encoders, projectors and stopping rules. They are not 78,304 independent opportunities to estimate the prevalence of a defect.
+
+\section{Discussion}\label{sec:discussion}
+
+\paragraph{RQ1. Which claim can a log support?}
+Verdict pairs alone identify changes. Classifying a change as a regression requires a reference. A tester who also obtains a task predicate and a source reference can attribute each flip to a particular side of the partition. In a deployment review, a conflict between the references should trigger a check of both the specification and the source convention before a change is rolled back. A positive $S$ does not justify exposing users to a negative $H$. Conversely, a positive $H$ alone gives no assurance of a faithful interpreter.
+
+The exact set in Theorem~\ref{th:rectangle} separates three practical decisions. A universal guarantee can support a conclusion under the chosen uncertainty model. An impossible joint improvement rules out a desired outcome from the available evidence. Between them, more observations or stronger assumptions are needed. A team can report which conclusion it can defend instead of silently narrowing the test suite. Preserving partial rows never expands the attainable set, although the Rico Espluga comparison shows it need not advance the decision threshold.
+
+The most elementary part of the result is the binary partition. Our use of it is to provide an executable joint decision and a minimum witness that preserves the population and both references while hiding individual verdicts. The mask reduces what a reviewer has to check about interpreter outcomes to establish a sign. A full audit of the underlying program, input selection and reference definitions remains necessary. A dishonest or unreliable producer of individual verdicts is outside the model.
+
+\paragraph{RQ2. Which component should change?}
+The two shortest kinds of witnesses have different uses. A word of zeros identifies a disagreement with both criteria. A word such as \code{010} exposes a task pass that contradicts the source convention. Preserving only one of these as a regression test would leave the other problem unresolved. For the classroom example the historical encoding admits no choice of a separate accepting set. The replacement therefore changes the encoding as well as the controller. The source intervention then makes the end condition explicit. Its exact cost shows why unchanged source action counts cannot be used as a proxy for unchanged interpreter work.
+
+\paragraph{RQ3. What transfers?}
+The distinction between agreement with the source and agreement with the task recurs across the two binary programs. The palindrome example has a different cause, a premature comparison inside a source scan. A correct interpreter inherits that decision even when it faithfully implements a fully specified halt convention. The unsuccessful simulation of the historical classroom example is a separate finding. The output controls illustrate how a tester can compare structured results instead of a single acceptance bit. They do not extend the binary proof to arbitrary outputs.
+
+\paragraph{Applying the method outside a universal machine}
+A suitable next application is a program migration with a trusted executable semantics and a separate requirement, such as a rule engine with independently labeled decisions. A practitioner would freeze the source, assign stable test identifiers and retain the task label, source verdict, each implementation's verdict and reason for any missing observation. The method requires no tape instrumentation at that point. If the old and new engines implement different specified language versions, the first step must instead establish a common semantics or identify the cases where a paired comparison is inappropriate. We have not measured effectiveness in such a system.
+
+\section{Limitations and validity}\label{sec:limits}
+
+\paragraph{Construct validity}
+The historical report is not a formal specification of a universal interpreter interface. Our final-state assignment is explicit and reproducible, but a different stopping convention can change which executions disagree. If the task were prefix recognition, the classroom program would be correct and the conflict group would vanish. Even for exact recognition the distribution of tests matters, as Eq.~\eqref{eq:rank} shows. The all-length formula and the limiting palindrome fractions use specified uniform counts. They cannot be read as operational frequencies.
+
+\paragraph{Internal validity}
+The tested implementations are distinct but share JFLAP, parts of the input infrastructure and the direct reference. An incorrect mapping of a logical symbol could be reproduced in more than one path. A second historical XML reader, the original-syntax palindrome reader, exact output predicates, data-sensitive calibration and the independently specified prototype step function reduce particular risks. None rules out common misunderstandings. Rerunning the same code and checking file hashes tests repeatability. Independent reproduction by another group is still desirable.
+
+\paragraph{Scope of the formal results}
+The binary completion model treats every hidden verdict as free, even if constraints from a single deterministic implementation would couple several inputs. Bounds are sharp for the stated information and can be conservative for a particular interpreter. If a computation genuinely diverges, it has no eventual binary verdict to recover. The replay experiment uses known terminating cases. A deployment that treats divergence, exceptions or timeouts as separate outcomes needs a different contract. With more than two verdicts an implementation can disagree with both distinct references, invalidating the complement argument.
+
+The Lean results establish the row algebra, cardinality and the specified abstract cost calculation. The historical path analysis uses a symbolic Python checker and mathematical induction. The palindrome argument is a source-level proof with executable checks. No theorem certifies the XML loader, browser, Java simulator, empirical log or numerical transcription into the manuscript.
+
+\paragraph{External validity}
+The case selection favours short, deterministic programs with accessible task specifications and known discrepancies. Only one historical example yields the observed reversal under interpreter replacement. Replaying it through four encodings increases confidence in the diagnosis on that example. It does not establish how often this problem occurs in maintained language runtimes. We give no confidence intervals or significance tests for a population of interpreters. Our domains are enumerated, program families are few, and earlier observations influenced the research questions.
+
+\section{Conclusion}
+
+Changing the interpreter and changing the program answer different maintenance questions. On the classroom suite a faithful simulation removed 248 disagreements and exposed 240 task errors that the previous execution had hidden. Changing the source removed those errors. A separate palindrome table exhibited an inherited source discrepancy with a nonzero limiting error fraction.
+
+For a fixed binary suite, the proposed comparison establishes exactly which combinations of task and simulation gains remain possible when verdicts are missing. In the motivating case the partial log determined opposite signs before all executions finished. A smallest certificate retained 544 interpreter verdicts with all references fixed. These guarantees concern evidence for a specified comparison. Their use starts with the tester stating which two contracts the system is expected to satisfy.
+
+\section*{Data and code availability}
+
+The versioned research package \cite{artifacts} contains the data, source programs in derived form, verification scripts, Lean proofs and instructions for rebuilding the figures. The offline supplement checks the recorded evidence using Python~3.12. Physical execution requires JDK~21, JFLAP~7.1 and the external files identified by revision and SHA-256 in the repository. Private classroom records and unpublished submissions are unnecessary. The public software sources are credited separately.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Gabriel Hurtado Avilés:} Conceptualization, Methodology, Supervision.
+
+\section*{Funding and competing interests}
+The study received no specific funding. The author declares no competing interests.
+
+\section*{Acknowledgements}
+The author thanks the students of the Theory of Computation course at Escuela Superior de Cómputo for their work on the classroom problem and Juan Diego Rico Espluga for publishing his analysis and revised implementation \cite{rico}.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+OpenAI Codex assisted with implementation, test execution, analysis, mathematical derivations, proof scripts, literature searches, writing, plotting and internal checks. Anthropic Claude supplied simulated critiques of earlier work. This working manuscript awaits the author's review and approval.
+
+\footnotesize\setlength{\bibsep}{3pt}
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}
