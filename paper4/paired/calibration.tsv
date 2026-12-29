@@ -1,0 +1,5 @@
+interpreter	word	verdict	steps	first_diff	last_diff	clean_data	changed_data
+trace	01	A	2	1	2	0:0,1:1	0:1,1:1
+rico	01	A	2	1	2	0:0,1:1	0:1,1:1
+cs154	01	A	2	1	2	0:0,1:1	0:1,1:1
+book	01	A	2	1	2	0:0,1:1	0:1,1:1
