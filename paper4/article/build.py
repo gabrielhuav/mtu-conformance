@@ -10,8 +10,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 SOURCES = ['main.tex', 'references.bib', *[f'fig{i}.pdf' for i in range(1,4)]]
-PDF = 'Paper-2-IST-v4.0.pdf'
-ZIP = 'Paper-2-IST-v4.0-LaTeX.zip'
+PDF = 'Paper-2-IST-v4.1.pdf'
+ZIP = 'Paper-2-IST-v4.1-LaTeX.zip'
 
 
 def compile_paper():

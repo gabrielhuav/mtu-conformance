@@ -42,6 +42,22 @@ def analyse():
     assert file.read_bytes()==out.getvalue().encode()
 
 
+def observation_counts():
+    from collections import Counter
+    with (HERE/'paired/runs.tsv').open(newline='') as stream:
+        records=list(csv.DictReader(stream,delimiter='\t'))
+    assert len(records)==4088 and sum(int(r['boundaries']) for r in records)==10108
+    extra=Counter(r['interpreter'] for r in records if r['last']!=r['exit'])
+    assert extra=={'trace':768,'rico':1022,'book':768,'cs154':1022}
+    with (HERE/'witness.csv').open(newline='') as stream:
+        cells=list(csv.DictReader(stream))
+    for cap, expected in [('452',(510,260,250)), ('1305',(277,267,10))]:
+        words=Counter(r['word'] for r in cells if r['cap']==cap)
+        freq=Counter(words.values())
+        assert (len(words),freq[2],freq[1])==expected
+    print('Boundary and witness counts verified.')
+
+
 def paired_baseline():
     old=table('cases.tsv')
     new=table('both.tsv')
@@ -68,4 +84,5 @@ def paired_baseline():
 if __name__=='__main__':
     if not __debug__:sys.exit('Enable assertions')
     analyse()
+    observation_counts()
     paired_baseline()

@@ -1,6 +1,6 @@
-# MTU conformance · Reproducibility package 4.0
+# MTU conformance · Reproducibility package 4.1
 
-This is the data and offline analysis supplement. It contains case records, projected observations, Python checks and Lean source files. Use the [versioned checkout](https://github.com/gabrielhuav/mtu-conformance/tree/v4.0) for the Java harnesses, XML generation, complete history of the experiments and associated documentation. You can perform the numerical checks below without a Git checkout, Java, Lean or a network connection.
+This is the data and offline analysis supplement. It contains case records, projected observations, Python checks and Lean source files. Use the [versioned checkout](https://github.com/gabrielhuav/mtu-conformance/tree/v4.1) for the Java harnesses, XML generation, complete history of the experiments and associated documentation. You can perform the numerical checks below without a Git checkout, Java, Lean or a network connection.
 
 ## Run the offline checks
 
@@ -25,9 +25,13 @@ No packages need to be installed. Leave assertions enabled. The script verifies 
 
 Read `paper4/design.md` and the individual study notes for case selection, stopping conventions and scope. Observations reused across analyses are not additional independent cases. Counts of physical transitions depend on the interpreter and the initialization protocol.
 
+## Additional checks in version 4.1
+
+The verifier replays the marginal and joint decisions for all 147 caps and both change directions. It checks an alternative 272-pair certificate in the completed log. It also recomputes the SemVer domain using Python 3.12 (Unicode 15.0), both scanner predictions and the audits from archived verdicts. The native Go and Python regex executions can be repeated separately with `python -I -S -B paper4/port/check.py --go go` from the extracted root. That step downloads a pinned Markdown specification and runs a standard-library Go helper. For an offline replay add `--spec PATH_TO_SEMVER_MD`.
+
 ## Scope of the verification
 
-A recount can identify contradictions in the recorded observations. It cannot certify the measurement code or repeat executions for which raw XML and Java tools are absent. In particular, the offline verifier evaluates the historical formula without running a symbolic XML proof. It checks the recorded flags of the external-program comparison without recreating every underlying tape. The full replay requires JDK 21, a separate copy of JFLAP 7.1, and hash-pinned third-party inputs documented in the [checkout](https://github.com/gabrielhuav/mtu-conformance/tree/v4.0/paper4). Use that checkout for commands which request an external program, an XML file, or a JAR.
+A recount can identify contradictions in the recorded observations. It cannot certify the measurement code or repeat executions for which raw XML and Java tools are absent. In particular, the offline verifier evaluates the historical formula without running a symbolic XML proof. It checks the recorded flags of the external-program comparison without recreating every underlying tape. The full replay requires JDK 21, a separate copy of JFLAP 7.1, and hash-pinned third-party inputs documented in the [checkout](https://github.com/gabrielhuav/mtu-conformance/tree/v4.1/paper4). Use that checkout for commands which request an external program, an XML file, or a JAR.
 
 The archive retains the study scripts and the Python helpers imported by the checks. The two older comparison files are reduced to their 574 classroom rows each. The transducer importer's `independent/plan.md` contains only the seven digests needed at import. Some original comments, legacy entry points and relative links in the accompanying source refer to files in the full checkout. The manuscript, third-party binaries, XML files and student submissions are outside this package.
 

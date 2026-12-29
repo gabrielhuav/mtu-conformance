@@ -1,5 +1,5 @@
 Faithful simulation exposes 240 task errors hidden by the old interpreter.
 A paired audit separates interpreter disagreements from source errors.
 Sharp bounds retain the known side of an incomplete pair of verdicts.
-Lean verifies the smallest verdict set sufficient to prove opposite gains.
-Two interpreters inherit all 270 errors of a published palindrome program.
+Lean verifies the minimum certificate theorem for opposing changes.
+Two interpreters inherit 270 palindrome errors on 2,047 inputs.
