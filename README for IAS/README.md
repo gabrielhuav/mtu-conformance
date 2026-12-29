@@ -2,7 +2,19 @@
 
 Corte de 29 de diciembre de 2026. Se trabaja en español y el artículo en inglés. Gabriel Hurtado Avilés es el autor propuesto. La apertura del proyecto solicitada por el autor abarca la distribución en GitHub. No implica envío editorial, acceso a Classroom para terceros, difusión de trabajos de alumnos ni una nueva licencia.
 
-## Versión de trabajo 3.2
+## Trabajo vigente · Artículo largo 4.0
+
+[Manuscrito en inglés](../paper4/article/Paper-2-IST-v4.0.pdf) · [Resumen en español](../paper4/LEEME.md) · [Fuentes](../paper4/article/main.tex) · [Ejecución y comprobaciones](../paper4/README.md) · [Versión pública](https://github.com/gabrielhuav/mtu-conformance/releases/tag/v4.0)
+
+El objetivo es un Research Paper para *Information and Software Technology*. El resultado central es un método para separar conformidad con el programa y corrección de la tarea cuando faltan veredictos. La comunicación breve 3.2 y sus mutaciones quedan como antecedente. Cualquier dictamen previo corresponde a la versión evaluada entonces.
+
+* **Origen y atribución.** Conservar el origen en el curso del autor, la MTU de Copstein y Melo y el diagnóstico y revisión públicos de Juan Diego Rico Espluga. El prototipo del proyecto, la caracterización del ejemplo, los teoremas y los experimentos se documentan aparte. No afirmar prioridad sobre entregas anteriores sin evidencia ni publicar material de alumnos.
+* **Distinción esencial.** En III-225 una MTU fiel debe aceptar `0101` con la tabla de tres reglas aunque la tarea pide rechazarla. El cambio de intérprete elimina 248 discrepancias y lleva los errores de tarea de 8 a 240. Exigir el blanco final modifica la tabla fuente. Cuatro intérpretes y dos versiones de la tabla aportan 4.088 ejecuciones y 10.108 observaciones, en un mismo ejemplo.
+* **Alcance.** El tope de 452 transiciones y el mínimo de 544 de 1.022 celdas corresponden a dos preguntas distintas sobre esas 511 entradas. Lean comprueba las cotas con referencias fijas y celdas binarias libres, el mínimo y el coste abstracto. No extender la certificación al motor JFLAP. El programa externo de palíndromos aporta 270 errores heredados entre 2.047 palabras, sin repetir la inversión de clasificación. Mantener separadas las predicciones y las comprobaciones posteriores del [diseño](../paper4/design.md).
+* **Reproducibilidad.** Usar la [herramienta CSV](../paper4/tool/README.md), el [paquete autónomo](../paper4/archive/README.md), el lanzador `paper4/replay.py` y el generador `paper4/article/build.py --regenerate`. Se comprobaron por separado el recuento sin conexión, la repetición física con las 13 entradas identificadas y las pruebas de Lean 4.12.0. No redistribuir JFLAP o las entradas de terceros en el ZIP. Para una versión distinta generar nuevas huellas y actualizar la referencia del artículo.
+* **Pendientes.** Revisar con el autor la interpretación de la clase, las pruebas, las afirmaciones de novedad, CRediT y la declaración de IA. Considerar una replicación independiente fuera del ecosistema JFLAP. Resolver licencia y depósito persistente antes del envío. GitHub proporciona una versión pública sin DOI. No se ha enviado el manuscrito a la revista.
+
+## Antecedente · 3.2
 
 [PDF y criterios editoriales](../ist-v3-2/README.md) · [Auditoría](../research-audit/README.md) · [Verificación completa](../research-audit/replay.md) · [Ejemplo de curso](../research-audit/curso.md) · [Historial](../HISTORIAL.md)
 
