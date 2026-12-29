@@ -1,0 +1,633 @@
+{
+  "catalog32": {
+    "n": 5966,
+    "pairs": {
+      "D": 1003,
+      "F": 1777,
+      "FC": 1787,
+      "T": 1787,
+      "E": 1799,
+      "A": 1807
+    },
+    "cells": {
+      "D": 398,
+      "F": 571,
+      "FC": 571,
+      "T": 571,
+      "E": 571,
+      "A": 571
+    },
+    "variants": {
+      "D": 39,
+      "F": 47,
+      "FC": 47,
+      "T": 47,
+      "E": 47,
+      "A": 47
+    },
+    "programs": {
+      "D": 36,
+      "F": 36,
+      "FC": 36,
+      "T": 36,
+      "E": 36,
+      "A": 36
+    },
+    "increment": {
+      "F-D": {
+        "n": 774,
+        "programs": 36,
+        "variants": {
+          "copy_0_1": 4,
+          "copy_0_X": 17,
+          "copy_1_0": 4,
+          "copy_1_X": 16,
+          "load_0_1": 16,
+          "move_L_R": 16,
+          "move_L_S": 24,
+          "move_R_L": 16,
+          "move_R_S": 38,
+          "move_S_L": 43,
+          "move_S_R": 43,
+          "read_00_SKIP": 16,
+          "read_01_BACK": 4,
+          "read_11_SKIP": 16,
+          "read_B1_BACK": 2,
+          "read_BB_SKIP": 16,
+          "update_00_1": 17,
+          "update_01_1": 17,
+          "update_10_0": 15,
+          "update_11_0": 35,
+          "write_00_1": 7,
+          "write_00_B": 11,
+          "write_00_X": 14,
+          "write_0B_0": 12,
+          "write_0B_1": 13,
+          "write_0B_X": 10,
+          "write_11_0": 32,
+          "write_11_B": 30,
+          "write_11_X": 26,
+          "write_1B_0": 17,
+          "write_1B_1": 32,
+          "write_1B_X": 14,
+          "write_B1_0": 12,
+          "write_B1_B": 14,
+          "write_B1_X": 6,
+          "write_BB_0": 33,
+          "write_BB_1": 47,
+          "write_BB_X": 33,
+          "write_XX_0": 12,
+          "write_XX_1": 12,
+          "write_XX_B": 12
+        }
+      },
+      "FC-F": {
+        "n": 10,
+        "programs": 1,
+        "variants": {
+          "update_01_1": 7,
+          "write_00_B": 2,
+          "write_11_B": 1
+        }
+      },
+      "T-FC": {
+        "n": 0,
+        "programs": 0,
+        "variants": {}
+      },
+      "E-T": {
+        "n": 12,
+        "programs": 1,
+        "variants": {
+          "copy_0_1": 6,
+          "copy_1_0": 6
+        }
+      },
+      "A-E": {
+        "n": 8,
+        "programs": 1,
+        "variants": {
+          "read_01_BACK": 6,
+          "write_00_1": 1,
+          "write_11_0": 1
+        },
+        "interior_cells": {
+          "pal/read_01_BACK": 6,
+          "pal/write_00_1": 1,
+          "pal/write_11_0": 1
+        }
+      }
+    }
+  },
+  "transducers32": {
+    "n": 9427,
+    "pairs": {
+      "D": 1579,
+      "F": 3906,
+      "FC": 3910,
+      "T": 3910,
+      "E": 3918,
+      "A": 3928
+    },
+    "cells": {
+      "D": 129,
+      "F": 260,
+      "FC": 260,
+      "T": 260,
+      "E": 260,
+      "A": 260
+    },
+    "variants": {
+      "D": 54,
+      "F": 73,
+      "FC": 73,
+      "T": 73,
+      "E": 73,
+      "A": 73
+    },
+    "programs": {
+      "D": 7,
+      "F": 7,
+      "FC": 7,
+      "T": 7,
+      "E": 7,
+      "A": 7
+    },
+    "increment": {
+      "F-D": {
+        "n": 2327,
+        "programs": 7,
+        "variants": {
+          "copy_0_1": 85,
+          "copy_1_0": 85,
+          "copy_1_X": 6,
+          "move_L_R": 101,
+          "move_L_S": 30,
+          "move_R_L": 92,
+          "move_R_S": 30,
+          "move_S_L": 59,
+          "move_S_R": 59,
+          "read_01_BACK": 86,
+          "read_0X_BACK": 3,
+          "read_10_BACK": 59,
+          "read_1X_BACK": 1,
+          "read_B0_BACK": 68,
+          "read_B1_BACK": 55,
+          "read_X0_BACK": 8,
+          "read_X1_BACK": 13,
+          "update_01_1": 8,
+          "update_10_0": 2,
+          "update_11_0": 41,
+          "write_00_1": 81,
+          "write_00_B": 64,
+          "write_00_X": 18,
+          "write_01_0": 62,
+          "write_01_B": 62,
+          "write_01_X": 36,
+          "write_0B_0": 22,
+          "write_0B_1": 22,
+          "write_0B_X": 7,
+          "write_0X_1": 1,
+          "write_0X_B": 2,
+          "write_10_1": 41,
+          "write_10_B": 41,
+          "write_10_X": 25,
+          "write_11_0": 93,
+          "write_11_B": 93,
+          "write_11_X": 29,
+          "write_1B_0": 22,
+          "write_1B_1": 31,
+          "write_1B_X": 13,
+          "write_1X_0": 1,
+          "write_1X_B": 2,
+          "write_B0_1": 40,
+          "write_B0_B": 37,
+          "write_B0_X": 35,
+          "write_B1_0": 44,
+          "write_B1_B": 43,
+          "write_B1_X": 39,
+          "write_BB_0": 111,
+          "write_BB_1": 111,
+          "write_BB_X": 111,
+          "write_X1_B": 9,
+          "write_XB_0": 20,
+          "write_XB_1": 20,
+          "write_XB_X": 20,
+          "write_XX_0": 14,
+          "write_XX_1": 14
+        }
+      },
+      "FC-F": {
+        "n": 4,
+        "programs": 1,
+        "variants": {
+          "write_0X_B": 2,
+          "write_1X_B": 2
+        }
+      },
+      "T-FC": {
+        "n": 0,
+        "programs": 0,
+        "variants": {}
+      },
+      "E-T": {
+        "n": 8,
+        "programs": 1,
+        "variants": {
+          "copy_0_1": 4,
+          "copy_1_0": 4
+        }
+      },
+      "A-E": {
+        "n": 10,
+        "programs": 1,
+        "variants": {
+          "write_00_B": 10
+        },
+        "interior_cells": {
+          "inc/write_00_B": 10
+        }
+      }
+    }
+  },
+  "unary32": {
+    "n": 1253,
+    "pairs": {
+      "D": 100,
+      "F": 366,
+      "FC": 377,
+      "T": 377,
+      "E": 379,
+      "A": 379
+    },
+    "cells": {
+      "D": 7,
+      "F": 134,
+      "FC": 143,
+      "T": 143,
+      "E": 145,
+      "A": 145
+    },
+    "variants": {
+      "D": 4,
+      "F": 10,
+      "FC": 11,
+      "T": 11,
+      "E": 11,
+      "A": 11
+    },
+    "programs": {
+      "D": 2,
+      "F": 36,
+      "FC": 36,
+      "T": 36,
+      "E": 36,
+      "A": 36
+    },
+    "increment": {
+      "F-D": {
+        "n": 266,
+        "programs": 36,
+        "variants": {
+          "erase_014": 28,
+          "erase_017": 28,
+          "erase_109": 28,
+          "flip_008": 2,
+          "move_L_R": 16,
+          "move_L_S": 24,
+          "move_R_L": 16,
+          "move_R_S": 38,
+          "move_S_L": 43,
+          "move_S_R": 43
+        }
+      },
+      "FC-F": {
+        "n": 11,
+        "programs": 4,
+        "variants": {
+          "erase_007": 2,
+          "erase_014": 4,
+          "erase_017": 4,
+          "flip_008": 1
+        }
+      },
+      "T-FC": {
+        "n": 0,
+        "programs": 0,
+        "variants": {}
+      },
+      "E-T": {
+        "n": 2,
+        "programs": 1,
+        "variants": {
+          "erase_014": 1,
+          "erase_017": 1
+        }
+      },
+      "A-E": {
+        "n": 0,
+        "programs": 0,
+        "variants": {},
+        "interior_cells": {}
+      }
+    }
+  },
+  "legacy_recovery": {
+    "invalid": 2031,
+    "physical_exits": 1240,
+    "same_verdict": 343,
+    "same_valid": 75,
+    "same_relative": 72,
+    "same_relative_and_steps": 71,
+    "same_T2_T3": 69,
+    "same_T2_T3_and_counts": 69,
+    "matching_prefix_interior": 69,
+    "interior_by_variant": {
+      "erase_095": 69
+    }
+  },
+  "prototype": {
+    "attempts": 16728,
+    "active": 4680,
+    "active_variants": 26,
+    "active_outcomes": {
+      "BOUND": 1335,
+      "complete": 3345
+    },
+    "active_complete": {
+      "n": 3345,
+      "pairs": {
+        "D": 2287,
+        "F": 3335,
+        "FC": 3345,
+        "T": 3345,
+        "E": 3345,
+        "A": 3345
+      },
+      "cells": {
+        "D": 2287,
+        "F": 3335,
+        "FC": 3345,
+        "T": 3345,
+        "E": 3345,
+        "A": 3345
+      },
+      "variants": {
+        "D": 15,
+        "F": 25,
+        "FC": 25,
+        "T": 25,
+        "E": 25,
+        "A": 25
+      },
+      "programs": {
+        "D": 204,
+        "F": 204,
+        "FC": 204,
+        "T": 204,
+        "E": 204,
+        "A": 204
+      },
+      "increment": {
+        "F-D": {
+          "n": 1048,
+          "programs": 204,
+          "variants": {
+            "move_L_R": 65,
+            "move_L_S": 68,
+            "move_R_L": 43,
+            "move_R_S": 117,
+            "read_B1_BACK": 15,
+            "update_01_1": 16,
+            "update_11_0": 139,
+            "write_11_0": 46,
+            "write_11_B": 91,
+            "write_11_X": 46,
+            "write_1B_0": 42,
+            "write_1B_1": 89,
+            "write_1B_X": 42,
+            "write_B1_0": 34,
+            "write_B1_B": 60,
+            "write_B1_X": 34,
+            "write_BB_0": 24,
+            "write_BB_1": 53,
+            "write_BB_X": 24
+          }
+        },
+        "FC-F": {
+          "n": 10,
+          "programs": 9,
+          "variants": {
+            "move_L_R": 2,
+            "move_L_S": 6,
+            "read_B1_BACK": 1,
+            "write_BB_1": 1
+          }
+        },
+        "T-FC": {
+          "n": 0,
+          "programs": 0,
+          "variants": {}
+        },
+        "E-T": {
+          "n": 0,
+          "programs": 0,
+          "variants": {}
+        },
+        "A-E": {
+          "n": 0,
+          "programs": 0,
+          "variants": {},
+          "interior_cells": {}
+        }
+      }
+    },
+    "short": {
+      "programs": 88,
+      "active": 2078,
+      "active_complete": 1430,
+      "scores": {
+        "D": 1077,
+        "F": 1427,
+        "FC": 1430,
+        "T": 1430,
+        "E": 1430,
+        "A": 1430
+      }
+    },
+    "long": {
+      "programs": 116,
+      "active": 2602,
+      "active_complete": 1915,
+      "scores": {
+        "D": 1210,
+        "F": 1908,
+        "FC": 1915,
+        "T": 1915,
+        "E": 1915,
+        "A": 1915
+      }
+    },
+    "invalid_inclusive_denominator": 3345,
+    "invalid_inclusive_FC": 1.0,
+    "FC_over_A": 1.0,
+    "F_over_A": 0.9970104633781763,
+    "bootstrap": {
+      "FC": [
+        1.0,
+        1.0
+      ],
+      "F": [
+        0.9948437582820217,
+        0.9988084599344653
+      ],
+      "undefined": 0
+    }
+  },
+  "unary": {
+    "attempts": 10200,
+    "active": 7536,
+    "active_variants": 42,
+    "active_outcomes": {
+      "BOUND": 615,
+      "INVALID": 5237,
+      "STUCK": 1267,
+      "complete": 417
+    },
+    "active_complete": {
+      "n": 417,
+      "pairs": {
+        "D": 0,
+        "F": 369,
+        "FC": 408,
+        "T": 410,
+        "E": 417,
+        "A": 417
+      },
+      "cells": {
+        "D": 0,
+        "F": 369,
+        "FC": 408,
+        "T": 410,
+        "E": 417,
+        "A": 417
+      },
+      "variants": {
+        "D": 0,
+        "F": 6,
+        "FC": 6,
+        "T": 6,
+        "E": 6,
+        "A": 6
+      },
+      "programs": {
+        "D": 0,
+        "F": 187,
+        "FC": 190,
+        "T": 190,
+        "E": 190,
+        "A": 190
+      },
+      "increment": {
+        "F-D": {
+          "n": 369,
+          "programs": 187,
+          "variants": {
+            "erase_007": 24,
+            "erase_109": 52,
+            "move_L_R": 65,
+            "move_L_S": 68,
+            "move_R_L": 43,
+            "move_R_S": 117
+          }
+        },
+        "FC-F": {
+          "n": 39,
+          "programs": 32,
+          "variants": {
+            "erase_007": 19,
+            "erase_109": 12,
+            "move_L_R": 2,
+            "move_L_S": 6
+          }
+        },
+        "T-FC": {
+          "n": 2,
+          "programs": 2,
+          "variants": {
+            "erase_007": 2
+          }
+        },
+        "E-T": {
+          "n": 7,
+          "programs": 7,
+          "variants": {
+            "erase_007": 7
+          }
+        },
+        "A-E": {
+          "n": 0,
+          "programs": 0,
+          "variants": {},
+          "interior_cells": {}
+        }
+      }
+    },
+    "short": {
+      "programs": 88,
+      "active": 3296,
+      "active_complete": 215,
+      "scores": {
+        "D": 0,
+        "F": 174,
+        "FC": 206,
+        "T": 208,
+        "E": 215,
+        "A": 215
+      }
+    },
+    "long": {
+      "programs": 116,
+      "active": 4240,
+      "active_complete": 202,
+      "scores": {
+        "D": 0,
+        "F": 195,
+        "FC": 202,
+        "T": 202,
+        "E": 202,
+        "A": 202
+      }
+    },
+    "invalid_inclusive_denominator": 5654,
+    "invalid_inclusive_FC": 0.07216130173328617,
+    "FC_over_A": 0.9784172661870504,
+    "F_over_A": 0.8848920863309353,
+    "bootstrap": {
+      "FC": [
+        0.964200477326969,
+        0.990632318501171
+      ],
+      "F": [
+        0.8502412676150405,
+        0.9164832580887886
+      ],
+      "undefined": 0
+    }
+  },
+  "external_recovery": {
+    "invalid": 5237,
+    "physical_exits": 3358,
+    "same_verdict": 478,
+    "same_valid": 107,
+    "same_relative": 94,
+    "same_relative_and_steps": 92,
+    "same_T2_T3": 91,
+    "same_T2_T3_and_counts": 91,
+    "matching_prefix_interior": 91,
+    "interior_by_variant": {
+      "erase_095": 91
+    }
+  },
+  "criterion": "met"
+}

@@ -1,0 +1,108 @@
+{
+  "bound": 32,
+  "micro_limit": 100000,
+  "models": {
+    "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+    "rico": "84603c60ae027fae9dfc357ec69cf77c8290c9d288591d76efc20efe146943b8",
+    "trace": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9"
+  },
+  "attempted": 83,
+  "admitted": 83,
+  "programs": 36,
+  "reference_views": 1124,
+  "total": 4150,
+  "active": 3180,
+  "status": {
+    "BOUND": 270,
+    "INVALID": 2031,
+    "STUCK": 578,
+    "complete": 1253,
+    "ref_bound": 18
+  },
+  "raw_end": {
+    "A": 1168,
+    "BOUND": 532,
+    "R": 1343,
+    "STUCK": 1107
+  },
+  "active_complete": 379,
+  "active_variants": 50,
+  "active_complete_variants": 11,
+  "pairs": {
+    "D": 100,
+    "F": 366,
+    "FC": 377,
+    "T": 377,
+    "E": 379,
+    "A": 379
+  },
+  "cells": {
+    "D": 7,
+    "F": 134,
+    "FC": 143,
+    "T": 143,
+    "E": 145,
+    "A": 145
+  },
+  "variants": {
+    "D": 4,
+    "F": 10,
+    "FC": 11,
+    "T": 11,
+    "E": 11,
+    "A": 11
+  },
+  "unscored_prefix_diff": 226,
+  "invalid": {
+    "reasons": {
+      "Cabeza fuera de bloque": 30,
+      "Cambio de extensión": 134,
+      "Cinta Rico": 1535,
+      "Estado Rico": 332
+    },
+    "raw_end": {
+      "A": 209,
+      "BOUND": 262,
+      "R": 1031,
+      "STUCK": 529
+    },
+    "first_phase": {
+      "STUCK": 166,
+      "step": 1865
+    },
+    "exits": {
+      "n": 1240,
+      "local_valid": 143,
+      "local_match": 72,
+      "local_errors": {
+        "Cabeza fuera de bloque": 30,
+        "Cinta Rico": 1067
+      }
+    },
+    "same_verdict": {
+      "n": 343,
+      "local_valid": 75,
+      "local_match": 72,
+      "local_errors": {
+        "Cinta Rico": 268
+      }
+    },
+    "different_verdict": {
+      "n": 825,
+      "local_valid": 68,
+      "local_match": 0,
+      "local_errors": {
+        "Cabeza fuera de bloque": 30,
+        "Cinta Rico": 727
+      }
+    },
+    "reference_bound": {
+      "n": 72,
+      "local_valid": 0,
+      "local_match": 0,
+      "local_errors": {
+        "Cinta Rico": 72
+      }
+    }
+  }
+}

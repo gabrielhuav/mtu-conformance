@@ -1,0 +1,36 @@
+case	edit	step	phase	state	head	data	moves	micro	result	incident
+count	clean	0	READY	00	0			9	A	-
+count	clean	1	READY	01	0		S	64	A	-
+count	clean	2	ACCEPT	10	0		SS	104	A	-
+count	guard	0	READY	00	0			9	A	-
+count	guard	1	ACCEPT	10	0		S	25	A	-
+history	clean	0	READY	00	0			9	A	-
+history	clean	1	READY	10	1		R	64	A	-
+history	clean	2	ACCEPT	11	0		RL	113	A	-
+history	guard	0	READY	00	0			9	A	-
+history	guard	1	READY	01	-1		L	41	A	-
+history	guard	2	ACCEPT	11	0		LR	81	A	-
+interior	clean	0	READY	00	0			9	A	-
+interior	clean	1	READY	01	0	0:1	S	64	A	-
+interior	clean	2	ACCEPT	10	0		SS	117	A	-
+interior	guard	0	READY	00	0			9	A	-
+interior	guard	1	READY	01	0	0:0	S	41	A	-
+interior	guard	2	ACCEPT	10	0		SS	81	A	-
+log_L	clean	0	READY	0	0			7	A	-
+log_L	clean	1	ACCEPT	1	-1		L	19	A	-
+log_L	log_L_R	0	READY	0	0			7	INVALID	-
+log_L	log_L_R	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4
+log_L	log_L_S	0	READY	0	0			7	INVALID	-
+log_L	log_L_S	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4
+log_R	clean	0	READY	0	0			7	A	-
+log_R	clean	1	ACCEPT	1	1		R	19	A	-
+log_R	log_R_L	0	READY	0	0			7	INVALID	-
+log_R	log_R_L	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4
+log_R	log_R_S	0	READY	0	0			7	INVALID	-
+log_R	log_R_S	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4
+log_S	clean	0	READY	0	0			7	A	-
+log_S	clean	1	ACCEPT	1	0		S	19	A	-
+log_S	log_S_L	0	READY	0	0			7	INVALID	-
+log_S	log_S_L	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4
+log_S	log_S_R	0	READY	0	0			7	INVALID	-
+log_S	log_S_R	1	INVALID	-	-	-	-	19	INVALID	java.lang.IllegalStateException: Physical head disagrees with T4

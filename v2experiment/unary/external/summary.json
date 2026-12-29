@@ -1,0 +1,105 @@
+{
+  "bound": 64,
+  "micro_limit": 100000,
+  "models": {
+    "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+    "rico": "84603c60ae027fae9dfc357ec69cf77c8290c9d288591d76efc20efe146943b8",
+    "trace": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9"
+  },
+  "attempted": 204,
+  "admitted": 204,
+  "programs": 204,
+  "reference_views": 5412,
+  "total": 10200,
+  "active": 7536,
+  "status": {
+    "BOUND": 615,
+    "INVALID": 5237,
+    "STUCK": 1267,
+    "complete": 3081
+  },
+  "raw_end": {
+    "A": 3559,
+    "BOUND": 936,
+    "R": 2880,
+    "STUCK": 2825
+  },
+  "active_complete": 417,
+  "active_variants": 42,
+  "active_complete_variants": 6,
+  "pairs": {
+    "D": 0,
+    "F": 369,
+    "FC": 408,
+    "T": 410,
+    "E": 417,
+    "A": 417
+  },
+  "cells": {
+    "D": 0,
+    "F": 369,
+    "FC": 408,
+    "T": 410,
+    "E": 417,
+    "A": 417
+  },
+  "variants": {
+    "D": 0,
+    "F": 6,
+    "FC": 6,
+    "T": 6,
+    "E": 6,
+    "A": 6
+  },
+  "unscored_prefix_diff": 642,
+  "invalid": {
+    "reasons": {
+      "Cabeza fuera de bloque": 114,
+      "Cambio de extensión": 337,
+      "Cinta Rico": 3970,
+      "Estado Rico": 816
+    },
+    "raw_end": {
+      "A": 478,
+      "BOUND": 321,
+      "R": 2880,
+      "STUCK": 1558
+    },
+    "first_phase": {
+      "STUCK": 408,
+      "step": 4829
+    },
+    "exits": {
+      "n": 3358,
+      "local_valid": 401,
+      "local_match": 94,
+      "local_errors": {
+        "Cabeza fuera de bloque": 114,
+        "Cinta Rico": 2843
+      }
+    },
+    "same_verdict": {
+      "n": 478,
+      "local_valid": 107,
+      "local_match": 94,
+      "local_errors": {
+        "Cinta Rico": 371
+      }
+    },
+    "different_verdict": {
+      "n": 2880,
+      "local_valid": 294,
+      "local_match": 0,
+      "local_errors": {
+        "Cabeza fuera de bloque": 114,
+        "Cinta Rico": 2472
+      }
+    },
+    "reference_bound": {
+      "n": 0,
+      "local_valid": 0,
+      "local_match": 0,
+      "local_errors": {}
+    }
+  }
+}

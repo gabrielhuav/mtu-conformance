@@ -1,0 +1,11 @@
+{
+  "same_verdict": 343,
+  "same_snapshots": 69,
+  "also_counter": 69,
+  "also_micro": 69,
+  "also_interior_with_matching_prefix": 69,
+  "interior_by_variant": {
+    "erase_095": 69
+  },
+  "also_isolated_missing_separator_at_first_invalid_boundary": 69
+}

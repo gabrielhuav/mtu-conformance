@@ -1,0 +1,55 @@
+{
+  "model": "fcf895c0473b93b0962632c863e1823ddf929f3a259d2671703cbce046cb05c9",
+  "jar": "a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406",
+  "manifest": "9f410e3d6e7012d081a96a22200d45b273b26d1d62325f66095c90b82ee0ea72",
+  "bound": 64,
+  "micro_limit": 100000,
+  "programs": 204,
+  "variants": 82,
+  "clean_views": 5412,
+  "clean_disagreements": 0,
+  "infected": 4680,
+  "incidents": 0,
+  "pooled": {
+    "attempts": 16728,
+    "active": 4680,
+    "active_variants": 26,
+    "status": {
+      "complete": 15393,
+      "BOUND": 1335
+    },
+    "active_status": {
+      "complete": 3345,
+      "BOUND": 1335
+    },
+    "active_complete": 3345,
+    "detections": {
+      "D": 2287,
+      "F": 3335,
+      "FC": 3345,
+      "T": 3345,
+      "E": 3345,
+      "A": 3345
+    },
+    "detected_variants": {
+      "D": 15,
+      "F": 25,
+      "FC": 25,
+      "T": 25,
+      "E": 25,
+      "A": 25
+    },
+    "detected_programs": {
+      "D": 204,
+      "F": 204,
+      "FC": 204,
+      "T": 204,
+      "E": 204,
+      "A": 204
+    },
+    "open_prefix_diff": 1335,
+    "checks": 450239,
+    "disagreements": 0,
+    "max_micro": 8885
+  }
+}

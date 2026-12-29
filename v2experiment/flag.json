@@ -1,0 +1,51 @@
+{
+  "legacy": {
+    "same_decision": 622,
+    "invalid_same_decision": 343,
+    "equal_exit": 69,
+    "equal_exit_invalid": 69,
+    "flagged": 69,
+    "missing_separator_only": 69,
+    "distinct_programs": 29,
+    "by_edit": {
+      "erase_095": 69
+    },
+    "first_bad_steps": {
+      "1": 29,
+      "2": 4,
+      "3": 9,
+      "4": 19,
+      "5": 4,
+      "6": 3,
+      "7": 1
+    }
+  },
+  "external": {
+    "same_decision": 895,
+    "invalid_same_decision": 478,
+    "equal_exit": 91,
+    "equal_exit_invalid": 91,
+    "flagged": 91,
+    "missing_separator_only": 91,
+    "distinct_programs": 91,
+    "by_edit": {
+      "erase_095": 91
+    },
+    "first_bad_steps": {
+      "38": 1,
+      "32": 23,
+      "3": 25,
+      "20": 1,
+      "6": 2,
+      "1": 15,
+      "46": 3,
+      "36": 3,
+      "7": 1,
+      "4": 3,
+      "2": 2,
+      "34": 8,
+      "5": 3,
+      "40": 1
+    }
+  }
+}
