@@ -55,6 +55,13 @@ for path, counts in [
     assert max(int(x['first']) for x in extra) <= 4
     computed = (len(ok),d,f,t,e,a,excluded,len(variants))
     assert computed == counts, (path, computed)
+    if 'u_steps' in data[0]:
+        prefix = [x for x in data if x['terminal']=='NA' and x['prefix_diff']=='1']
+        early = [x for x in prefix if int(x['first'])>min(int(x['u_steps']),int(x['ref_steps']))]
+        assert all(x['u_end']=='REJECT' and x['ref_end']=='READY'
+                   and int(x['first'])==int(x['u_steps'])+1 for x in early)
+        breakdown = {'pairs.tsv':(540,24),'pairs32.tsv':(663,16),'pairs64.tsv':(503,2)}
+        assert (len(prefix)-len(early),len(early)) == breakdown[Path(path).name]
     print('Table 3:', path, 'D/F/T/E/A', d,f,t,e,a,'interior',a-e)
     if path.startswith('architecture'):
         assert Counter(x['status'] for x in data) == {
@@ -69,6 +76,9 @@ for path, counts in [
             part = [x for x in ok if x['program']==program]
             gain = sum(x['program']==program and x['first']!='0' for x in extra)
             assert (len(part),number(part,'terminal'),number(part,'all'),gain) == values
+            endpoints = number(part,'terminal') + sum(x['program']==program and x['first']=='0'
+                                                     for x in extra)
+            assert endpoints == values[2]-values[3]
         print('Table 4: seven transducers verified.')
     if path.startswith('replication') or 'pairs32' in path:
         assert number(ok,'every2') == a and number(ok,'every4') == a-2

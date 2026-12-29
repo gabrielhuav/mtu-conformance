@@ -33,11 +33,11 @@
  addressline={Av. Juan de Dios Bátiz s/n, esq. Av. Miguel Othón de Mendizábal, Gustavo A. Madero},
  city={Mexico City},postcode={07738},country={Mexico}}
 \begin{abstract}
-\lead{Context}An interpreter can conceal a wrong write by overwriting it later.
-\par\lead{Objectives}We ask which checks expose recovered discrepancies and when transition counts distinguish logically identical executions.
-\par\lead{Methods}We aligned four universal Turing machines in JFLAP, compared five nested checks on variants of two interpreters and formalized a conditional cost identity in Lean.
-\par\lead{Results}The four interpreters matched 2,210 configurations on 877 cases. Checking the final configuration revealed 774 more discrepancies than acceptance alone in one panel. Beyond both endpoints and movement history, interior checks revealed additional discrepancies in 8 of 5,966, 10 of 9,427 and 0 of 1,253 evaluable pairs. Full traces and history-sensitive terminal records identified the same variants among completed pairs. The identity predicted all 380 same-action cost gaps and all 380 gaps in controls with incorrect writes.
-\par\lead{Conclusion}Interior checks localized transient errors on specific inputs. Matching costs could not certify tape contents.
+\lead{Context}A later write can conceal an interpreter error.
+\par\lead{Objectives}We test when intermediate checks or transition counts reveal hidden errors.
+\par\lead{Methods}We aligned four universal machines in the JFLAP simulator, compared five checks on two interpreters with injected faults and formalized a conditional cost identity in Lean.
+\par\lead{Results}All four matched 2,210 configurations on 877 cases. In the catalog, the final configuration exposed 774 more discrepancies than acceptance alone. Beyond both endpoints and movement history, interior checks added 8 detections in 5,966 completed, decodable catalog pairs and 10 in 9,427 transducer pairs. They added none for the unary interpreter, where only 1,253 of 4,150 pairs qualified. Full traces and history-sensitive terminal records identified the same variants. Costs matched predictions in 380 same-action pairs and 380 wrong-write controls.
+\par\lead{Conclusion}Interior checks localized transient errors. Matching costs could not certify tape contents.
 \end{abstract}
 \begin{keyword}
 Differential testing \sep Test oracles \sep Mutation testing \sep Universal Turing machines \sep Operational semantics \sep JFLAP
@@ -71,7 +71,7 @@ Memon and Xie \cite{memon} distinguish transient and persistent errors across ev
 
 \lead{What to align.}Differential monitoring and testing of language implementations compare executable accounts of behavior \cite{monitor,jest,polito}. Simulation relations permit several target steps for one source step \cite{leroy}. Universal machines in JFLAP \cite{rodger,sumitha}, design methods for multitape machines \cite{morazan} and formalizations of machine simulation \cite{asperti,forster} supply related models. The comparison here requires identifying an observable boundary inside each implementation, including one in which a stationary action expands into two moving steps.
 
-Our contribution is an executable comparison that separates final state, movement history, initialization and interior views on the same pairs. We relate the remaining, logically invisible path changes to an exact search-cost identity and test its converse with deliberately wrong writes. The study estimates the yield of these checks on fixed suites. It makes no claim that transient masking itself is new.
+Our contribution is an executable comparison that separates final state, movement history, initialization and interior views on the same pairs. We relate the remaining, logically invisible path changes to an exact search-cost identity and test whether the predicted cost gap alone can certify a write. The study estimates the yield of these checks on fixed suites. It makes no claim that transient masking itself is new.
 
 \section{The proposed four-tape interpreter}
 \subsection{Machine and input}
@@ -89,12 +89,14 @@ The interpreter $U$ has 20 control states and 100 transitions. Its four tapes ha
 \]
 Each record has length $\ell=2b+6$. The encoder checks identifiers, symbols, directions, uniqueness of keys and absence of outgoing rules from finals. The interpreter assumes well-formed input. The remaining tapes start blank. Figure~\ref{fig:1} shows a search boundary after the first rule of the course machine.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering\includegraphics[width=\linewidth]{fig1.pdf}
 \caption{The four tapes after one simulated rule on \code{0101}. Each triangle marks a head. Hollow squares indicate blanks. T1 shows the first record of the program. The strip below the tapes gives the state and cumulative physical transitions, with the displayed boundary highlighted. T2 still contains the entire word. OpenAI Codex assisted with the plotting code.}\label{fig:1}
 \end{figure}
 \subsection{Simulation invariant}
-At a search boundary T1 points to the first record or the terminator. T2 represents $T$ relative to its initial head position. T3 points to the first bit of $u(q)$. T4 points immediately beyond $\tau$. Initialization copies $w$, returns to its start, loads the identifier and reads the initial flag. The invariant also covers the empty word and an initially accepting state.
+Use fixed physical coordinates with the initial T2 head at zero. Initialization marks this cell, copies $w$ to positions $1,\ldots,|w|$, erases the marker on the return sweep and places the head at position one. Thus logical zero is physical one, even for the empty word. At every completed boundary, $\mathrm{T2}[1+z]=T(z)$ for $z\in\mathbb{Z}$ and the T2 head is at $1+h$. T3 contains $u(q)$ with its head on the first bit. T4 points immediately beyond $\tau$.
+
+T1 remains unchanged. At \code{READY} its head points to the first record or the terminator. At \code{ACCEPT} the projection ignores its position. At \code{REJECT} it points to the terminator. Initialization loads the identifier and reads the initial flag, so a final initial state accepts without a search.
 
 \subsection{Preservation and observation boundaries}
 \lead{Proposition 1.}For well-formed encodings, the logical projection of $U$ preserves each finite source prefix, both halting outcomes and divergence.
@@ -114,9 +116,9 @@ The prototype checks the physical displacement against T4. For the other models,
 
 \section{Experimental design}
 \subsection{Four implementations in one engine}
-We ran JFLAP 7.1 using its Java step simulator. A microstep is one effective transition of the interpreter, irrespective of the number of tapes. A repeated identical successor counts once. A halted copy is discarded. Distinct successors invalidate the deterministic protocol. An ordinary one-tape execution in JFLAP cross-checks the decision and step count of the Python reference in the main comparison. The reference also supplies the logical configurations.
+We ran JFLAP 7.1 \cite{jflap} using its Java step simulator. A microstep is one effective transition of the interpreter, irrespective of the number of tapes. A repeated identical successor counts once. A halted copy is discarded. Distinct successors invalidate the deterministic protocol. An ordinary one-tape execution in JFLAP cross-checks the decision and step count of the Python reference in the main comparison. The reference also supplies the logical configurations.
 
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \caption{Decoding one rule boundary. The number of internal transitions may vary.}\label{tab:1}
 \centering\small\setlength{\tabcolsep}{2.5pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.235\linewidth}>{\raggedright\arraybackslash}p{.305\linewidth}>{\raggedright\arraybackslash}p{.395\linewidth}@{}}
@@ -158,7 +160,7 @@ The unit is one program, input and variant. After checking that the clean interp
 
 $T$ is history-sensitive. In the unary implementation the movements are reconstructed from successive positions. We added $E$ retrospectively by inspecting the first divergent view among $A$-only detections relative to $T$. The main mutation analyses use a limit of 32 simulated steps and 100,000 internal transitions. A nonfinal ready state at the cutoff leaves the outcome open. We report prefix differences separately. A second analysis extends the same transducer runs to 64 steps. We count each detected variant once per panel regardless of how many inputs distinguish it.
 
-\lead{Pairing rule.}Let $P$ contain the pairs with two completed, decodable runs. Write $V_k$ for the state, sparse tape and head position after $k$ source actions, including $V_0$ immediately after loading. For a pair with equal terminal records, the lengths and moves coincide. Put $D_p=\{k: V_k^{\rm ref}\ne V_k^{\rm var}\}$. For any set $S$ of sampled indices, checking $T$ and the views in $S$ detects such a pair exactly when $D_p\cap S$ is nonempty. This follows by equality of every retained field outside $D_p$. It also explains how we reconstruct $E$ from the stored first difference. A pair detected by $T$ is already detected by $E$. Otherwise $E$ fires precisely when the first difference has index zero.
+\lead{Pairing rule.}Let $P$ contain the pairs with two completed, decodable runs. Write $V_k$ for the state, sparse tape and head position after $k$ source actions, including $V_0$ immediately after loading. For a pair $p\in P$ with equal terminal records, the lengths and moves coincide. Put $D_p=\{k: V_k^{\rm ref}\ne V_k^{\rm var}\}$. For any set $S$ of sampled indices, checking $T$ and the views in $S$ detects such a pair exactly when $D_p\cap S$ is nonempty. This follows by equality of every retained field outside $D_p$. It also explains how we reconstruct $E$ from the stored first difference. A pair detected by $T$ is already detected by $E$. Otherwise $E$ fires precisely when the first difference has index zero.
 
 For a periodic check at multiples of $d\geq1$, a contiguous interval $[u,v]$ of discrepancies is sampled if and only if $d\lceil u/d\rceil\leq v$. This is the least multiple of $d$ at or after $u$. Thus an interval of length at least $d$ is sufficient for detection, while a shorter interval may or may not be sampled. We use this observation below to interpret the increment task. It gives no bound on the duration of an arbitrary error.
 
@@ -166,7 +168,7 @@ For a periodic check at multiples of $d\geq1$, a contiguous interval $[u,v]$ of 
 \subsection{RQ1. Agreement on source configurations}
 All four implementations reproduced the reference decisions and all 1,333 source steps in the left/right panel. Adding the initial view per case yields 2,210 logical configurations per interpreter. There were 442 accepting and 435 nonaccepting runs. On 357 inputs the first rule was already undefined. This concentration of short runs matters when interpreting the transition totals in Table~\ref{tab:2}.
 
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \caption{Effective JFLAP transitions across the same 877 program--input pairs.}\label{tab:2}
 \centering\footnotesize\setlength{\tabcolsep}{2.5pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
@@ -185,7 +187,7 @@ The stationary panel gave 16 acceptances and 16 nonacceptances. Each implementat
 
 Figure~\ref{fig:2} illustrates the two-write example. The stationary move keeps the head fixed. Both executions end with the same state, position, tape and movement history. Only the value after the first write exposes the change.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering\includegraphics[width=\linewidth]{fig2.pdf}
 \caption{A transient write discrepancy on the same tape cell. Each box shows the observed symbol at one source boundary. Both rows execute two stationary moves ($S$). The persistent edit is visible only after the first step. The values come from the paired pilot trace. OpenAI Codex assisted with the plotting code.}\label{fig:2}
 \end{figure}
@@ -200,7 +202,7 @@ The published palindrome table accepted \code{0010} and \code{1011}. Both contra
 We changed the destination of line 37 in \code{palindrome2.txt} from \code{5i} to \code{4i}, preserving the leftward scan. No disagreement with the palindrome predicate remained on those 511 words. This is a bounded repair check. The alternative is a local hypothesis about the intended palindrome predicate. We do not modify the external repository. Among the 2,442 variant pairs with comparable outcomes for both versions on the original 31 words, the corrected program retained the 20 additional $A$ detections over $T$ and added eight. This sensitivity analysis is separate from the main results.
 
 \subsection{RQ2. Which observations change the verdict?}
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \caption{Matched detections by information retained. Counts are cumulative within a row.}\label{tab:3}
 \centering\footnotesize\setlength{\tabcolsep}{2.5pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
@@ -217,32 +219,34 @@ Unary / 32 & 4,150 & 1,253 & 100 & 366 & 377 & 379 & 379\\
 
 As Table~\ref{tab:3} shows, the largest increment in the catalog came from looking at the final configuration. This distinguished 774 pairs beyond the decision, or 12.97 percentage points of the evaluable pairs. Distinct variants detected rose from 39 to 47. History added ten more pairs. Of the next 20 discrepancies, 12 were visible at initialization and eight required an interior view. All 20 occurred on the palindrome task, across ten words and five variants. Twelve involved copying, six involved matching and two involved writing.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering\includegraphics[width=\linewidth]{fig3.pdf}
 \caption{Additional detections beyond the history-sensitive terminal check at 32 steps. The left column counts discrepancies already present after loading. The right counts those requiring an interior view. A pair contributes at most once. The axes use the same scale, in pairs, across the three panels. OpenAI Codex assisted with the plotting code.}\label{fig:3}
 \end{figure}
 As summarized in Figure~\ref{fig:3}, the gain from interior checks was $8/5966$ (0.13 percentage points) in the catalog and $10/9427$ (0.11) for transducers. In both panels $T$ and $A$ identified precisely the same sets of variants, 47 and 73 respectively. Both identified 11 in the unary panel. A new witness on a particular input is different from discovering an additional defective interpreter.
 
 \subsection{Missing outcomes}
-In the catalog, 564 of 840 censored pairs already disagreed on a common prefix. Among transducers the corresponding count was 679 of 987 at 32 steps. Extending to 64 reduced the number censored to 561 without changing the 18 extra detections. Permitting evidence from excluded prefixes reveals three additional variants in each prototype panel and one in the unary panel. This answers a different question from conditional terminal detection.
+In censored prototype runs we compared successive events up to the shorter log. An exit on a missing rule is an event at the current index. A variant may therefore report an exit when the reference performs another step. We distinguish these early exits from differences at equal source indices.
+
+At 32 steps, 564 of 840 censored catalog pairs differed in the event log. Of those, 540 differed at equal indices and 24 first differed through an early exit. For the transducers, 679 of 987 censored pairs differed, with 663 at equal indices and 16 early exits. Extending the same runs to 64 steps left 561 censored pairs, with 503 equal-index differences and two early exits. The 18 additional detections on completed pairs were unchanged. Permitting evidence from excluded prefixes reveals three additional variants in each prototype panel and one in the unary panel. This answers a different question from conditional terminal detection.
 
 Only 30.2\% of unary attempts were evaluable. Of the others, 2,031 produced an invalid view, 578 became stuck without an earlier invalid view and 288 reached a bound. Among these excluded pairs, 226 already differed on a valid prefix. The comparison across implementations is descriptive because the exclusions can depend on the fault.
 
 \subsection{A closer look at recovery}
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \caption{Transducers at 32 steps. The final column counts the gain over both endpoints.}\label{tab:4}
 \centering\small\setlength{\tabcolsep}{2.5pt}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
-Task & Inputs & Evaluable & $T$ & $A$ & $A-E$\\ \midrule
-Binary increment & 30 & 2,346 & 791 & 801 & 10\\
-Unary duplication & 4 & 156 & 44 & 44 & 0\\
-Unary addition & 9 & 729 & 276 & 276 & 0\\
-Unary subtraction & 10 & 456 & 198 & 198 & 0\\
-Reversal & 14 & 1,030 & 581 & 581 & 0\\
-Insertion & 30 & 2,340 & 964 & 964 & 0\\
-Deletion & 30 & 2,370 & 1,056 & 1,064 & 0\\ \midrule
-Total & 127 & 9,427 & 3,910 & 3,928 & 10\\
+Task & Inputs & Evaluable & $T$ & $E$ & $A$ & $A-E$\\ \midrule
+Binary increment & 30 & 2,346 & 791 & 791 & 801 & 10\\
+Unary duplication & 4 & 156 & 44 & 44 & 44 & 0\\
+Unary addition & 9 & 729 & 276 & 276 & 276 & 0\\
+Unary subtraction & 10 & 456 & 198 & 198 & 198 & 0\\
+Reversal & 14 & 1,030 & 581 & 581 & 581 & 0\\
+Insertion & 30 & 2,340 & 964 & 964 & 964 & 0\\
+Deletion & 30 & 2,370 & 1,056 & 1,064 & 1,064 & 0\\ \midrule
+Total & 127 & 9,427 & 3,910 & 3,918 & 3,928 & 10\\
 \bottomrule
 \end{tabular*}
 \par\smallskip\begin{minipage}{\linewidth}\footnotesize The first two tasks come from Massaioli \cite{massaioli}. The other five come from Robertson \cite{robertson}. Three variants across 18 inputs account for all gains over $T$.\end{minipage}
@@ -267,7 +271,7 @@ For the prototype, initialization on $m$ physical input cells costs $2m+2b+5$ tr
 \]
 The position-dependent term is the return to the beginning of the table. These prices count control transitions for this implementation. For instance, on \code{0101} initialization takes $17$ transitions. Choosing the first record costs $6(2)+10+10=32$. In the next search the first disagreement is at bit two and the next is at the symbol. The cost is $(10+2)+(10+3)+(4(2)+8)=41$, giving the observed cumulative count of 90. These phase costs are inputs to the following result.
 
-\textbf{Proposition 2.} Compare two searches on the same table, changing only the symbol-match predicate. Suppose the alternative preserves all original matches. At every configuration reached on the baseline up to a finite budget, suppose both searches fail or select the same write, direction and destination. Then both runs have identical logical views and $C_{\rm base}=C_{\rm alt}+\sum_t\Delta_t$, where selecting $i$ instead of $j$ gives
+\textbf{Proposition 2.} Start both runs in the same configuration, with the same table and the same budget of simulated source actions. Change only the symbol-match predicate. Suppose the alternative preserves all original matches. At every configuration reached on the baseline up to a finite budget, suppose both searches fail or select the same write, direction and destination. Then both runs have identical logical views and $C_{\rm base}=C_{\rm alt}+\sum_t\Delta_t$, where selecting $i$ instead of $j$ gives
 \[
  \Delta_t=\sum_{k=i}^{j-1}(\ell+p_k)+
   \begin{cases}0 &\text{if the action accepts},\\
@@ -275,19 +279,19 @@ The position-dependent term is the return to the beginning of the table. These p
 \]
 Equal selections and joint failures give zero. Every strict advance saves transitions.
 
-\lead{Proof.}A baseline match at $j$ is available to the alternative, so its first match has $i\leq j$. The comparisons before $i$ fail in both searches and form a common prefix with identical prices. Removing it leaves exactly the indicated sum of failures. The difference of selected costs is zero on acceptance and $(j-i)\ell$ on continuation. If both fail they scan the same records. Equal actions give equal successor data, state, head and history. Induction on the remaining budget adds the savings. An already final state, or a ready state with zero remaining budget, needs no search. Joint failure adds an identical rejection observation. Initialization cancels. \hfill$\square$
+\lead{Proof.}A baseline match at $j$ is available to the alternative, so its first match has $i\leq j$. The comparisons before $i$ fail in both searches and form a common prefix with identical prices. Removing it leaves exactly the indicated sum of failures. The difference of selected costs is zero on acceptance and $(j-i)\ell$ on continuation. If both fail they scan the same records. Equal actions give equal successor data, state, head and history. Induction on the remaining budget adds the savings. An already final state, or a ready state with zero remaining budget, needs no search. Joint failure adds an identical rejection observation. Initialization cancels. A common bound on physical transitions could stop the runs at different source steps and is outside this claim. \hfill$\square$
 
 \subsection{Assurance boundary}
-In Lean 4.12 the predicates \code{Extends} and \code{Aligned} express the two hypotheses. The theorems \code{first\_match}, \code{earlier\_cost} and \code{trace\_cost} connect list search to the additive identity on traces with integer-indexed tapes. State indices must fit the width for the bit interpretation. Separate proofs address abstract simulation and blocks. The XML phase prices have a mathematical derivation and executable checks. The 18,000 typed local checks of the XML do not constitute a machine-checked refinement of the Java engine.
+In Lean 4.12.0 \cite{lean} the predicates \code{Extends} and \code{Aligned} express the two hypotheses. The theorems \code{first\_match}, \code{earlier\_cost} and \code{trace\_cost} connect list search to the additive identity on traces with integer-indexed tapes. State indices must fit the width for the bit interpretation. Separate proofs address abstract simulation and blocks. The XML phase prices have a mathematical derivation and executable checks. The 18,000 typed local checks of the XML do not constitute a machine-checked refinement of the Java engine.
 
-\subsection{Testing the identity and its converse}
-\lead{Concatenation.}A variant admits a zero record on a blank in state 3. Both records write one, move left and enter state 4. In the adapter's order $0,1,\blank$, records 7 and 9 have two intervening failures counted from record 7. With $b=3$, $\ell=12$ and $p_7=p_8=4$, selecting the earlier record saves $2(12+4)+2(12)=56$ transitions. We derived this prediction after examining coverage and before replaying the cost counters.
+\subsection{Testing the identity against wrong-write controls}
+\lead{Concatenation.}A modified guard admits a zero record on a blank whenever the state identifier matches. All observed earlier selections for concatenation occurred in state 3. Both records write one, move left and enter state 4. In the adapter's order $0,1,\blank$, the baseline discards records 7 and 8 before selecting record 9. With $b=3$, $\ell=12$ and $p_7=p_8=4$, selecting the earlier record saves $2(12+4)+2(12)=56$ transitions. We derived this prediction after examining coverage and before replaying the cost counters.
 
 Across 12 completed pairs and six bounded prefixes, the 31 earlier selections saved 1,736 transitions. A post hoc replay preserved the published order $1,0,\blank$. The relevant records were then 8 and 9. The saving fell to 28 per selection, or 868 in total. All 414 aligned views remained equal. The count depends on serialization even for a fixed program and input.
 
 Figure~\ref{fig:4} shows the two serializations. The earlier record occupies a different position even though its action is unchanged.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering\includegraphics[width=\linewidth]{fig4.pdf}
 \caption{Record order in the concatenation replay. The baseline selects the blank record (\code{B}). A modified guard accepts the zero record on the same blank. Savings are physical transitions per earlier selection across 31 hits in 18 inputs. OpenAI Codex assisted with the plotting code.}\label{fig:4}
 \end{figure}
@@ -299,7 +303,7 @@ In 380 matched controls we changed the earlier write. Every control differed log
 \subsection{Online checking cost}
 In an exploratory experiment we checked selected views against a stored oracle during 759 clean pilot runs (136,629 transitions per batch). We excluded oracle construction, model loading and trace export. Origin tracking and transition counting were common to all modes.
 
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \caption{Whole-batch medians. Allocation measures bytes allocated by the executing thread.}\label{tab:5}
 \centering\footnotesize\setlength{\tabcolsep}{2.5pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
