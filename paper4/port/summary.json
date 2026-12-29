@@ -1,0 +1,72 @@
+{
+  "Go": {
+    "H": -5363,
+    "S": -5363,
+    "errors": {
+      "new": {
+        "sim": 5363,
+        "task": 5363
+      },
+      "old": {
+        "sim": 0,
+        "task": 0
+      }
+    },
+    "minimum": null,
+    "n": 15944
+  },
+  "Python": {
+    "H": -5363,
+    "S": 5363,
+    "errors": {
+      "new": {
+        "sim": 0,
+        "task": 5363
+      },
+      "old": {
+        "sim": 5363,
+        "task": 0
+      }
+    },
+    "minimum": 21164,
+    "n": 15944
+  },
+  "strata": {
+    "ASCII": {
+      "ascii": 0,
+      "both": 0,
+      "full": 0,
+      "go": 0,
+      "n": 2521,
+      "py": 0,
+      "valid": 151
+    },
+    "LF": {
+      "ascii": 3,
+      "both": 0,
+      "full": 0,
+      "go": 0,
+      "n": 20,
+      "py": 3,
+      "valid": 0
+    },
+    "decimal": {
+      "ascii": 0,
+      "both": 0,
+      "full": 5360,
+      "go": 0,
+      "n": 13400,
+      "py": 5360,
+      "valid": 0
+    },
+    "seed": {
+      "ascii": 0,
+      "both": 0,
+      "full": 0,
+      "go": 0,
+      "n": 3,
+      "py": 0,
+      "valid": 3
+    }
+  }
+}
