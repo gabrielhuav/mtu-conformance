@@ -2,7 +2,13 @@
 
 Última consolidación del 28 de diciembre de 2026. Proyecto privado de investigación. El idioma de colaboración es español y el del manuscrito es inglés. El autor propuesto y de correspondencia es Gabriel Hurtado Avilés.
 
-## Estado actual · Tercera ronda en Fable
+## Corte vigente · 3.1 tras revisión menor
+
+Usar [el manuscrito y la documentación 3.1](../ist-v3-1/README.md). La tercera ronda de Fable dio revisión menor y se contestó en [S1–S4](../ist-v3-1/RESPUESTA.md). Se entregó la corrección en la misma conversación para confirmación de cierre con los tres controles internos sobre la huella CC153357…FBB. No duplicar solicitudes. Los materiales y las pruebas de la versión 3 permanecen intactos.
+
+En 331 controles limpios, la fila 45 solo lee el margen izquierdo y la 110 nunca se ejecuta. En las copias alteradas hay 533 lecturas interiores por 110 y 444 por 45. Se ha verificado tolerancia local de un hueco provocado por una edición experimental. No atribuir una intención de diseño ni un defecto de esa clase al estudiante. Conservar la referencia a su corrección E2. Antes de cualquier envío real consultar las [verificaciones personales pendientes](../ist-v3-1/REVISION_AUTOR.md).
+
+## Antecedente · Tercera ronda en Fable
 
 Usar la [versión 3](../ist-v3/README.md) y la [respuesta a la revisión mayor](../ist-v3/RESPUESTA.md). La segunda ronda retiró el rechazo. Se comprobó la ruta física de restauración de las filas XML 45 y 47 a la 72. De 375 huecos se repararon 286. En los siete transductores, las 117 terminaciones emparejadas de la edición experimental erase_095 ocultaron una violación interior. Conservar por separado los dos paneles. La [guía](../v3experiment/README.md) documenta qué datos se pueden verificar sin JFLAP.
 

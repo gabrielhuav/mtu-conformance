@@ -1,0 +1,5 @@
+Only six of 42 activated unary edits entered a decoded trace comparison.
+An edit left 91 physical exits unchanged despite an interior tape violation.
+A replay traced how later writes restored the missing separator.
+On six transducers the exit check missed all 117 paired runs of that edit.
+Comparing runs before filtering shows which edits an oracle study excludes.

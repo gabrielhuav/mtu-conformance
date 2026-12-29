@@ -2,7 +2,13 @@
 
 **Paper 2 · Prototipo privado de investigación · Autor propuesto del manuscrito, Gabriel Hurtado Avilés**
 
-## Versión 3 vigente · Information and Software Technology
+## Versión 3.1 vigente · Information and Software Technology
+
+[Manuscrito](ist-v3-1/Paper-2-IST-v3.1.pdf) · [LaTeX de Overleaf](ist-v3-1/Paper-2-IST-v3.1-LaTeX.zip) · [Resultados, datos y revisiones](ist-v3-1/README.md) · [Lista de revisión personal](ist-v3-1/REVISION_AUTOR.md)
+
+Después de la recomendación de revisión menor de Fable se verificaron las transiciones 45 y 110 sobre las 331 parejas y las tres políticas sobre los transductores. [Respuesta a S1–S4](ist-v3-1/RESPUESTA.md). La versión 3.1 conserva la evidencia de cada paso y las versiones anteriores. No hay envío editorial.
+
+## Versión 3 histórica · Information and Software Technology
 
 [Artículo de siete páginas](ist-v3/Paper-2-IST-v3.pdf) · [Archivos y arbitrajes internos](ist-v3/README.md) · [Respuesta a R1–R5](ist-v3/RESPUESTA.md) · [Comprobación experimental](v3experiment/README.md)
 
