@@ -67,3 +67,27 @@ class TransferTests(TestCase):
         self.assertEqual(Counter((x['program'],x['variant'],x['first']) for x in ok if x['FC']=='0'),
                          {('del','erase_007','0'):2})
         self.assertTrue(all(x['status']=='INVALID' for x in self.pairs if int(x['grammar_bad'])))
+
+    def test_targeted_grammar_replay(self):
+        # Independent split-based grammar audit using literal unary tape snapshots.
+        frames={}
+        for f in load('snapshots.tsv'):
+            index,s=f['T2'].split(':')
+            tokens=s.strip('_').split('1')
+            valid=all(a in ('0','00','000','0000') for a in tokens)
+            frame=frames.setdefault(key(f),[])
+            self.assertEqual(int(f['step']),len(frame))
+            frame.append(valid)
+        self.assertEqual(sum(len(frames[k,'clean']) for k in self.clean),1699)
+        self.assertTrue(all(all(frames[k,'clean']) for k in self.clean))
+        for r in load('pairs.tsv'):
+            trace=frames.get(key(r),[])
+            self.assertEqual(len(trace),int(r['inspected']))
+            self.assertEqual(trace.count(False),int(r['grammar_bad']))
+            self.assertEqual(str(trace.index(False)) if False in trace else 'NA',r['first_bad'])
+
+    def test_additional_challenge(self):
+        subset=load('comparisons.tsv')
+        self.assertEqual(Counter((x['micro'],x['T2']) for x in subset),
+                         {('0','0'):509,('0','1'):85,('1','0'):10})
+        self.assertEqual(sum(r['active']=='1' and r['raw_D']=='1' for r in load('extra.tsv')),1509)

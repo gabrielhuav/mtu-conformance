@@ -33,6 +33,16 @@ def save(tmp,name,rows):
     tsv(tmp/name,list(rows[0]),[list(x.values()) for x in rows])
 
 
+def snapshots(tag,key,batch):
+    last=-1
+    for x in batch:
+        step=int(x['step'])
+        if not x['data'] or step<0 or step==last:continue
+        assert step==last+1
+        last=step
+        yield dict(variant=tag,case=key,step=step,micro=x['micro'],T2=x['data'])
+
+
 def study(tmp,paths,local):
     assert all(sha256(p.read_bytes()).hexdigest()==HASHES[k] for k,p in paths.items())
     data=[(k,m,w,o,prefix(t,BOUND)) for k,m,w,o,t in prepared(local)]
@@ -44,11 +54,12 @@ def study(tmp,paths,local):
     assert read_table(ARCHIVE/'edits.tsv')==read_table(tmp/'edits.tsv')
     save(tmp,'edits.tsv',[x for x in read_table(tmp/'edits.tsv') if x['variant'] in EDITS])
     base=original.run(paths,tmp,data,'base',BOUND)
-    admitted=[];cases={};clean=[];checks=[]
+    admitted=[];cases={};clean=[];checks=[];frames=[]
     for rec in data:
         k,m,w,o,rows=rec
         ref=original.source(m,rows)
         unary=base['rico',k]
+        frames.extend(snapshots('clean',k,unary))
         a=original.interpret(m,unary)
         b=original.interpret(m,base['trace',k])
         ok=a==ref and b==ref
@@ -69,11 +80,13 @@ def study(tmp,paths,local):
             observed=batch[v,k]
             r=pair(k,v,edits[v],model,observed,ref,active,False)
             r['program']=k.split('_')[0]
+            frames.extend(snapshots(v,k,observed))
             r.update(grammar(observed))
             checks.append(r)
             if active and r['raw_D']==0:
                 selected.append([v,k,r['control'],last['micro'],last['step'],r['micro'],r['u_steps']])
     save(tmp,'pairs.tsv',checks)
+    save(tmp,'snapshots.tsv',frames)
     tsv(tmp/'selected.tsv',['variant','case','control','base_micro','base_steps','micro','steps'],selected)
     with (tmp/'physical.tsv').open('wb') as out:
         subprocess.run(['java','-Djava.awt.headless=true','-Dfile.encoding=UTF-8','-Xmx768m',
@@ -123,8 +136,8 @@ if __name__=='__main__':
         with TemporaryDirectory() as temp:
             tmp=Path(temp)
             study(tmp,dict(jar=args.jar.resolve(),rico=args.rico.resolve(),trace=ROOT/'model/mtu.jff'),args.local)
-            for name in ('clean.tsv','pairs.tsv','physical.tsv'):
-                if args.write:(HERE/name).write_bytes((tmp/name).read_bytes())
+            for name in ('clean.tsv','pairs.tsv','physical.tsv','snapshots.tsv'):
+                if args.write and not (HERE/name).exists():(HERE/name).write_bytes((tmp/name).read_bytes())
                 assert read_table(HERE/name)==read_table(tmp/name)
     report=summary(HERE)
     dest=HERE/'summary.json'

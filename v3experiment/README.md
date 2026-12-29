@@ -33,3 +33,7 @@ python -B -m v3experiment.transfer.extend --jar path/to/JFLAP7.1.jar --rico path
 ```
 
 The default compares with the archive. Use a separate working copy if choosing to write new observations. No proprietary simulator, third-party interpreter, course records or student grades are included.
+
+## Targeted tape snapshots
+
+[Recorded boundary strings](transfer/snapshots.tsv) cover the 127 clean transducer runs and both targeted edits at every available source boundary. They were captured on a second execution of those controls and two edits, with the original pair and exit tables checked for equality. The prefix before the colon is the head index. The split-based grammar test in [test_panel.py](transfer/test_panel.py) recomputes the flag independently of the main regular expression. There are 1,699 clean observations. The other 48 edits have summary rows and physical comparison flags only. All 604 equal-verdict comparisons of this second stage differ in at least one of the two selected fields. In the 1,509 other paired exits the verdict already differs.
