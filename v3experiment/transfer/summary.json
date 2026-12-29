@@ -1,0 +1,53 @@
+{
+  "clean_inputs": 127,
+  "admitted": 127,
+  "clean_actions_plus_load": 1699,
+  "clean_flags": 0,
+  "clean_outcomes": {
+    "A": 126,
+    "BOUND": 1
+  },
+  "erase_007": {
+    "active": 127,
+    "decoded": {
+      "complete": 9,
+      "INVALID": 118
+    },
+    "raw": {
+      "A": 5,
+      "STUCK": 81,
+      "R": 41
+    },
+    "matched_verdict": 5,
+    "decoded_FC_misses": 2,
+    "flags": 118,
+    "same_signature": 0,
+    "masked_by_task": {},
+    "first_interior": 0,
+    "reduced_check_extra_misses": []
+  },
+  "erase_095": {
+    "active": 118,
+    "decoded": {
+      "INVALID": 118
+    },
+    "raw": {
+      "A": 117,
+      "BOUND": 1
+    },
+    "matched_verdict": 117,
+    "decoded_FC_misses": 0,
+    "flags": 118,
+    "same_signature": 117,
+    "masked_by_task": {
+      "inc": 30,
+      "dup": 3,
+      "sub": 10,
+      "rev": 14,
+      "ins": 30,
+      "del": 30
+    },
+    "first_interior": 117,
+    "reduced_check_extra_misses": []
+  }
+}

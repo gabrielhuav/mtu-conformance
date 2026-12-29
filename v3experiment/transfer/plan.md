@@ -1,0 +1,7 @@
+# Targeted check on tape transducers
+
+This is a follow-up to R4. We already know the 204-program and earlier catalog results. The transducer collection appeared in the first prototype study. These are separate checks on the unary machine. Keep the observations separate from those used to choose the edits.
+
+1. Take **all** 127 input cases of the seven pinned transducers in independent/programs.py. Retain the 64-action and 100,000-transition limits. Report stalled, malformed and inconclusive controls. Check the unmodified unary tape-two grammar at every action boundary including loading, using the same clean admission rule as the main experiment. Any clean violation challenges the interpretation of the flag. Do not silently drop a failed baseline.
+2. Replay the two unary changes that account for the shortfall and masking in the 204-program data, erase_007 and erase_095, on all admitted cases. Keep activation, physical exit, grammar flag and decoded comparisons separate. Compare all shared clean and edited physical verdicts on activated pairs using the eleven indicators of Physical.java. Check whether verdict, tape-two string and physical count reproduce the full comparison on these exits. Record counterexamples.
+3. Report any occurrence of the same masking mechanism by task and input. These checks are exploratory, deliberately targeted, and do not estimate prevalence. No result from this panel enters the primary denominators.
