@@ -2,7 +2,13 @@
 
 **Paper 2 · Prototipo privado de investigación · Autor propuesto del manuscrito, Gabriel Hurtado Avilés**
 
-## Versión 2 vigente · Information and Software Technology
+## Versión 3 vigente · Information and Software Technology
+
+[Artículo de siete páginas](ist-v3/Paper-2-IST-v3.pdf) · [Archivos y arbitrajes internos](ist-v3/README.md) · [Respuesta a R1–R5](ist-v3/RESPUESTA.md) · [Comprobación experimental](v3experiment/README.md)
+
+Fable retiró su rechazo inicial y pidió una revisión mayor de la versión 2. La tercera entrega incorpora el seguimiento físico de las restauraciones y 6.350 pruebas adicionales. Tras tres dictámenes internos se reenvió al mismo hilo de Fable 5.2. No se ha presentado a la editorial.
+
+## Versión 2 histórica · Information and Software Technology
 
 [Comunicación breve de siete páginas](ist-v2/Paper-2-IST-v2.pdf) · [Paquete y dictámenes](ist-v2/README.md) · [Respuesta al rechazo simulado](ist-v2/RESPUESTA.md) · [Experimento sobre 204 programas](v2experiment/README.md)
 

@@ -1,0 +1,12 @@
+# Tercera ronda privada · Paper 2
+
+Continúa esta conversación como árbitro simulado de *Information and Software Technology*, modalidad Short Communication. Revisa críticamente la versión 3. El material nuevo se encuentra dentro de `reenvio-v3/`. El PDF es `ist-v3/Paper-2-IST-v3.pdf`, siete páginas, SHA-256 `095C295FB91F3D0DE5E8027146B15A923176EF274294EB579E839E6E629BB94C`. Verifica la huella. La versión anterior se conserva por separado.
+
+1. Lee el PDF completo, sus fuentes y los datos. Escribe un juicio independiente sobre relevancia, novedad, diseño, inferencia y riesgos editoriales antes de consultar `ist-v3/RESPUESTA.md` y `ist-v3/revision/`.
+2. Intenta refutar la interpretación de la tabla y de la restauración. Distingue el oráculo de especificación, el de regresión y la alarma sin referencia. Contrasta el registro de transiciones, las fronteras de observación, las coordenadas y las cintas limpias. Comprueba qué ocurre si se excluyen cortes, atascos o una edición.
+3. Examina por separado el panel de transductores. Busca contraejemplos a la conclusión por edición y a la reducción de campos. Distingue el análisis dirigido de la segunda etapa de 48 ediciones. Verifica qué se decidió antes de cada etapa y qué se deduce solo a posteriori.
+4. Desde la raíz científica nueva sigue `v3experiment/README.md`. Puedes ejecutar las verificaciones de solo lectura con Python 3.12 y `-B`. Distingue recuentos de tablas, verificación de capturas y repetición real en JFLAP. Las dependencias de terceros no se redistribuyen. No instales ni descargues binarios.
+5. Después contrasta el juicio inicial con las R1–R5 del expediente `claude-review-v2/01-dictamen-final.md`, la respuesta y las adendas correspondientes a la huella vigente de los tres informes internos. No des por resueltas las objeciones por consenso. Separa valoración científica de aprobación humana, CRediT y depósito de datos.
+6. Escribe solamente en `claude-review-v3/`, carpeta hermana del reenvío dentro del espacio de revisión, con `00-lectura-independiente.md`, `01-dictamen-final.md`, `propuestas-en.md` y opcionalmente `pruebas/`. Da una recomendación razonada con evidencias localizables, cambios en orden de prioridad y el mínimo que cambiaría tu dictamen. Resume tu veredicto en español en este hilo.
+
+No modifiques los paquetes ni informes previos. No publiques ni envíes documentos a la revista. Mantén el material privado y no firmes en nombre de una persona.

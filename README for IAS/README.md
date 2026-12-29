@@ -2,7 +2,13 @@
 
 Última consolidación del 28 de diciembre de 2026. Proyecto privado de investigación. El idioma de colaboración es español y el del manuscrito es inglés. El autor propuesto y de correspondencia es Gabriel Hurtado Avilés.
 
-## Actualización del 29 de diciembre de 2026 · Prioridad sobre las notas anteriores
+## Estado actual · Tercera ronda en Fable
+
+Usar la [versión 3](../ist-v3/README.md) y la [respuesta a la revisión mayor](../ist-v3/RESPUESTA.md). La segunda ronda retiró el rechazo. Se comprobó la ruta física de restauración de las filas XML 45 y 47 a la 72. De 375 huecos se repararon 286. En los siete transductores, las 117 terminaciones emparejadas de la edición experimental erase_095 ocultaron una violación interior. Conservar por separado los dos paneles. La [guía](../v3experiment/README.md) documenta qué datos se pueden verificar sin JFLAP.
+
+La tercera versión ya se envió a Fable 5.2. Leer claude-review-v3 en la carpeta de revisión y el final de la misma conversación antes de decidir qué sigue. La evaluación humana, las contribuciones y el depósito siguen pendientes. Las indicaciones de circulación anteriores quedan como historia.
+
+## Segunda ronda · 29 de diciembre de 2026
 
 Trabajar con el [artículo v2](../ist-v2/Paper-2-IST-v2.pdf), la [respuesta](../ist-v2/RESPUESTA.md) y el [registro de los tres dictámenes con adendas](../ist-v2/README.md). La nueva modalidad de IST es Short Communication. Se reenvió a Fable 5.2 en **Paper 2 arbitraje simulado**. Conservar esa conversación y revisar su carpeta de salida cuando esté listo el segundo dictamen. El primer rechazo simulado afecta a v1. No reenviar por duplicado.
 
