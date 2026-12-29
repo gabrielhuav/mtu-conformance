@@ -1,0 +1,297 @@
+panel	group	fields	add	usable	usable_variants	alerts	alert_variants	missed_variants
+prototype	complete	V	none	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	complete	V	STUCK	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	complete	V	BOUND	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	complete	V	STUCK+BOUND	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	complete	V+steps	none	3345	25	2786	25	
+prototype	complete	V+steps	STUCK	3345	25	2786	25	
+prototype	complete	V+steps	BOUND	3345	25	2786	25	
+prototype	complete	V+steps	STUCK+BOUND	3345	25	2786	25	
+prototype	complete	V+micro	none	3345	25	2795	25	
+prototype	complete	V+micro	STUCK	3345	25	2795	25	
+prototype	complete	V+micro	BOUND	3345	25	2795	25	
+prototype	complete	V+micro	STUCK+BOUND	3345	25	2795	25	
+prototype	complete	V+steps+micro	none	3345	25	2795	25	
+prototype	complete	V+steps+micro	STUCK	3345	25	2795	25	
+prototype	complete	V+steps+micro	BOUND	3345	25	2795	25	
+prototype	complete	V+steps+micro	STUCK+BOUND	3345	25	2795	25	
+prototype	all	V	none	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_10_0,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	all	V	STUCK	3345	25	2287	15	move_L_R,move_L_S,move_R_L,move_R_S,read_B1_BACK,update_10_0,update_11_0,write_11_B,write_1B_1,write_B1_B,write_BB_1
+prototype	all	V	BOUND	4680	26	3622	26	
+prototype	all	V	STUCK+BOUND	4680	26	3622	26	
+prototype	all	V+steps	none	3345	25	2786	25	update_10_0
+prototype	all	V+steps	STUCK	3345	25	2786	25	update_10_0
+prototype	all	V+steps	BOUND	4680	26	4121	26	
+prototype	all	V+steps	STUCK+BOUND	4680	26	4121	26	
+prototype	all	V+micro	none	3345	25	2795	25	update_10_0
+prototype	all	V+micro	STUCK	3345	25	2795	25	update_10_0
+prototype	all	V+micro	BOUND	4680	26	4130	26	
+prototype	all	V+micro	STUCK+BOUND	4680	26	4130	26	
+prototype	all	V+steps+micro	none	3345	25	2795	25	update_10_0
+prototype	all	V+steps+micro	STUCK	3345	25	2795	25	update_10_0
+prototype	all	V+steps+micro	BOUND	4680	26	4130	26	
+prototype	all	V+steps+micro	STUCK+BOUND	4680	26	4130	26	
+unary	complete	V	none	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V	STUCK	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V	BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V	STUCK+BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+steps	none	417	6	395	6	
+unary	complete	V+steps	STUCK	417	6	395	6	
+unary	complete	V+steps	BOUND	417	6	395	6	
+unary	complete	V+steps	STUCK+BOUND	417	6	395	6	
+unary	complete	V+micro	none	417	6	417	6	
+unary	complete	V+micro	STUCK	417	6	417	6	
+unary	complete	V+micro	BOUND	417	6	417	6	
+unary	complete	V+micro	STUCK+BOUND	417	6	417	6	
+unary	complete	V+steps+micro	none	417	6	417	6	
+unary	complete	V+steps+micro	STUCK	417	6	417	6	
+unary	complete	V+steps+micro	BOUND	417	6	417	6	
+unary	complete	V+steps+micro	STUCK+BOUND	417	6	417	6	
+unary	complete	V+T1	none	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+T1	STUCK	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+T1	BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+T1	STUCK+BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+h1	none	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+h1	STUCK	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+h1	BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+h1	STUCK+BOUND	417	6	0	0	erase_007,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	complete	V+T2	none	417	6	410	6	
+unary	complete	V+T2	STUCK	417	6	410	6	
+unary	complete	V+T2	BOUND	417	6	410	6	
+unary	complete	V+T2	STUCK+BOUND	417	6	410	6	
+unary	complete	V+h2	none	417	6	310	6	
+unary	complete	V+h2	STUCK	417	6	310	6	
+unary	complete	V+h2	BOUND	417	6	310	6	
+unary	complete	V+h2	STUCK+BOUND	417	6	310	6	
+unary	complete	V+T3	none	417	6	399	6	
+unary	complete	V+T3	STUCK	417	6	399	6	
+unary	complete	V+T3	BOUND	417	6	399	6	
+unary	complete	V+T3	STUCK+BOUND	417	6	399	6	
+unary	complete	V+h3	none	417	6	399	6	
+unary	complete	V+h3	STUCK	417	6	399	6	
+unary	complete	V+h3	BOUND	417	6	399	6	
+unary	complete	V+h3	STUCK+BOUND	417	6	399	6	
+unary	complete	V+T4	none	417	6	404	6	
+unary	complete	V+T4	STUCK	417	6	404	6	
+unary	complete	V+T4	BOUND	417	6	404	6	
+unary	complete	V+T4	STUCK+BOUND	417	6	404	6	
+unary	complete	V+h4	none	417	6	404	6	
+unary	complete	V+h4	STUCK	417	6	404	6	
+unary	complete	V+h4	BOUND	417	6	404	6	
+unary	complete	V+h4	STUCK+BOUND	417	6	404	6	
+unary	complete	T2	none	417	6	410	6	
+unary	complete	T2	STUCK	417	6	410	6	
+unary	complete	T2	BOUND	417	6	410	6	
+unary	complete	T2	STUCK+BOUND	417	6	410	6	
+unary	complete	micro	none	417	6	417	6	
+unary	complete	micro	STUCK	417	6	417	6	
+unary	complete	micro	BOUND	417	6	417	6	
+unary	complete	micro	STUCK+BOUND	417	6	417	6	
+unary	complete	V+T2+h2	none	417	6	410	6	
+unary	complete	V+T2+h2	STUCK	417	6	410	6	
+unary	complete	V+T2+h2	BOUND	417	6	410	6	
+unary	complete	V+T2+h2	STUCK+BOUND	417	6	410	6	
+unary	complete	V+T2+h2+T3+h3	none	417	6	412	6	
+unary	complete	V+T2+h2+T3+h3	STUCK	417	6	412	6	
+unary	complete	V+T2+h2+T3+h3	BOUND	417	6	412	6	
+unary	complete	V+T2+h2+T3+h3	STUCK+BOUND	417	6	412	6	
+unary	complete	V+h1+h2+h3+h4	none	417	6	412	6	
+unary	complete	V+h1+h2+h3+h4	STUCK	417	6	412	6	
+unary	complete	V+h1+h2+h3+h4	BOUND	417	6	412	6	
+unary	complete	V+h1+h2+h3+h4	STUCK+BOUND	417	6	412	6	
+unary	complete	V+T1+T2+T3+T4	none	417	6	412	6	
+unary	complete	V+T1+T2+T3+T4	STUCK	417	6	412	6	
+unary	complete	V+T1+T2+T3+T4	BOUND	417	6	412	6	
+unary	complete	V+T1+T2+T3+T4	STUCK+BOUND	417	6	412	6	
+unary	complete	V+micro+h2	none	417	6	417	6	
+unary	complete	V+micro+h2	STUCK	417	6	417	6	
+unary	complete	V+micro+h2	BOUND	417	6	417	6	
+unary	complete	V+micro+h2	STUCK+BOUND	417	6	417	6	
+unary	complete	V+micro+T2	none	417	6	417	6	
+unary	complete	V+micro+T2	STUCK	417	6	417	6	
+unary	complete	V+micro+T2	BOUND	417	6	417	6	
+unary	complete	V+micro+T2	STUCK+BOUND	417	6	417	6	
+unary	complete	micro+T2	none	417	6	417	6	
+unary	complete	micro+T2	STUCK	417	6	417	6	
+unary	complete	micro+T2	BOUND	417	6	417	6	
+unary	complete	micro+T2	STUCK+BOUND	417	6	417	6	
+unary	complete	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	none	417	6	417	6	
+unary	complete	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK	417	6	417	6	
+unary	complete	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	BOUND	417	6	417	6	
+unary	complete	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK+BOUND	417	6	417	6	
+unary	invalid	V	none	3358	24	2880	21	erase_007,erase_008,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V	STUCK	4916	33	4438	32	erase_095
+unary	invalid	V	BOUND	3679	26	3201	23	erase_007,erase_008,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V	STUCK+BOUND	5237	33	4759	32	erase_095
+unary	invalid	V+steps	none	3358	24	3149	22	erase_007,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+steps	STUCK	4916	33	4707	32	erase_095
+unary	invalid	V+steps	BOUND	3679	26	3470	24	erase_007,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+steps	STUCK+BOUND	5237	33	5028	32	erase_095
+unary	invalid	V+micro	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+micro	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+micro	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+micro	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+steps+micro	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+steps+micro	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+steps+micro	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+steps+micro	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+T1	none	3358	24	2880	21	erase_007,erase_008,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+T1	STUCK	4916	33	4438	32	erase_095
+unary	invalid	V+T1	BOUND	3679	26	3201	23	erase_007,erase_008,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+T1	STUCK+BOUND	5237	33	4759	32	erase_095
+unary	invalid	V+h1	none	3358	24	2880	21	erase_007,erase_008,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+h1	STUCK	4916	33	4438	32	erase_095
+unary	invalid	V+h1	BOUND	3679	26	3201	23	erase_007,erase_008,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+h1	STUCK+BOUND	5237	33	4759	32	erase_095
+unary	invalid	V+T2	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+T2	STUCK	4916	33	4825	33	
+unary	invalid	V+T2	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+T2	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	V+h2	none	3358	24	3081	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+h2	STUCK	4916	33	4639	32	erase_095
+unary	invalid	V+h2	BOUND	3679	26	3402	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+h2	STUCK+BOUND	5237	33	4960	32	erase_095
+unary	invalid	V+T3	none	3358	24	3149	22	erase_007,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+T3	STUCK	4916	33	4707	32	erase_095
+unary	invalid	V+T3	BOUND	3679	26	3470	24	erase_007,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+T3	STUCK+BOUND	5237	33	5028	32	erase_095
+unary	invalid	V+h3	none	3358	24	3149	22	erase_007,erase_020,erase_053,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+h3	STUCK	4916	33	4707	32	erase_095
+unary	invalid	V+h3	BOUND	3679	26	3470	24	erase_007,erase_020,erase_053,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+h3	STUCK+BOUND	5237	33	5028	32	erase_095
+unary	invalid	V+T4	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+T4	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+T4	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+T4	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+h4	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+h4	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+h4	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+h4	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	T2	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	T2	STUCK	4916	33	4825	33	
+unary	invalid	T2	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	T2	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	micro	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	micro	STUCK	4916	33	4716	32	erase_095
+unary	invalid	micro	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	micro	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+T2+h2	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+T2+h2	STUCK	4916	33	4825	33	
+unary	invalid	V+T2+h2	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+T2+h2	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	V+T2+h2+T3+h3	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+T2+h2+T3+h3	STUCK	4916	33	4825	33	
+unary	invalid	V+T2+h2+T3+h3	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+T2+h2+T3+h3	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	V+h1+h2+h3+h4	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+h1+h2+h3+h4	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+h1+h2+h3+h4	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+h1+h2+h3+h4	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+T1+T2+T3+T4	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+T1+T2+T3+T4	STUCK	4916	33	4825	33	
+unary	invalid	V+T1+T2+T3+T4	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+T1+T2+T3+T4	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	V+micro+h2	none	3358	24	3158	23	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_020,flip_081
+unary	invalid	V+micro+h2	STUCK	4916	33	4716	32	erase_095
+unary	invalid	V+micro+h2	BOUND	3679	26	3479	25	erase_007,erase_020,erase_066,erase_072,erase_081,erase_095,flip_020,flip_081
+unary	invalid	V+micro+h2	STUCK+BOUND	5237	33	5037	32	erase_095
+unary	invalid	V+micro+T2	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+micro+T2	STUCK	4916	33	4825	33	
+unary	invalid	V+micro+T2	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+micro+T2	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	micro+T2	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	micro+T2	STUCK	4916	33	4825	33	
+unary	invalid	micro+T2	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	micro+T2	STUCK+BOUND	5237	33	5146	33	
+unary	invalid	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	none	3358	24	3267	24	erase_007,erase_020,erase_065,erase_066,erase_072,erase_081,erase_089,flip_020,flip_081
+unary	invalid	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK	4916	33	4825	33	
+unary	invalid	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	BOUND	3679	26	3588	26	erase_007,erase_020,erase_066,erase_072,erase_081,flip_020,flip_081
+unary	invalid	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK+BOUND	5237	33	5146	33	
+unary	all	V	none	3775	30	2880	21	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,erase_109,flip_007,flip_020,flip_081,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V	STUCK	6600	42	5705	36	erase_095,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V	BOUND	4711	32	3816	28	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V	STUCK+BOUND	7536	42	6641	41	erase_095
+unary	all	V+steps	none	3775	30	3544	28	erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+steps	STUCK	6600	42	6369	41	erase_095
+unary	all	V+steps	BOUND	4711	32	4480	30	erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+steps	STUCK+BOUND	7536	42	7305	41	erase_095
+unary	all	V+micro	none	3775	30	3575	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+micro	STUCK	6600	42	6400	41	erase_095
+unary	all	V+micro	BOUND	4711	32	4511	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+micro	STUCK+BOUND	7536	42	7336	41	erase_095
+unary	all	V+steps+micro	none	3775	30	3575	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+steps+micro	STUCK	6600	42	6400	41	erase_095
+unary	all	V+steps+micro	BOUND	4711	32	4511	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+steps+micro	STUCK+BOUND	7536	42	7336	41	erase_095
+unary	all	V+T1	none	3775	30	2880	21	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,erase_109,flip_007,flip_020,flip_081,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V+T1	STUCK	6600	42	5705	36	erase_095,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V+T1	BOUND	4711	32	3816	28	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+T1	STUCK+BOUND	7536	42	6641	41	erase_095
+unary	all	V+h1	none	3775	30	2880	21	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,erase_109,flip_007,flip_020,flip_081,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V+h1	STUCK	6600	42	5705	36	erase_095,erase_109,move_L_R,move_L_S,move_R_L,move_R_S
+unary	all	V+h1	BOUND	4711	32	3816	28	erase_007,erase_008,erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h1	STUCK+BOUND	7536	42	6641	41	erase_095
+unary	all	V+T2	none	3775	30	3677	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+T2	STUCK	6600	42	6502	42	
+unary	all	V+T2	BOUND	4711	32	4613	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+T2	STUCK+BOUND	7536	42	7438	42	
+unary	all	V+h2	none	3775	30	3391	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h2	STUCK	6600	42	6216	41	erase_095
+unary	all	V+h2	BOUND	4711	32	4327	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h2	STUCK+BOUND	7536	42	7152	41	erase_095
+unary	all	V+T3	none	3775	30	3548	28	erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+T3	STUCK	6600	42	6373	41	erase_095
+unary	all	V+T3	BOUND	4711	32	4484	30	erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+T3	STUCK+BOUND	7536	42	7309	41	erase_095
+unary	all	V+h3	none	3775	30	3548	28	erase_020,erase_052,erase_053,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h3	STUCK	6600	42	6373	41	erase_095
+unary	all	V+h3	BOUND	4711	32	4484	30	erase_020,erase_052,erase_053,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h3	STUCK+BOUND	7536	42	7309	41	erase_095
+unary	all	V+T4	none	3775	30	3562	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+T4	STUCK	6600	42	6387	41	erase_095
+unary	all	V+T4	BOUND	4711	32	4498	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+T4	STUCK+BOUND	7536	42	7323	41	erase_095
+unary	all	V+h4	none	3775	30	3562	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h4	STUCK	6600	42	6387	41	erase_095
+unary	all	V+h4	BOUND	4711	32	4498	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h4	STUCK+BOUND	7536	42	7323	41	erase_095
+unary	all	T2	none	3775	30	3677	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	T2	STUCK	6600	42	6502	42	
+unary	all	T2	BOUND	4711	32	4613	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	T2	STUCK+BOUND	7536	42	7438	42	
+unary	all	micro	none	3775	30	3575	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	micro	STUCK	6600	42	6400	41	erase_095
+unary	all	micro	BOUND	4711	32	4511	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	micro	STUCK+BOUND	7536	42	7336	41	erase_095
+unary	all	V+T2+h2	none	3775	30	3677	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+T2+h2	STUCK	6600	42	6502	42	
+unary	all	V+T2+h2	BOUND	4711	32	4613	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+T2+h2	STUCK+BOUND	7536	42	7438	42	
+unary	all	V+T2+h2+T3+h3	none	3775	30	3679	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+T2+h2+T3+h3	STUCK	6600	42	6504	42	
+unary	all	V+T2+h2+T3+h3	BOUND	4711	32	4615	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+T2+h2+T3+h3	STUCK+BOUND	7536	42	7440	42	
+unary	all	V+h1+h2+h3+h4	none	3775	30	3570	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h1+h2+h3+h4	STUCK	6600	42	6395	41	erase_095
+unary	all	V+h1+h2+h3+h4	BOUND	4711	32	4506	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+h1+h2+h3+h4	STUCK+BOUND	7536	42	7331	41	erase_095
+unary	all	V+T1+T2+T3+T4	none	3775	30	3679	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+T1+T2+T3+T4	STUCK	6600	42	6504	42	
+unary	all	V+T1+T2+T3+T4	BOUND	4711	32	4615	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+T1+T2+T3+T4	STUCK+BOUND	7536	42	7440	42	
+unary	all	V+micro+h2	none	3775	30	3575	29	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,erase_095,flip_007,flip_020,flip_081
+unary	all	V+micro+h2	STUCK	6600	42	6400	41	erase_095
+unary	all	V+micro+h2	BOUND	4711	32	4511	31	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,erase_095,flip_007,flip_020,flip_081
+unary	all	V+micro+h2	STUCK+BOUND	7536	42	7336	41	erase_095
+unary	all	V+micro+T2	none	3775	30	3684	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+micro+T2	STUCK	6600	42	6509	42	
+unary	all	V+micro+T2	BOUND	4711	32	4620	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+micro+T2	STUCK+BOUND	7536	42	7445	42	
+unary	all	micro+T2	none	3775	30	3684	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	micro+T2	STUCK	6600	42	6509	42	
+unary	all	micro+T2	BOUND	4711	32	4620	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	micro+T2	STUCK+BOUND	7536	42	7445	42	
+unary	all	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	none	3775	30	3684	30	erase_020,erase_052,erase_055,erase_059,erase_065,erase_066,erase_072,erase_081,erase_089,flip_007,flip_020,flip_081
+unary	all	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK	6600	42	6509	42	
+unary	all	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	BOUND	4711	32	4620	32	erase_020,erase_052,erase_055,erase_059,erase_066,erase_072,erase_081,flip_007,flip_020,flip_081
+unary	all	V+control+steps+micro+T1+h1+T2+h2+T3+h3+T4+h4	STUCK+BOUND	7536	42	7445	42	

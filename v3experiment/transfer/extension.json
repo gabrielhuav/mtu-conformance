@@ -1,0 +1,88 @@
+{
+  "challenge": {
+    "A": 495,
+    "FC": 495,
+    "active": 4777,
+    "active_edits": 42,
+    "attempts": 6096,
+    "both_exit": 2113,
+    "clean_verdict": 4745,
+    "detected_edits": 28,
+    "eligible": 495,
+    "eligible_edits": 10,
+    "flagged_equal": 0,
+    "flags_by_edit": {},
+    "identical": 0,
+    "identical_by_variant": {},
+    "outcomes": {
+      "BOUND": 275,
+      "INVALID": 3133,
+      "STUCK": 871,
+      "complete": 495,
+      "ref_bound": 3
+    },
+    "physical_differences": 2113,
+    "reduced_misses": {},
+    "reference_cutoffs": 32,
+    "same_verdict": 604
+  },
+  "combined": {
+    "A": 504,
+    "FC": 502,
+    "active": 5022,
+    "active_edits": 44,
+    "attempts": 6350,
+    "both_exit": 2276,
+    "clean_verdict": 4988,
+    "detected_edits": 29,
+    "eligible": 504,
+    "eligible_edits": 11,
+    "flagged_equal": 117,
+    "flags_by_edit": {
+      "erase_095": 117
+    },
+    "identical": 117,
+    "identical_by_variant": {
+      "erase_095": 117
+    },
+    "outcomes": {
+      "BOUND": 275,
+      "INVALID": 3369,
+      "STUCK": 871,
+      "complete": 504,
+      "ref_bound": 3
+    },
+    "physical_differences": 2159,
+    "reduced_misses": {},
+    "reference_cutoffs": 34,
+    "same_verdict": 726
+  },
+  "targeted": {
+    "A": 9,
+    "FC": 7,
+    "active": 245,
+    "active_edits": 2,
+    "attempts": 254,
+    "both_exit": 163,
+    "clean_verdict": 243,
+    "detected_edits": 1,
+    "eligible": 9,
+    "eligible_edits": 1,
+    "flagged_equal": 117,
+    "flags_by_edit": {
+      "erase_095": 117
+    },
+    "identical": 117,
+    "identical_by_variant": {
+      "erase_095": 117
+    },
+    "outcomes": {
+      "INVALID": 236,
+      "complete": 9
+    },
+    "physical_differences": 46,
+    "reduced_misses": {},
+    "reference_cutoffs": 2,
+    "same_verdict": 122
+  }
+}

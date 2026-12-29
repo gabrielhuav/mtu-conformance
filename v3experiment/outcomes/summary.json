@@ -1,0 +1,49 @@
+{
+  "prototype": {
+    "active": 4680,
+    "variants": 26,
+    "eligible": 3345,
+    "eligible_variants": 25,
+    "only_bound": [
+      "update_10_0"
+    ]
+  },
+  "unary": {
+    "active": 7536,
+    "variants": 42,
+    "eligible": 417,
+    "eligible_variants": 6,
+    "only_bound": [],
+    "posthoc": {
+      "unique_minimum": [
+        "T2",
+        "micro"
+      ],
+      "singleton_witnesses": {
+        "T2": 109,
+        "micro": 5
+      },
+      "discordant": 3684,
+      "changed_verdict_also_diff_in_each": 2880
+    },
+    "FC_miss": {
+      "n": 9,
+      "micro_diff": 9,
+      "micro_only": 5
+    }
+  },
+  "control_micro": {
+    "count": {
+      "clean": 104,
+      "guard": 25
+    },
+    "history": {
+      "clean": 113,
+      "guard": 81
+    },
+    "interior": {
+      "clean": 117,
+      "guard": 81
+    }
+  }
+}
